@@ -22,7 +22,7 @@
 
 ## Steps
 
-1. State the intended art direction.
+1. State the intended art direction; consult only relevant `references/overlord/visual-techniques.md` cards. For uncertain visual choices use `/visual-lab` to compare real renders.
 2. Define the reusable asset rules.
 3. Call out what must stay consistent.
 4. Hand back the art bible notes.

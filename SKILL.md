@@ -56,7 +56,7 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 - For a high-intensity research, adversarial playtest, multi-prototype, or empirical verification request, route through the new registry commands; read only the relevant workflow and references.
 - `/overlord` coordinates opt-in bounded waves; consult `references/overlord/operating-model.md` and `references/overlord/empirical-protocol.md`. Do not change global agent settings or spawn agents just to fill slots.
 - Distinguish framework tests from actual game evidence. Required blocked/unassessed checks prevent completion; do not invent results. Use the project-specific adapter or real browser/engine runner, retain failing seeds and actual screenshots, and request independent review.
-- For design and art, load relevant cards from the knowledge library on demand rather than pasting all terms into every task.
+- For design and art, load relevant cards from `references/overlord/game-feel.md` and `references/overlord/visual-techniques.md` on demand rather than pasting all terms into every task. Consult `references/genres/README.md` for matching genre guidance when needed.
 
 ## Game Engine & Asset Workflows
 

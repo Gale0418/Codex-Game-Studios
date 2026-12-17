@@ -22,7 +22,7 @@
 
 ## Steps
 
-1. State the hypothesis.
+1. State the hypothesis and desired player decision; consult matching genre guidance (`references/genres/README.md`) and relevant `references/overlord/game-feel.md` cards only when useful. For competing playable hypotheses route to `/prototype-arena`.
 2. Build the smallest useful prototype.
 3. Check whether the idea holds.
 4. Hand back the validation result.
