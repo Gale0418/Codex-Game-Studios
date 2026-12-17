@@ -1,0 +1,61 @@
+{
+  "url": "http://127.0.0.1:8765/examples/overlord/browser-demo.html",
+  "viewport": {
+    "width": 900,
+    "height": 650
+  },
+  "phases": [
+    {
+      "id": "boot",
+      "actions": [],
+      "assertions": [
+        {
+          "kind": "text",
+          "selector": "#loot",
+          "expected": "Bag: 0"
+        }
+      ]
+    },
+    {
+      "id": "pickup",
+      "actions": [
+        {
+          "kind": "click",
+          "selector": "#pickup"
+        },
+        {
+          "kind": "click",
+          "selector": "#pickup"
+        }
+      ],
+      "assertions": [
+        {
+          "kind": "text",
+          "selector": "#loot",
+          "expected": "Bag: 1"
+        }
+      ]
+    },
+    {
+      "id": "extract",
+      "actions": [
+        {
+          "kind": "click",
+          "selector": "#extract"
+        }
+      ],
+      "assertions": [
+        {
+          "kind": "text",
+          "selector": "#loot",
+          "expected": "Bag: 0"
+        },
+        {
+          "kind": "text",
+          "selector": "#stash",
+          "expected": "Stash: 1"
+        }
+      ]
+    }
+  ]
+}

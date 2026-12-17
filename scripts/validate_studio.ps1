@@ -157,4 +157,6 @@ foreach ($Ref in $TemplateRefs) {
   }
 }
 
+& $PythonCommand -m unittest discover -s (Join-Path $Root 'tests') -p 'test_overlord_runner.py'
+if ($LASTEXITCODE -ne 0) { Fail 'OVERLORD runner contract tests failed' }
 Write-Output 'VALIDATION_OK'

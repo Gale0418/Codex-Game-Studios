@@ -6,7 +6,7 @@ PASS = observed acceptance criteria met on the identified build, FAIL = observed
 
 ## Engine-neutral seeded runs
 
-scripts/swarm_runner.py executes a trusted local adapter process for each case, passing one JSON case on stdin. The adapter must exercise real game code and return JSON on stdout with an explicit check boolean for each required ID. Case input contains seed, case_id, policy and optional actions. Adapter output contains checks, optional state_digest, actions (actual trace) and metrics. Save/load and replay tests should capture fixed-step inputs and external state; a seed alone cannot guarantee deterministic network timing. Runner retains requests, stdout, stderr, status, elapsed time and failures. Never run untrusted adapters or target external/live services. Only an explicitly configured project adapter measures game behavior; the bundled sample is a demonstration, not game verification.
+scripts/swarm_runner.py executes a trusted local adapter process for each case, passing one JSON case on stdin. The adapter must exercise real game code and return JSON on stdout with an explicit check boolean for each required ID. Case input contains seed, case_id, policy and optional actions. Adapter output contains checks, optional state_digest, required nonempty actions (actual trace) and optional metrics. Save/load and replay tests should capture fixed-step inputs and external state; a seed alone cannot guarantee deterministic network timing. Runner retains requests, stdout, stderr, status, elapsed time and failures. Never run untrusted adapters or target external/live services. Only an explicitly configured project adapter measures game behavior; the bundled sample is a demonstration, not game verification.
 
 Example (from the studio installation directory, local demo):
 
@@ -14,7 +14,7 @@ Example (from the studio installation directory, local demo):
 
 Replay an existing case using the same adapter and required check IDs:
 
-    python scripts/swarm_runner.py replay --case evidence/demo/cases/000000.json --out evidence/replay --check conservation --check bounds -- python examples/overlord/demo_adapter.py
+    python scripts/swarm_runner.py replay --case evidence/demo/replay/000000.json --out evidence/replay --check conservation --check bounds -- python examples/overlord/demo_adapter.py
 
 ## Browser evidence
 
@@ -23,3 +23,4 @@ For a real Web game, start its local server and use the target project's install
 ## Permanent regression
 
 Capture the failure first; reproduce before fix; reduce trace if possible without changing failure; add test with a failing-before/passing-after demonstration; retain original and minimized input. Use held-out seeds not used for tuning. Store artifact references and build identity in the ledger. Separate crash, timeout, assertion failure, malformed output, and missing capability. Keep fixture data non-sensitive.
+The runner enforces required check IDs, strict booleans, exact supplied replay actions, direct-child timeout, campaign deadline and retained log limit. Adapter processes are trusted, not sandboxed: run in an isolated environment with OS-level process/network/storage limits for hostile or descendant processes. The output cap is polled during execution and truncated on termination, not a hard OS disk quota. See examples/overlord/README.md. Never treat a toy demonstration or a sampled PASS as proof about another game.

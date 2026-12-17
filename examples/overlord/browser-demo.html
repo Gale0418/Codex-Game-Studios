@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Evidence demo</title>
+<style>body{font:18px system-ui;margin:3rem;background:#eaf4f8;color:#123} button{padding:1rem;margin:.5rem}</style>
+<h1>Inventory evidence demo</h1>
+<p id="loot">Bag: 0</p><p id="stash">Stash: 0</p>
+<button id="pickup">Pick up item</button><button id="extract">Extract</button>
+<script>
+let bag = 0, stash = 0, available = true;
+function render(){ document.querySelector("#loot").textContent = "Bag: " + bag; document.querySelector("#stash").textContent = "Stash: " + stash; }
+document.querySelector("#pickup").onclick = () => { if(available){ available=false; bag++; render(); } };
+document.querySelector("#extract").onclick = () => { stash += bag; bag = 0; render(); };
+</script>
