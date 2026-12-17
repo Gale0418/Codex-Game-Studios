@@ -43,3 +43,7 @@ This repo is a Codex-first game-dev studio shell with routing, waves, monitors, 
 ## OVERLORD — research and empirical QA
 
 Opt in with `/overlord` for bounded research and adversarial verification, or use `/prototype-arena`, `/visual-lab`, `/empirical-verify`, `/invariant-check`, `/adversarial-playtest`, `/stress-swarm` and `/replay-seed` individually. Commands are Skill routing intents, not guarantees of native host slash commands. Keep normal work lightweight. See [operating model](references/overlord/operating-model.md) and [adapter protocol](references/overlord/empirical-protocol.md). Real game verification requires a project-specific adapter or browser/engine runner; the demo is not a test of your game. No external/live-service load tests.
+
+## Skill maintenance
+
+Optional daily update notice, verified release staging, channel selection, offline doctor and upstream comparison: [SKILL-MAINTENANCE.md](SKILL-MAINTENANCE.md). Existing local-plugin installs use the original installer after staging; never overwrite the active plugin.

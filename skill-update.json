@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "repository": "Gale0418/Codex-Game-Studios",
+  "skill": "codex-game-studios",
+  "version": "0.2.0",
+  "mode": "installer",
+  "auto_check": true,
+  "private": false,
+  "tag_prefix": "skill-v",
+  "package_root": ".",
+  "package_paths": [
+    "SKILL.md",
+    "skill-update.json",
+    "SKILL-MAINTENANCE.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    ".codex-plugin",
+    "agents",
+    "assets",
+    "commands",
+    "examples",
+    "production",
+    "references",
+    "runtime",
+    "scripts",
+    "skills",
+    "templates",
+    "workflows",
+    "tests",
+    ".claude",
+    ".github/workflows/validate-studio.yml"
+  ],
+  "upstream": {
+    "repository": "Donchitos/Claude-Code-Game-Studios",
+    "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+    "branch": "main"
+  }
+}

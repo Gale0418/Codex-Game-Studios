@@ -70,3 +70,7 @@ python3 scripts/install.py
 ## 🐝 OVERLORD 研發與實證 QA
 
 使用 `/overlord` 啟動有預算上限的研發與對抗驗收，或個別使用 `/prototype-arena`（多原型競爭）、`/visual-lab`（實際渲染比較）、`/empirical-verify`（啟動與操作驗收）、`/invariant-check`（不變量）、`/adversarial-playtest`（策略測試）、`/stress-swarm`（本機壓測）、`/replay-seed`（反例重播）。這些是 Skill 路由意圖，不保證 Codex 本身註冊原生斜線指令。日常小修維持輕量，嚴禁偽造證據。詳見[調度規範](references/overlord/operating-model.md)、[測試介面](references/overlord/empirical-protocol.md)。真實遊戲需專案專用 adapter 或瀏覽器／引擎測試；範例不是你的遊戲驗收。
+
+## 技能更新
+
+內建每日版本提醒、正式發布驗證下載、Stable/Beta/Dev、Doctor 與上游比對。更新須明確同意；複雜 Plugin 安裝仍走原安裝器與備份流程。詳見 [維護說明](SKILL-MAINTENANCE.md)。

@@ -16,6 +16,8 @@ PLUGIN_NAME = "codex-game-studios"
 MARKETPLACE_NAME = f"{PLUGIN_NAME}-local"
 SKILL_ITEMS = (
     "SKILL.md",
+    "skill-update.json",
+    "SKILL-MAINTENANCE.md",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
     "agents",
@@ -32,6 +34,8 @@ SKILL_ITEMS = (
 PLUGIN_ITEMS = (
     ".codex-plugin",
     "SKILL.md",
+    "skill-update.json",
+    "SKILL-MAINTENANCE.md",
     "LICENSE",
     "THIRD_PARTY_NOTICES.md",
     "agents",
@@ -116,7 +120,7 @@ def stage_plugin(repo_root: Path, plugin_root: Path) -> Path:
         copy_fresh_item(repo_root / item, plugin_root / item)
     manifest_path = plugin_root / ".codex-plugin" / "plugin.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    manifest["version"] = f"0.1.0+codex.{datetime.now().strftime('%Y%m%d%H%M%S')}"
+    manifest["version"] = json.loads((repo_root / "skill-update.json").read_text(encoding="utf-8"))["version"] + f"+codex.{datetime.now().strftime('%Y%m%d%H%M%S')}"
     manifest_path.write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",

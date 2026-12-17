@@ -1,0 +1,61 @@
+name: Skill OTA validation and release
+on:
+  push:
+    paths:
+      - 'skill-update.json'
+      - 'SKILL.md'
+      - 'scripts/skill_update.py'
+      - 'skills/**'
+      - '.github/workflows/skill-ota.yml'
+  pull_request:
+    paths:
+      - 'skill-update.json'
+      - 'SKILL.md'
+      - 'scripts/skill_update.py'
+      - 'skills/**'
+      - '.github/workflows/skill-ota.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the versioned release from the default branch
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  validate:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/skill_update.py self-test
+      - run: python scripts/skill_update.py doctor
+      - run: python scripts/skill_update.py package --repo-root . --out dist/skill-codex-game-studios.zip
+  publish:
+    needs: validate
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/skill_update.py package --repo-root . --out dist/skill-codex-game-studios.zip
+      - name: Publish immutable version tag and asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          version="$(python -c 'import json; print(json.load(open("skill-update.json"))["version"])')"
+          tag="skill-v$version"
+          flags=()
+          if [[ "$version" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$tag" dist/skill-codex-game-studios.zip --target "$GITHUB_SHA" --title "Skill $version" --generate-notes "${flags[@]}"

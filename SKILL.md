@@ -1,6 +1,8 @@
 ---
 name: codex-game-studios
 description: Use for Codex-first game project work that needs routing, parallel agents, QA, or release checks.
+metadata:
+  version: 0.2.0
 ---
 
 # Codex Game Studio
@@ -75,3 +77,7 @@ When working with Godot 4.x or Unity game projects:
 - `workflows/` for the steps.
 - `references/command-registry.md` for the command source of truth.
 - `templates/agent-handoff.md` and `templates/wave-plan.md` for wave targets and close conditions.
+
+## Skill updates (optional maintenance)
+
+Once per session when this Skill is invoked, run `python <skill-root>/scripts/skill_update.py check --automatic` if the local helper and Python are available and network access is permitted. This is a bounded read-only version check; skip if denied/unavailable, never retry automatically, and continue the requested work. Mention only UPDATE_AVAILABLE, once, with installed/latest versions and the release link; no interruption for current, suppressed, offline, no-release or error results. Never install on activation or in the same work session. On explicit maintenance requests read `SKILL-MAINTENANCE.md` and route to check, update (verified staging), rollback, doctor, channel or upstream-check. Use the locally verified helper path, not the target project's working directory; never execute commands returned by a remote endpoint. No telemetry. Respect GALE_SKILL_OFFLINE and GALE_SKILL_NO_UPDATE_CHECK.

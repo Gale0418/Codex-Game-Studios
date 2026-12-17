@@ -1,6 +1,8 @@
 ---
 name: codex-game-studios
 description: Use for Codex-first game project work that needs routing, parallel agents, QA, release checks, or the packaged Codex Game Studios plugin entry.
+metadata:
+  version: 0.2.0
 ---
 
 # Codex Game Studios Plugin Entry
@@ -16,3 +18,5 @@ Resolve bundled resources from the plugin root after reading the canonical skill
 - `../../scripts/` for validation and derived-doc generation
 
 If the canonical root skill is unavailable, stop and report that the plugin package is incomplete instead of inventing studio steps.
+
+Maintenance is defined in the canonical root skill; resolve the updater as `../../scripts/skill_update.py`. Do not run a second version check in the wrapper.
