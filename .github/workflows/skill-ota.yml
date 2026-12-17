@@ -56,6 +56,7 @@ jobs:
           set -euo pipefail
           version="$(python -c 'import json; print(json.load(open("skill-update.json"))["version"])')"
           tag="skill-v$version"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then echo "Refusing to reuse an existing release tag"; exit 1; else code=$?; test "$code" -eq 2; fi
           flags=()
           if [[ "$version" == *-* ]]; then flags+=(--prerelease); fi
           gh release create "$tag" dist/skill-codex-game-studios.zip --target "$GITHUB_SHA" --title "Skill $version" --generate-notes "${flags[@]}"

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -158,6 +159,8 @@ def latest(c,channel,authenticated=False):
 def check(c,args):
     if offline() or (args.automatic and not c.get("auto_check",True)):
         return {"status":"SKIPPED","reason":"offline or explicit opt-in required"}
+    if c.get("private") and not args.authenticated:
+        return {"status":"SKIPPED","reason":"private repository requires explicit authenticated opt-in"}
     channel=get_channel(c,args.channel)
     path=cache_root(c)/f"check-{channel}.json"
     cache=cache_read(path)
@@ -326,6 +329,19 @@ def backup_parent(dest):
     return p
 
 
+@contextmanager
+def transaction_lock(parent):
+    lock=parent/".transaction-lock"
+    try:
+        lock.mkdir()
+    except FileExistsError:
+        raise ValueError("another update or interrupted transaction exists; inspect backups before recovery")
+    try:
+        yield
+    finally:
+        lock.rmdir()
+
+
 def swap_tree(dest,stage,backup):
     # Renames occur on the same filesystem; failure restores the old directory.
     moved=False
@@ -345,19 +361,20 @@ def apply_managed(c,source,dest,yes):
         raise ValueError("only isolated managed copies may be applied, with --yes")
     dest=safe_destination(dest,c)
     dest.parent.mkdir(parents=True,exist_ok=True)
-    if dest.exists():
-        verify_install(dest,c)
-    new=config(source/"skill-update.json")
-    if (new["repository"],new["skill"],new["mode"])!=(c["repository"],c["skill"],"managed"):
-        raise ValueError("unrelated staging tree")
-    with tempfile.TemporaryDirectory(dir=dest.parent,prefix=".ota-stage-") as temp:
-        stage=Path(temp)/"payload"
-        shutil.copytree(source,stage)
-        marker={"repository":c["repository"],"skill":c["skill"],"version":new["version"],"files":inventory(stage)}
-        write_json(stage/MARKER,marker)
-        parent=backup_parent(dest)
-        backup=parent/f"backup-{time.time_ns()}"
-        swap_tree(dest,stage,backup)
+    parent=backup_parent(dest)
+    with transaction_lock(parent):
+        if dest.exists():
+            verify_install(dest,c)
+        new=config(source/"skill-update.json")
+        if (new["repository"],new["skill"],new["mode"])!=(c["repository"],c["skill"],"managed"):
+            raise ValueError("unrelated staging tree")
+        with tempfile.TemporaryDirectory(dir=dest.parent,prefix=".ota-stage-") as temp:
+            stage=Path(temp)/"payload"
+            shutil.copytree(source,stage)
+            marker={"repository":c["repository"],"skill":c["skill"],"version":new["version"],"files":inventory(stage)}
+            write_json(stage/MARKER,marker)
+            backup=parent/f"backup-{time.time_ns()}"
+            swap_tree(dest,stage,backup)
     return {"status":"APPLIED","version":new["version"],"destination":str(dest),"backup":str(backup) if backup.exists() else None,"restart_required":True}
 
 
@@ -365,15 +382,16 @@ def rollback(c,dest,yes):
     if c["mode"]!="managed" or not yes:
         raise ValueError("managed copies only; native/checkout uses its own rollback")
     dest=safe_destination(dest,c)
-    current=verify_install(dest,c)
     parent=backup_parent(dest)
-    options=sorted((p for p in parent.glob("backup-*") if p.is_dir() and not linked(p)),reverse=True)
-    if not options:
-        raise ValueError("no managed backup available")
-    old=options[0]
-    previous=verify_install(old,c)
-    new_backup=parent/f"backup-{time.time_ns()}"
-    swap_tree(dest,old,new_backup)
+    with transaction_lock(parent):
+        current=verify_install(dest,c)
+        options=sorted((p for p in parent.glob("backup-*") if p.is_dir() and not linked(p)),reverse=True)
+        if not options:
+            raise ValueError("no managed backup available")
+        old=options[0]
+        previous=verify_install(old,c)
+        new_backup=parent/f"backup-{time.time_ns()}"
+        swap_tree(dest,old,new_backup)
     return {"status":"ROLLED_BACK","from":current["version"],"to":previous["version"],"restart_required":True,"backup":str(new_backup)}
 
 
@@ -437,6 +455,11 @@ def package(c,args):
     required={"SKILL.md","skill-update.json","scripts/skill_update.py"}
     if not required<=set(chosen):
         raise ValueError("missing package files: "+str(required-set(chosen)))
+    for name,path in chosen.items():
+        if path.name=="SKILL.md":
+            header=path.read_text(encoding="utf-8").split("---",2)
+            if len(header)<3 or not re.search(r"(?m)^  version: [\"']?"+re.escape(c["version"])+r"[\"']?\s*$",header[1]):
+                raise ValueError("SKILL.md version differs from release manifest: "+name)
     manifest={"schema":1,"repository":c["repository"],"skill":c["skill"],"version":c["version"],
               "commit":subprocess.check_output(["git","-C",str(repo),"rev-parse","HEAD"],text=True).strip(),
               "files":{name:hash_file(path) for name,path in chosen.items()}}
