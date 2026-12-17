@@ -16,6 +16,8 @@ PLUGIN_NAME = "codex-game-studios"
 MARKETPLACE_NAME = f"{PLUGIN_NAME}-local"
 SKILL_ITEMS = (
     "SKILL.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
     "agents",
     "assets",
     "commands",
@@ -30,6 +32,8 @@ SKILL_ITEMS = (
 PLUGIN_ITEMS = (
     ".codex-plugin",
     "SKILL.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
     "agents",
     "assets",
     "commands",

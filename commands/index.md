@@ -48,6 +48,7 @@
 - `/localize` -> `workflows/localize.md`
 - `/reverse-document` -> `workflows/reverse-document.md`
 - `/design-review` -> `workflows/design-review.md`
+- `/visual-lab` -> `workflows/visual-lab.md`
 
 ## Build
 
@@ -66,6 +67,7 @@
 - `/team-combat` -> `workflows/team-combat.md`
 - `/team-narrative` -> `workflows/team-narrative.md`
 - `/team-live-ops` -> `workflows/team-live-ops.md`
+- `/prototype-arena` -> `workflows/prototype-arena.md`
 
 ## Verify
 
@@ -84,6 +86,12 @@
 - `/story-done` -> `workflows/story-done.md`
 - `/gate-check` -> `workflows/gate-check.md`
 - `/team-qa` -> `workflows/team-qa.md`
+- `/empirical-verify` -> `workflows/empirical-verify.md`
+- `/replay-seed` -> `workflows/replay-seed.md`
+- `/invariant-check` -> `workflows/invariant-check.md`
+- `/adversarial-playtest` -> `workflows/adversarial-playtest.md`
+- `/stress-swarm` -> `workflows/stress-swarm.md`
+- `/overlord` -> `workflows/overlord.md`
 
 ## Ship
 

@@ -52,6 +52,11 @@
 - Need design direction: `/quick-design` or `/design-review`
 - Need bug report: `/bug-report`
 - Need verification: `/qa-plan`, `/smoke-check`, or `/team-qa`
+- Need playable variant comparison: `/prototype-arena`
+- Need actual gameplay evidence: `/empirical-verify`
+- Need adversarial tests: `/adversarial-playtest`, `/invariant-check`, `/stress-swarm`, or `/replay-seed`
+- Need coordinated R&D campaign: `/overlord`
+- Need real render comparison: `/visual-lab`
 - Need release readiness: `/release-checklist` or `/team-release`
 - Need recap: `/retrospective`
 

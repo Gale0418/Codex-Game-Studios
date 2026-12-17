@@ -63,6 +63,7 @@
 | `/localize` | - | `workflows/localize.md` | `localization-lead`, `writer`, `ui-ux`; use when multi-language readiness matters |
 | `/reverse-document` | - | `workflows/reverse-document.md` | `intake-scan`, `architecture`, `docs-release`; use when reconstructing docs from the current state |
 | `/design-review` | - | `workflows/design-review.md` | `game-designer`, `systems-designer`, `creative-director`; use when a design needs a pre-implementation review |
+| `/visual-lab` | - | `workflows/visual-lab.md` | `art-director`, `technical-artist`, `accessibility-specialist`; compare real renders and readable art directions |
 
 ## Build
 
@@ -83,6 +84,7 @@
 | `/team-combat` | - | `workflows/team-combat.md` | `game-rules`, `ai-behavior`, `implementation`; use when combat or rules tuning needs a focused lane |
 | `/team-narrative` | - | `workflows/team-narrative.md` | `narrative-director`, `writer`, `docs-release`; use when narrative content needs a dedicated lane |
 | `/team-live-ops` | - | `workflows/team-live-ops.md` | `live-ops-designer`, `producer`, `qa-regression`; use when live content or ops cadence changes |
+| `/prototype-arena` | - | `workflows/prototype-arena.md` | `prototyper`, `game-designer`, `qa-regression`; compare playable variants under matched constraints |
 
 ## Verify
 
@@ -103,6 +105,12 @@
 | `/story-done` | - | `workflows/story-done.md` | `qa-regression`, `integration`, `docs-release`; use when deciding if a story is finished |
 | `/gate-check` | - | `workflows/gate-check.md` | `qa-regression`, `architecture`, `docs-release`; use when a pass/fail gate decision is needed |
 | `/team-qa` | - | `workflows/team-qa.md` | `qa-regression`, `integration`, `docs-release`; use when the task needs a regression-heavy verification lane |
+| `/empirical-verify` | - | `workflows/empirical-verify.md` | `qa-lead`, `qa-regression`, `integration`; boot, interact with and inspect a game |
+| `/replay-seed` | - | `workflows/replay-seed.md` | `qa-regression`, `gameplay-programmer`, `integration`; retain and rerun a failing seed and action trace |
+| `/invariant-check` | - | `workflows/invariant-check.md` | `systems-designer`, `qa-regression`, `architecture`; test game rules and search counterexamples |
+| `/adversarial-playtest` | - | `workflows/adversarial-playtest.md` | `game-designer`, `ai-programmer`, `qa-regression`; simulate competing play styles and detect boring exploits |
+| `/stress-swarm` | - | `workflows/stress-swarm.md` | `performance-analyst`, `qa-regression`, `integration`; run bounded seeded stress cases and performance experiments |
+| `/overlord` | - | `workflows/overlord.md` | `control-plane`, `creative-director`, `qa-lead`; coordinate bounded research and adversarial verification |
 
 ## Ship
 

@@ -51,6 +51,13 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 1. Generate all game design documents (GDD), dev notes, task plans, and comments in **Traditional Chinese (zh-TW)**.
 2. Preserve standard Taiwanese game development terminology (e.g. `場景`, `著色器`, `Sprite Sheet 貼圖`, `影格`, `碰撞區`).
 
+## Opt-in R&D and empirical QA (OVERLORD)
+
+- For a high-intensity research, adversarial playtest, multi-prototype, or empirical verification request, route through the new registry commands; read only the relevant workflow and references.
+- `/overlord` coordinates opt-in bounded waves; consult `references/overlord/operating-model.md` and `references/overlord/empirical-protocol.md`. Do not change global agent settings or spawn agents just to fill slots.
+- Distinguish framework tests from actual game evidence. Required blocked/unassessed checks prevent completion; do not invent results. Use the project-specific adapter or real browser/engine runner, retain failing seeds and actual screenshots, and request independent review.
+- For design and art, load relevant cards from the knowledge library on demand rather than pasting all terms into every task.
+
 ## Game Engine & Asset Workflows
 
 When working with Godot 4.x or Unity game projects:

@@ -47,8 +47,8 @@
 
 ### Design
 
-- Commands: `/quick-design`, `/review-all-gdds`, `/propagate-design-change`, `/art-bible`, `/asset-spec`, `/asset-audit`, `/ux-design`, `/ux-review`, `/design-system`, `/content-audit`, `/localize`, `/reverse-document`, `/design-review`
-- Workflows: `workflows/quick-design.md`, `workflows/review-all-gdds.md`, `workflows/propagate-design-change.md`, `workflows/art-bible.md`, `workflows/asset-spec.md`, `workflows/asset-audit.md`, `workflows/ux-design.md`, `workflows/ux-review.md`, `workflows/design-system.md`, `workflows/content-audit.md`, `workflows/localize.md`, `workflows/reverse-document.md`, `workflows/design-review.md`
+- Commands: `/quick-design`, `/review-all-gdds`, `/propagate-design-change`, `/art-bible`, `/asset-spec`, `/asset-audit`, `/ux-design`, `/ux-review`, `/design-system`, `/content-audit`, `/localize`, `/reverse-document`, `/design-review`, `/visual-lab`
+- Workflows: `workflows/quick-design.md`, `workflows/review-all-gdds.md`, `workflows/propagate-design-change.md`, `workflows/art-bible.md`, `workflows/asset-spec.md`, `workflows/asset-audit.md`, `workflows/ux-design.md`, `workflows/ux-review.md`, `workflows/design-system.md`, `workflows/content-audit.md`, `workflows/localize.md`, `workflows/reverse-document.md`, `workflows/design-review.md`, `workflows/visual-lab.md`
 - `/quick-design` routes through `workflows/quick-design.md`; `creative-director`, `game-designer`, `ui-ux`; use when a fast design direction is needed
 - `/review-all-gdds` routes through `workflows/review-all-gdds.md`; `creative-director`, `game-designer`, `docs-release`; use when reviewing multiple GDDs or a wider design set
 - `/propagate-design-change` routes through `workflows/propagate-design-change.md`; `producer`, `architecture`, `game-designer`; use when a design change needs to fan out safely
@@ -62,11 +62,12 @@
 - `/localize` routes through `workflows/localize.md`; `localization-lead`, `writer`, `ui-ux`; use when multi-language readiness matters
 - `/reverse-document` routes through `workflows/reverse-document.md`; `intake-scan`, `architecture`, `docs-release`; use when reconstructing docs from the current state
 - `/design-review` routes through `workflows/design-review.md`; `game-designer`, `systems-designer`, `creative-director`; use when a design needs a pre-implementation review
+- `/visual-lab` routes through `workflows/visual-lab.md`; `art-director`, `technical-artist`, `accessibility-specialist`; compare real renders and readable art directions
 
 ### Build
 
-- Commands: `/dev-story`, `/prototype`, `/code-review`, `/bug-intake`, `/bug-report`, `/bug-triage`, `/consistency-check`, `/tech-debt`, `/team-ui`, `/team-polish`, `/team-audio`, `/team-level`, `/team-combat`, `/team-narrative`, `/team-live-ops`
-- Workflows: `workflows/dev-story.md`, `workflows/prototype.md`, `workflows/code-review.md`, `workflows/bug-intake.md`, `workflows/bug-report.md`, `workflows/bug-triage.md`, `workflows/consistency-check.md`, `workflows/tech-debt.md`, `workflows/team-ui.md`, `workflows/team-polish.md`, `workflows/team-audio.md`, `workflows/team-level.md`, `workflows/team-combat.md`, `workflows/team-narrative.md`, `workflows/team-live-ops.md`
+- Commands: `/dev-story`, `/prototype`, `/code-review`, `/bug-intake`, `/bug-report`, `/bug-triage`, `/consistency-check`, `/tech-debt`, `/team-ui`, `/team-polish`, `/team-audio`, `/team-level`, `/team-combat`, `/team-narrative`, `/team-live-ops`, `/prototype-arena`
+- Workflows: `workflows/dev-story.md`, `workflows/prototype.md`, `workflows/code-review.md`, `workflows/bug-intake.md`, `workflows/bug-report.md`, `workflows/bug-triage.md`, `workflows/consistency-check.md`, `workflows/tech-debt.md`, `workflows/team-ui.md`, `workflows/team-polish.md`, `workflows/team-audio.md`, `workflows/team-level.md`, `workflows/team-combat.md`, `workflows/team-narrative.md`, `workflows/team-live-ops.md`, `workflows/prototype-arena.md`
 - `/dev-story` routes through `workflows/dev-story.md`; `implementation`, `integration`, `qa-regression`; use when turning a story into a safe patch plan
 - `/prototype` routes through `workflows/prototype.md`; `prototyper`, `game-designer`, `implementation`; use when a hypothesis needs a small proof of concept
 - `/code-review` routes through `workflows/code-review.md`; `qa-regression`, `architecture`, `docs-release`; use when implementation needs bug and regression review
@@ -82,11 +83,12 @@
 - `/team-combat` routes through `workflows/team-combat.md`; `game-rules`, `ai-behavior`, `implementation`; use when combat or rules tuning needs a focused lane
 - `/team-narrative` routes through `workflows/team-narrative.md`; `narrative-director`, `writer`, `docs-release`; use when narrative content needs a dedicated lane
 - `/team-live-ops` routes through `workflows/team-live-ops.md`; `live-ops-designer`, `producer`, `qa-regression`; use when live content or ops cadence changes
+- `/prototype-arena` routes through `workflows/prototype-arena.md`; `prototyper`, `game-designer`, `qa-regression`; compare playable variants under matched constraints
 
 ### Verify
 
-- Commands: `/qa-plan`, `/smoke-check`, `/regression-suite`, `/soak-test`, `/test-setup`, `/test-helpers`, `/test-flakiness`, `/test-evidence-review`, `/playtest-report`, `/balance-check`, `/perf-profile`, `/story-readiness`, `/story-done`, `/gate-check`, `/team-qa`
-- Workflows: `workflows/qa-plan.md`, `workflows/smoke-check.md`, `workflows/regression-suite.md`, `workflows/soak-test.md`, `workflows/test-setup.md`, `workflows/test-helpers.md`, `workflows/test-flakiness.md`, `workflows/test-evidence-review.md`, `workflows/playtest-report.md`, `workflows/balance-check.md`, `workflows/perf-profile.md`, `workflows/story-readiness.md`, `workflows/story-done.md`, `workflows/gate-check.md`, `workflows/team-qa.md`
+- Commands: `/qa-plan`, `/smoke-check`, `/regression-suite`, `/soak-test`, `/test-setup`, `/test-helpers`, `/test-flakiness`, `/test-evidence-review`, `/playtest-report`, `/balance-check`, `/perf-profile`, `/story-readiness`, `/story-done`, `/gate-check`, `/team-qa`, `/empirical-verify`, `/replay-seed`, `/invariant-check`, `/adversarial-playtest`, `/stress-swarm`, `/overlord`
+- Workflows: `workflows/qa-plan.md`, `workflows/smoke-check.md`, `workflows/regression-suite.md`, `workflows/soak-test.md`, `workflows/test-setup.md`, `workflows/test-helpers.md`, `workflows/test-flakiness.md`, `workflows/test-evidence-review.md`, `workflows/playtest-report.md`, `workflows/balance-check.md`, `workflows/perf-profile.md`, `workflows/story-readiness.md`, `workflows/story-done.md`, `workflows/gate-check.md`, `workflows/team-qa.md`, `workflows/empirical-verify.md`, `workflows/replay-seed.md`, `workflows/invariant-check.md`, `workflows/adversarial-playtest.md`, `workflows/stress-swarm.md`, `workflows/overlord.md`
 - `/qa-plan` routes through `workflows/qa-plan.md`; `qa-lead`, `qa-regression`, `docs-release`; use when the test matrix or gate needs planning
 - `/smoke-check` routes through `workflows/smoke-check.md`; `qa-regression`, `integration`, `docs-release`; use for a quick sanity check
 - `/regression-suite` routes through `workflows/regression-suite.md`; `qa-lead`, `qa-regression`, `integration`; use for a deeper regression pass
@@ -102,6 +104,12 @@
 - `/story-done` routes through `workflows/story-done.md`; `qa-regression`, `integration`, `docs-release`; use when deciding if a story is finished
 - `/gate-check` routes through `workflows/gate-check.md`; `qa-regression`, `architecture`, `docs-release`; use when a pass/fail gate decision is needed
 - `/team-qa` routes through `workflows/team-qa.md`; `qa-regression`, `integration`, `docs-release`; use when the task needs a regression-heavy verification lane
+- `/empirical-verify` routes through `workflows/empirical-verify.md`; `qa-lead`, `qa-regression`, `integration`; boot, interact with and inspect a game
+- `/replay-seed` routes through `workflows/replay-seed.md`; `qa-regression`, `gameplay-programmer`, `integration`; retain and rerun a failing seed and action trace
+- `/invariant-check` routes through `workflows/invariant-check.md`; `systems-designer`, `qa-regression`, `architecture`; test game rules and search counterexamples
+- `/adversarial-playtest` routes through `workflows/adversarial-playtest.md`; `game-designer`, `ai-programmer`, `qa-regression`; simulate competing play styles and detect boring exploits
+- `/stress-swarm` routes through `workflows/stress-swarm.md`; `performance-analyst`, `qa-regression`, `integration`; run bounded seeded stress cases and performance experiments
+- `/overlord` routes through `workflows/overlord.md`; `control-plane`, `creative-director`, `qa-lead`; coordinate bounded research and adversarial verification
 
 ### Ship
 
