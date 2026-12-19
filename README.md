@@ -46,4 +46,4 @@ Opt in with `/overlord` for bounded research and adversarial verification, or us
 
 ## Skill maintenance
 
-Optional daily update notice, verified release staging, channel selection, offline doctor and upstream comparison: [SKILL-MAINTENANCE.md](SKILL-MAINTENANCE.md). Existing local-plugin installs use the original installer after staging; never overwrite the active plugin.
+[Check and verify a release](SKILL-MAINTENANCE.md), then use the studio installer to apply it.

@@ -71,12 +71,20 @@ try {
       }
       for (const check of phase.assertions) {
         const locator = page.locator(check.selector);
+        const deadline = performance.now() + timeout;
         let observed;
-        if (check.kind === "visible") observed = await locator.isVisible();
-        else if (check.kind === "text") observed = await locator.innerText();
-        else if (check.kind === "attribute") observed = await locator.getAttribute(check.name);
-        else if (check.kind === "count") observed = await locator.count();
-        else throw new Error("unsupported assertion kind: " + check.kind);
+        // A visible element may still show the previous simulation tick.
+        do {
+          const remaining = Math.ceil(deadline - performance.now());
+          if (remaining <= 0) break;
+          if (check.kind === "visible") observed = await locator.isVisible();
+          else if (check.kind === "text") observed = await locator.innerText({ timeout: remaining });
+          else if (check.kind === "attribute") observed = await locator.getAttribute(check.name, { timeout: remaining });
+          else if (check.kind === "count") observed = await locator.count();
+          else throw new Error("unsupported assertion kind: " + check.kind);
+          if (observed === check.expected) break;
+          await new Promise(resolve => setTimeout(resolve, Math.min(50, deadline - performance.now())));
+        } while (performance.now() < deadline);
         const pass = observed === check.expected;
         record.assertions.push({ ...check, observed, pass });
         if (!pass) failed = true;
