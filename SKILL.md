@@ -60,6 +60,11 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 - Distinguish framework tests from actual game evidence. Required blocked/unassessed checks prevent completion; do not invent results. Use the project-specific adapter or real browser/engine runner, retain failing seeds and actual screenshots, and request independent review.
 - For design and art, load relevant cards from `references/overlord/game-feel.md` and `references/overlord/visual-techniques.md` on demand rather than pasting all terms into every task. Consult `references/genres/README.md` for matching genre guidance when needed.
 
+## Opt-in WORLD WALKER
+
+- For a lifeless world, travelogue, worldbuilding, reference interpretation or causal/immersive design gap, route to `/world-walker`. Read `references/world-walker/README.md`, the field protocol and only selected expert cards; do not load all cards by default.
+- Distinguish IMAGINED, DOCUMENTED, OBSERVED and UNKNOWN; favor meaningful player-visible results and minimum necessary simulation. Reuse Visual Lab and empirical QA for actual verification. Keep scope, approval, independent-review and budget boundaries; no automatic Mission Center lifecycle changes.
+
 ## Game Engine & Asset Workflows
 
 When working with Godot 4.x or Unity game projects:

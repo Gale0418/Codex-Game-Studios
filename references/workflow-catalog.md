@@ -138,3 +138,10 @@
 - Purpose: run a focused lane for UI, QA, release, polish, audio, level, or combat work.
 - Inputs: affected files, player impact, constraints, verification needs.
 - Outputs: lane decisions, patch notes, verification notes, residual risk.
+
+## WORLD WALKER discovery flow
+
+- Purpose: find player-visible world, causal, cultural and spatial gaps using selected lenses.
+- Inputs: core loop, canon, baseline, constraints, selected cards.
+- Outputs: evidence-tagged field report, low-cost alternatives, chosen slice and verification handoff.
+- Front door: `/world-walker`; use existing Visual Lab and OVERLORD for real verification.

@@ -43,3 +43,7 @@
 ## OVERLORD — 研究開発・実証 QA
 
 `/overlord` は予算と停止条件付きの研究・敵対的テスト用です。個別に `/prototype-arena`、`/visual-lab`、`/empirical-verify`、`/invariant-check`、`/adversarial-playtest`、`/stress-swarm`、`/replay-seed` を利用できます。Skill のルーティング意図であり、ホストのネイティブコマンドを保証するものではありません。[運用モデル](references/overlord/operating-model.md)・[テストプロトコル](references/overlord/empirical-protocol.md) を参照してください。実際のゲーム検証にはプロジェクト用アダプターが必要です。
+
+## WORLD WALKER — 世界探索
+
+`/world-walker` で世界の生活・空間・因果関係を調査します。[18 種の専門家カード](references/world-walker/README.md)から必要な視点のみを選び、想像と実測を区別します。承認済みの実装・検証は既存のスタジオ工程を使います。

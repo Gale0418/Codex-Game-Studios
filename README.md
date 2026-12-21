@@ -47,3 +47,7 @@ Opt in with `/overlord` for bounded research and adversarial verification, or us
 ## Skill maintenance
 
 [Check and verify a release](SKILL-MAINTENANCE.md), then use the studio installer to apply it.
+
+## WORLD WALKER — lived-world exploration
+
+Use `/world-walker` (a Skill routing intent) to discover lifeless-world, spatial and causal gaps with dynamically selected experts. 18 original expert cards, including novelist and artist, load only on demand. Separate imagined scenarios from actual build evidence; prefer player-visible impact and minimal complexity. See [expert index](references/world-walker/README.md), [field protocol](references/world-walker/field-protocol.md), and [synthetic example](examples/world-walker/README.md). Implementation remains approval-bound and uses existing studio verification.

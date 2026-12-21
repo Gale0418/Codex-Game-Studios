@@ -97,3 +97,5 @@
 - `production/` for stage state and handoff notes.
 - `runtime/` for session policy and execution-time templates.
 - `runtime/hook-map.md` for execution lifecycle notes.
+
+- `templates/world-walker-report.md` for evidence-tagged world discovery and prioritized handoff.
