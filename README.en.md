@@ -29,6 +29,10 @@ This is a Codex-first game studio shell for routing, wave-based work, monitoring
 - `Decide whether this task needs parallel agents.`
 - `Please let the AI infer the next safe workflow.`
 
+## Optional product polish
+
+Use `/team-polish` and the [Product Excellence / Full Capability extension](references/product-polish.md) for explicit final refinement. Keep ordinary fixes lightweight.
+
 ## Notes
 
 - This pack was adapted from the Claude Game Studio concept and structure, then reorganized for Codex.

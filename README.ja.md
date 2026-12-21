@@ -35,6 +35,10 @@
 - 迷ったら AI にそのまま依頼して、安全な lane を選ばせてください。
 - Fast Entry: 対象 workspace に `AGENTS.md` がある場合だけ先に読み、その後 `SKILL.md` と `references/codex-first.md` を読んで 1 本の workflow に絞って進めます。
 
+## 任意の製品仕上げ
+
+`/team-polish` から [Product Excellence / Full Capability](references/product-polish.md) を利用できます。実際のゲームを検証し、既存の承認・品質ゲートを維持します。
+
 ## ライセンス
 
 - MIT License

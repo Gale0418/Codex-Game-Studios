@@ -129,6 +129,8 @@ if [ -n "$legacy_refs" ]; then
   fail "legacy absolute links found; use relative paths"
 fi
 
+"$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_product_polish.py" || fail "Product polish contract tests failed"
+
 template_inputs=(
   "$ROOT/SKILL.md"
   "$ROOT/references"/*.md

@@ -10,6 +10,7 @@
   - research variants, visual experiments, adversarial gameplay, invariant testing, replay, stress or actual game verification -> the matching OVERLORD workflow in the registry; choose `/overlord` only for a broad coordinated campaign
   - a direct user command -> open the matching workflow from `references/command-registry.md`
 - Open `references/command-registry.md` only when you need exact command routing or aliases.
+- Explicit product excellence / four-kings polish -> `workflows/team-polish.md` and `references/product-polish.md`. Full-capability requests add that reference's overlay to the selected lane, not a second workflow.
 
 ## Full Studio Audit
 

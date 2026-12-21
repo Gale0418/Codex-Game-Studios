@@ -139,6 +139,9 @@ if ($LegacyMatches) {
   Fail 'legacy absolute links found; use relative paths'
 }
 
+& $PythonCommand -m unittest discover -s (Join-Path $Root 'tests') -p 'test_product_polish.py'
+if ($LASTEXITCODE -ne 0) { Fail 'Product polish contract tests failed' }
+
 $TemplateFiles = @()
 $TemplateFiles += Get-Item -Path (Join-Path $Root 'SKILL.md')
 if (Test-Path $AgentsPath) {

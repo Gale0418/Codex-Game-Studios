@@ -63,6 +63,10 @@ python3 scripts/install.py
 
 ---
 
+## 🎨 四天王與全能力動員
+
+啟用 Skill 後，可用 `/team-polish` 或說「四天王／極致產品」，選擇審美、體驗、價值與樂趣累積精修。說「盡可能把你所有能力都用上」可在目前流程盤點適用能力；不額外擴權或自動啟動所有代理。沿用真實遊戲與獨立驗收。詳見[遊戲專用精修協議](references/product-polish.md)。
+
 ## 📄 授權條款
 
 本專案採用 [MIT License](LICENSE) 條款開源發布。

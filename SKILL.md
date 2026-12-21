@@ -46,6 +46,11 @@ If the user asks how to use the skill, explain that they can either:
 - Prefer narrow diffs over broad refactors.
 - Validate with tests or `scripts/validate_studio.sh` / `scripts/validate_studio.cmd`.
 
+## Optional product polish and capability mobilization
+
+- For explicit final product refinement, four-kings polish, `/product-excellence` or a selected visual/UX/value/delight pass, use the existing `/team-polish` lane with `references/product-polish.md`. Normal small cleanup stays lightweight. Semantic aliases are Skill routing intents, not native slash commands.
+- When the user requests 「盡可能把你所有能力都用上」 or `/full-capability`, apply the capability overlay in that reference to the *current* lane; do not change its goal or require all four polish passes. Quoted/negated requests do not activate it; read-only stays read-only. Use only authorized relevant tools, not more agents for their own sake.
+
 ## Language & Communication Protocol
 
 When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain this language context across all studio workflows:

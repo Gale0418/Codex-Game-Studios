@@ -29,6 +29,10 @@ This repo is a Codex-first game-dev studio shell with routing, waves, monitors, 
 - `Decide whether this task needs parallel agents.`
 - `Please let the AI infer the next safe workflow.`
 
+## Optional product polish
+
+Invoke `/team-polish` for the existing refinement lane. Explicit `/product-excellence` (semantic shorthand) selects the four cumulative passes, and `盡可能把你所有能力都用上` selects the full-capability overlay for the current lane. See [game product polish](references/product-polish.md). No new native command or task system.
+
 ## Notes
 
 - This pack was adapted from the Claude Game Studio concept and structure, then reorganized for Codex.
