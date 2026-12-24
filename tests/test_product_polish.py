@@ -40,5 +40,26 @@ class ProductPolishTests(unittest.TestCase):
         for rel in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
             self.assertIn("test_product_polish.py", (ROOT / rel).read_text(encoding="utf-8"))
 
+class BoringPathAuditContractTests(unittest.TestCase):
+    def test_existing_adversarial_route_uses_boring_path_protocol(self):
+        workflow = (ROOT / "workflows/adversarial-playtest.md").read_text(encoding="utf-8")
+        command = (ROOT / "commands/adversarial-playtest.md").read_text(encoding="utf-8")
+        protocol = (ROOT / "references/overlord/boring-path-audit.md").read_text(encoding="utf-8")
+        self.assertIn("boring-path-audit.md", workflow)
+        self.assertIn("boring-path-audit.md", command)
+        for term in ("AFK", "One-button", "Hoard-and-overlevel", "Counterexample", "human player", "NOT ASSESSED"):
+            self.assertIn(term, protocol)
+
+    def test_no_automatic_punishment_or_false_quality_claim(self):
+        protocol = (ROOT / "references/overlord/boring-path-audit.md").read_text(encoding="utf-8")
+        for term in ("legitimate high-skill", "idle/incremental", "accessibility", "intended core-loop", "held-out seeds", "not proof", "live"):
+            self.assertIn(term, protocol)
+        evidence = (ROOT / "templates/overlord-evidence.md").read_text(encoding="utf-8")
+        self.assertIn("Optional boring-path audit", evidence)
+        self.assertIn("Actual gameplay build", evidence)
+        sample = (ROOT / "examples/overlord/boring-path-case.md").read_text(encoding="utf-8")
+        self.assertIn("IMAGINED", sample)
+        self.assertIn("NOT ASSESSED", sample)
+
 if __name__ == "__main__":
     unittest.main()

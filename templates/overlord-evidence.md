@@ -16,6 +16,17 @@
 
 - Original trace, minimized trace, failed-before / passed-after evidence, held-out seeds:
 
+## Optional boring-path audit (only when requested or relevant)
+
+- Intended player loop / stated genre promises / valid accessibility or automation paths:
+- Actual gameplay build, matched seeds, scenarios, input actions, bot policy and execution status:
+
+| Policy / scenario | Reward / progress per active and wall time | Risk / repetition / meaningful decisions | Counterexample / classification | Observed trace / verdict |
+| --- | --- | --- | --- | --- |
+| Intended / boring / creative | | | Legit mastery / intended idle / degenerate / exploit / unknown | |
+
+- Remedies compared (preserve / improve alternatives / fix exploit), regression and held-out cases, human-play status:
+
 ## Performance
 
 - Scenario and settings, sample count, frame-time p50/p95/p99, memory, CPU/GPU, limits and comparison:

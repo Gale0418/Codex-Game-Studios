@@ -26,9 +26,9 @@
 ## Steps
 
 1. Define a measurable intended player loop, objective and fairness constraints. Separate bot simulation from human play; operate only against authorized local/test environments.
-2. Implement diverse policies (random, greedy, cautious, camper, explorer, speedrunner, resource hoarder, adversarial boundary tester) with recorded policy and fixed seeds; use scripts/swarm_runner.py or native simulation with appropriate run budget.
-3. Compare outcome distribution, win rate, time-to-goal, actions per decision, strategy diversity and exploit traces. A strong strategy is not automatically a bug; distinguish skillful depth from low-risk repetitive dominance.
-4. Make targeted tuning or systemic changes, use independent held-out seeds and human playtests, preserve counterexamples as regressions.
+2. Implement diverse policies (random, greedy, cautious, camper, explorer, speedrunner, resource hoarder, adversarial boundary tester) with recorded policy and fixed seeds; use scripts/swarm_runner.py or native simulation with appropriate run budget. For **「最無聊但最有效的過關方式」** or strategy collapse, load `references/overlord/boring-path-audit.md`: compare intended play, cheap/boring optimal play and a distinct creative route, including AFK, one-button spam, corner-camping, safe farming or reset loops only where relevant.
+3. Compare outcome distribution, win rate, time-to-goal, actions per decision, strategy diversity and exploit traces. Distinguish actual reward-per-active-minute from reward-per-wall-minute, test counterexamples and scenario breadth, and label imagined vs observed play. A strong strategy is not automatically a bug: honor intentional idle/automation, low-stress accessibility and high-skill mastery; distinguish legitimate choice from unintended low-risk repetitive dominance.
+4. Choose to preserve, improve competing routes, tune incentives or fix a confirmed exploit; avoid punitive grind and removing creative play. Make only approved targeted changes, use independent held-out seeds and human playtests, and preserve verified counterexamples as regressions.
 
 ## Outputs
 

@@ -48,6 +48,10 @@ Invoke `/team-polish` for the existing refinement lane. Explicit `/product-excel
 
 Opt in with `/overlord` for bounded research and adversarial verification, or use `/prototype-arena`, `/visual-lab`, `/empirical-verify`, `/invariant-check`, `/adversarial-playtest`, `/stress-swarm` and `/replay-seed` individually. Commands are Skill routing intents, not guarantees of native host slash commands. Keep normal work lightweight. See [operating model](references/overlord/operating-model.md) and [adapter protocol](references/overlord/empirical-protocol.md). Real game verification requires a project-specific adapter or browser/engine runner; the demo is not a test of your game. No external/live-service load tests.
 
+## Boring Path Red Team
+
+Use the existing `/adversarial-playtest` with [boring-path audit](references/overlord/boring-path-audit.md) to search for the lowest-effort, least-interesting way to win: AFK, spam, camping, repetitive farming, shortcutting the core loop or reset abuse. Compare actual seeded runs against intended play and legitimate mastery, avoid penalizing accessibility/idle/optimization genres, and preserve human-fun uncertainty. See [synthetic case](examples/overlord/boring-path-case.md).
+
 ## Skill maintenance
 
 [Check and verify a release](SKILL-MAINTENANCE.md), then use the studio installer to apply it.
