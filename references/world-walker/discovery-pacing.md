@@ -13,7 +13,7 @@ Optional world-design lens under [WORLD WALKER](README.md) and the existing [Tea
 
 ## Intent and evidence boundary
 
-Start from the actual game loop, player agency, canon, audience, supported camera, walking/running/ship/flying speeds, route graph, loading/fast travel and intended map scope. Confirm whether the target is an explorable **gameplay map** or only a cinematic vista / concept city / background. In the latter, audit scene readability and promises, not imaginary walkable content. Before any work, distinguish IMAGINED design from DOCUMENTED source and OBSERVED build/play; if no runnable level/adapter, exploration quality is NOT ASSESSED.
+Start from the user's actual game loop and approved scope, player agency, canon, audience, supported camera, walking/running/ship/flying speeds, route graph, loading/fast travel and intended map scope. Confirm whether the target is an explorable **gameplay map** or only a cinematic vista / concept city / background. In the latter, audit scene readability and promises, not imaginary walkable content. Before any work, distinguish IMAGINED design from DOCUMENTED source and OBSERVED build/play; if no runnable level/adapter, exploration quality is NOT ASSESSED.
 
 ## Multi-scale weaving
 
