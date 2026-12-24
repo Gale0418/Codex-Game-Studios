@@ -46,4 +46,4 @@ Opt in with `/overlord` for bounded research and adversarial verification, or us
 
 ## WORLD WALKER — lived-world exploration
 
-Use `/world-walker` for evidence-tagged world discovery. Select only relevant lenses from the [18 expert cards](references/world-walker/README.md), then hand approved work to existing studio verification. No compulsory full simulation or native slash-command guarantee.
+Use `/world-walker` for evidence-tagged world discovery. Select only relevant lenses from the [19 expert cards](references/world-walker/README.md), then hand approved work to existing studio verification. No compulsory full simulation or native slash-command guarantee.

@@ -14,7 +14,7 @@
 
 ## Trigger
 
-- World feels empty, generic, inconsistent, or visually implausible; travelogue, inhabitant exploration, worldbuilding, environmental story, counterfactual observation or reference interpretation.
+- World feels empty, generic, inconsistent, visually implausible, or a large map lacks unexpected discoveries; consult [Discovery Pacing Audit](../references/world-walker/discovery-pacing.md) when the question is about POI density or surprise placement; travelogue, inhabitant exploration, worldbuilding, environmental story, counterfactual observation or reference interpretation.
 
 ## Primary lane
 

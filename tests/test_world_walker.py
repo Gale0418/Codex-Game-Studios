@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WW = ROOT / "references" / "world-walker"
-EXPECTED = ['novelist','artist','anthropologist','archaeologist','ecologist','urban-planner','systems-engineer','economist','physicist','soundscape-designer','psychologist','behaviorist','director','wildcard','maintainer','curious-child','local-resident','futurist']
+EXPECTED = ['novelist','artist','anthropologist','archaeologist','ecologist','urban-planner','systems-engineer','economist','physicist','soundscape-designer','psychologist','behaviorist','director','wildcard','maintainer','curious-child','local-resident','futurist','exploration-director']
 
 def read(path):
     return path.read_text(encoding="utf-8")
@@ -53,6 +53,33 @@ class WorldWalkerContract(unittest.TestCase):
         for path in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
             self.assertIn("test_world_walker.py", read(ROOT / path))
         self.assertIn('"references"', read(ROOT / "scripts" / "install.py"))
+
+
+class DiscoveryPacingContract(unittest.TestCase):
+    def test_optional_route_and_specialist(self):
+        protocol = read(WW / "discovery-pacing.md")
+        for term in ("POI", "Discovery Pacing", "Curiosity-Driven Exploration", "NOT ASSESSED",
+                     "route", "meaningful", "negative space", "counterexample"):
+            self.assertIn(term.casefold(), protocol.casefold())
+        self.assertIn("not a universal", protocol.lower())
+        for path in ("SKILL.md", "workflows/world-walker.md", "workflows/team-level.md",
+                     "references/world-walker/README.md", "commands/world-walker.md"):
+            self.assertIn("discovery-pacing.md", read(ROOT / path), path)
+        card = read(WW / "experts" / "exploration-director.md")
+        for section in ("When to load", "Professional vocabulary", "Lens prompt (zh-TW)",
+                        "Deliverable", "Verification", "Sources"):
+            self.assertIn("## " + section, card)
+        self.assertIn("D1", read(WW / "sources.md"))
+
+    def test_requires_actual_game_and_allows_intentional_quiet(self):
+        protocol = read(WW / "discovery-pacing.md")
+        for phrase in ("negative space", "actual", "travel", "first visit",
+                       "user", "representative", "no new", "stop"):
+            self.assertIn(phrase.casefold(), protocol.casefold())
+        example = read(ROOT / "examples" / "world-walker" / "discovery-pacing-case.md")
+        self.assertIn("IMAGINED", example)
+        self.assertIn("NOT ASSESSED", example)
+        self.assertIn("no actual", example.lower())
 
 if __name__ == "__main__":
     unittest.main()

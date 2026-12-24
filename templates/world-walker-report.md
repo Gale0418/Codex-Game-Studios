@@ -22,6 +22,14 @@
 - Selected representation tier and smallest approved slice:
 - Canon, accessibility, pacing and core-loop check:
 
+## Optional Discovery Pacing route audit
+
+| Actual route / mode | Speed / view / first visit | Signal -> player choice | Meaningful reveal / payoff | Purposeful quiet / repeated content / false promise | OBSERVED / IMAGINED / UNKNOWN and artifact | Smallest improvement |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
+
+- Compare no change, cheap cue/signpost, and genuinely distinct experience. No fixed POI-per-distance target.
+
 ## Acceptance and evidence
 
 | Criterion / build | Baseline and method / seed | Expected | Actual / artifact | PASS / FAIL / BLOCKED / NOT ASSESSED |

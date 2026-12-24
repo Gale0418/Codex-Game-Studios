@@ -62,7 +62,7 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 
 ## Opt-in WORLD WALKER
 
-- For a lifeless world, travelogue, worldbuilding, reference interpretation or causal/immersive design gap, route to `/world-walker`. Read `references/world-walker/README.md`, the field protocol and only selected expert cards; do not load all cards by default.
+- For a lifeless world, travelogue, worldbuilding, reference interpretation or causal/immersive design gap, route to `/world-walker`. For overly empty or predictable large maps use optional `references/world-walker/discovery-pacing.md`, sampling routes and actual payoffs rather than uniformly sprinkling POIs. Read `references/world-walker/README.md`, the field protocol and only selected expert cards; do not load all cards by default.
 - Distinguish IMAGINED, DOCUMENTED, OBSERVED and UNKNOWN; favor meaningful player-visible results and minimum necessary simulation. Reuse Visual Lab and empirical QA for actual verification. Keep scope, approval, independent-review and budget boundaries; no automatic Mission Center lifecycle changes.
 
 ## Game Engine & Asset Workflows

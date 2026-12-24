@@ -18,6 +18,8 @@ Compare imagined scenes to actual source, assets, runtime and player-facing evid
 - OBSERVED: actual run or inspected output; attach build identity, seed/steps/settings, artifact and result. Screenshots alone do not verify interaction or causal logic.
 - UNKNOWN: missing or contradictory evidence; specify next check. For test outcomes use the existing PASS / FAIL / BLOCKED / NOT ASSESSED contract; do not relabel unknowns as passes.
 
+For explorable large levels, optionally use [Discovery Pacing Audit](discovery-pacing.md): sample routes, traversal speeds, actual clues and payoffs, intentional quiet, unreachable promises and repeat visits. Do not confuse 2D map area or item counts with player experience; no fixed encounter-per-distance/time mandate.
+
 Draw a small cause -> state -> observable cue -> player consequence chain. Check reverse causation (what else could explain it?), no-input/leave-return continuity if relevant, trace/aftermath, remove-one-feature (ablation), and unprimed review. The blind critic sees the target, acceptance criteria and actual outputs, not the creator's explanation. A second persona of the same model/session is not independent.
 
 ## 4. Collision and prioritization

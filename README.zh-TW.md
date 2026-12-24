@@ -77,4 +77,8 @@ python3 scripts/install.py
 
 ## 🌏 WORLD WALKER 世界漫遊者
 
-使用 `/world-walker`（Skill 路由意圖）進行遊記、世界觀、空間與因果缺口探索。18 張專家提示卡按問題選擇，不等於 18 個子代理。先分離想像、文件、實際觀察與未知，再挑選玩家可感知且成本最低的改善。實作遵循授權並沿用 Visual Lab／OVERLORD 實證驗收。詳見[專家索引](references/world-walker/README.md)、[勘察協議](references/world-walker/field-protocol.md)、[合成範例](examples/world-walker/README.md)。
+使用 `/world-walker`（Skill 路由意圖）進行遊記、世界觀、空間與因果缺口探索。19 張專家提示卡按問題選擇，不等於 18 個子代理。先分離想像、文件、實際觀察與未知，再挑選玩家可感知且成本最低的改善。實作遵循授權並沿用 Visual Lab／OVERLORD 實證驗收。詳見[專家索引](references/world-walker/README.md)、[勘察協議](references/world-walker/field-protocol.md)、[合成範例](examples/world-walker/README.md)。
+
+## 🔭 DISCOVERY PACING 探索驚喜節奏
+
+地圖大卻沒有驚喜、只能反覆撿相同物品，或玩家跑很遠卻沒有新的發現時，使用 WORLD WALKER 的[探索發現節奏稽核](references/world-walker/discovery-pacing.md)與探索節奏設計師。從實際可能路線、交通速度、地標、線索、意外回報及有目的的留白分析，而不是每 40 秒強迫放寶箱；編輯與實證沿用 Team Level、Visual Lab 與既有驗收。未實測不宣稱有趣。

@@ -8,7 +8,8 @@ Read this index, then only the cards needed by the question. Always start from t
 
 - Light: one or two lenses for a narrow gap. Standard: novelist (if a world/life question), one or two distinct causal/domain lenses, and a skeptic; include artist if spatial/visual fidelity is central. Broader exploration: 3–5 lenses, optionally wildcard; select a deliberately different feasible alternative when it can change a decision. These counts guide reading, not agent allocation.
 - If user asks explicitly for an expert, include it unless irrelevant/blocked; explain any omission. Name the reason and expected distinct finding for each selected lens. Collapse redundant lenses; stop loading cards when the question is answered.
-- Visual reference / 3D: artist + physicist or maintainer; hand off to existing Visual Lab. Culture/history: novelist + anthropologist/archaeologist. Living ecosystem: ecologist + behaviorist + systems engineer. Cities: urban planner + maintainer/anthropologist + systems engineer. Economy/management: economist + systems engineer + local resident. Racing/action: artist or director + physicist + psychologist; do not force civilization design. Relaxing/exploration: novelist + soundscape designer + curious observer. Abstract, puzzle, menu or competitive games: focus on interactions and player mental model; skip literal autonomous life if it conflicts with the rules.
+- Visual reference / 3D: artist + physicist or maintainer; hand off to existing Visual Lab.
+- Large map feels empty, repetitive, too predictable or rewards the wrong detours: load [Discovery Pacing Audit](discovery-pacing.md) and the exploration-director card; optionally combine urban planner, novelist, soundscape designer or curious observer. Sample actual possible routes instead of uniform POI placement. Culture/history: novelist + anthropologist/archaeologist. Living ecosystem: ecologist + behaviorist + systems engineer. Cities: urban planner + maintainer/anthropologist + systems engineer. Economy/management: economist + systems engineer + local resident. Racing/action: artist or director + physicist + psychologist; do not force civilization design. Relaxing/exploration: novelist + soundscape designer + curious observer. Abstract, puzzle, menu or competitive games: focus on interactions and player mental model; skip literal autonomous life if it conflicts with the rules.
 - Keep a skeptic (can be another selected lens) to challenge the cheapest plausible alternative, the cost and the actual player value. Wildcard is for discovery, not a required extra agent.
 - Apply existing approval, six-slot waves, ownership and budget controls for real agents. No hidden agent dispatch, global config changes or MissionCenter writes. Use serial reasoning when no independent agent is available and disclose that.
 - Source notes in [sources.md](sources.md) are concept provenance, not evidence that the workflow improves games.
@@ -17,6 +18,7 @@ Read this index, then only the cards needed by the question. Always start from t
 
 | Lens | Route signal |
 | --- | --- |
+| [探索節奏設計師 / Discovery Director](experts/exploration-director.md) | 大型地圖、好奇路線、探索節奏、地標、驚喜與留白 |
 | [小說家 / Novelist](experts/novelist.md) | 故事、居民日常、場景動機 |
 | [藝術家 / Artist](experts/artist.md) | 美術參考、3D 結構、空間辨識 |
 | [人類學家 / Anthropologist](experts/anthropologist.md) | 文化、居民差異、社會制度 |

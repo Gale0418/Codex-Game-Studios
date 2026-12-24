@@ -25,3 +25,7 @@ Checked 2026-12-21. References inform independently written prompts; they are no
 - C6 — [Would you play a game where the world evolves even if you do nothing?](https://www.reddit.com/r/GameDevelopment/comments/1rksqvs/would_you_play_a_game_where_the_world_evolves/) (2026-03-04): replies challenge the absence of an engaging player loop. Adopt explicit core-loop and fun check.
 
 Other terms in cards (e.g. failure recovery, material flow, causal graphs, scenario planning, technical art) are general domain vocabulary and original applications, not claims of exhaustive research or direct extraction from the listed sources.
+
+## Discovery Pacing / exploration-design expansion (checked 2026-12-24)
+
+- D1 — [Discovery Pacing Audit](discovery-pacing.md) incorporates original synthesis of Miyazaki (PlayStation, 2022), Outer Wilds GDC (2021), Subnautica GDC (2019), Nintendo CEDEC (2017), MY.GAMES POI Diversity (2023) and TU Delft empirical curiosity research (2020). See the protocol for full links, scope, practitioner-versus-academic distinctions and community counterexamples. No world-wide surprise density target, quantified fun claim or actual game playtest is implied.

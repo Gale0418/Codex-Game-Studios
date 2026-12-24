@@ -50,4 +50,8 @@ Opt in with `/overlord` for bounded research and adversarial verification, or us
 
 ## WORLD WALKER — lived-world exploration
 
-Use `/world-walker` (a Skill routing intent) to discover lifeless-world, spatial and causal gaps with dynamically selected experts. 18 original expert cards, including novelist and artist, load only on demand. Separate imagined scenarios from actual build evidence; prefer player-visible impact and minimal complexity. See [expert index](references/world-walker/README.md), [field protocol](references/world-walker/field-protocol.md), and [synthetic example](examples/world-walker/README.md). Implementation remains approval-bound and uses existing studio verification.
+Use `/world-walker` (a Skill routing intent) to discover lifeless-world, spatial and causal gaps with dynamically selected experts. 19 original expert cards, including novelist and artist, load only on demand. Separate imagined scenarios from actual build evidence; prefer player-visible impact and minimal complexity. See [expert index](references/world-walker/README.md), [field protocol](references/world-walker/field-protocol.md), and [synthetic example](examples/world-walker/README.md). Implementation remains approval-bound and uses existing studio verification.
+
+## DISCOVERY PACING — open-world curiosity
+
+When an open world looks grand but offers little player-led discovery, route through the existing WORLD WALKER and [Discovery Pacing Audit](references/world-walker/discovery-pacing.md). Sample real traversal routes and reward meaningful curiosity with landmarks, clues, reveals and purposeful quiet—not uniformly spaced loot or a universal 40-second rule. Approved level edits and verification use existing studio lanes.
