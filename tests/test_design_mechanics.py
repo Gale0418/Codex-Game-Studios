@@ -50,7 +50,7 @@ class GameMechanicsContractTests(unittest.TestCase):
     def test_human_index_matches_structured_catalog(self):
         cards = json.loads(ATLAS.read_text(encoding="utf-8"))["cards"]
         md = (REF / "idiom-atlas.md").read_text(encoding="utf-8")
-        self.assertIn("不是漢語所有成語", md)
+        self.assertIn("並非漢語所有成語", md)
         for card in cards:
             self.assertIn("| " + card["phrase"], md)
             self.assertIn(card["design_interpretation"], md)
