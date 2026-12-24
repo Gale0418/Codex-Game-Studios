@@ -29,7 +29,8 @@
 
 ## Optional mechanic-decision audit (only when relevant)
 
-- Selected idiom/proverb and actual (or only hypothetical) meaning; source confidence:
+- Selected idiom/proverb(s), language, original wording, source confidence and shared strategy family:
+- Complementary decision stage/condition (e.g. venture early, bank after loot), and hypothetical/verified state:
 - Player decision (safe / risky / alternative), danger signal, success reward, failure and recovery, cash-out:
 - Observed input-to-impact / material feedback / boss telegraph / build synergy / pixel output (only applicable modalities):
 - Baseline, exact build/seed, tested samples and human-play status; unsupported claims remain NOT ASSESSED:

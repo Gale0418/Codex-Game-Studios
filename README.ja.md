@@ -51,3 +51,7 @@
 ## 任意のゲームメカニクス設計資料
 
 [162 件の成語・格言の設計アトラス](references/design-mechanics/idiom-atlas.md)（全成語ではなく選集）と[リスク／リワード監査](references/design-mechanics/risk-reward-gate.md)を追加。採掘の操作感、ボスの予兆、公平性、長期プレイ、ピクセル表示も必要時だけ検証します。
+
+## 世界のことわざと相補的な選択
+
+[38 の多言語候補](references/design-mechanics/world-proverbs.md)を既存の 14 分類に統合。出典を確認できた 25 件と未確認 13 件を明示し、冒険した後に報酬を確定させる[Bank-or-Push](references/design-mechanics/bank-or-push.md)を追加。実際の賭博サービスではありません。

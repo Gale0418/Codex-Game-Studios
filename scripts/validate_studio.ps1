@@ -143,6 +143,8 @@ if ($LegacyMatches) {
 if ($LASTEXITCODE -ne 0) { Fail 'Product polish contract tests failed' }
 & $PythonCommand -m unittest discover -s (Join-Path $Root 'tests') -p 'test_design_mechanics.py'
 if ($LASTEXITCODE -ne 0) { Fail 'Game design mechanics contract tests failed' }
+& $PythonCommand -m unittest discover -s (Join-Path $Root 'tests') -p 'test_world_proverbs.py'
+if ($LASTEXITCODE -ne 0) { Fail 'World proverbs contract tests failed' }
 
 $TemplateFiles = @()
 $TemplateFiles += Get-Item -Path (Join-Path $Root 'SKILL.md')

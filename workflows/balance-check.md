@@ -25,7 +25,7 @@
 
 1. Identify which tuning values moved and intended player decisions; consult relevant `references/overlord/game-feel.md` cards. Use `/adversarial-playtest` for strategy collapse, exploit or dominant-loop risk.
 2. For danger versus prize, cash-out, risky exploration, resource sacrifice or failure recovery, apply optional `references/design-mechanics/risk-reward-gate.md`: clarity, opt-in, reward fit, failure learning, viable safer route, anti-grind and meaningful skill. Check whether the new values still fit the intended experience.
-3. Flag the smallest safe adjustment if the feel drifted.
+3. For push-your-luck / game-show-like bank-or-continue decisions, consult `references/design-mechanics/bank-or-push.md` and compare secured vs endangered reward, option to stop, skill/uncertainty and fairness at each stage; no fixed payout ratio. Flag the smallest safe adjustment if the feel drifted.
 4. Hand back the tuning risks and verification needs.
 
 ## Outputs

@@ -26,3 +26,8 @@ The [162-entry Idiom Atlas](idiom-atlas.md) is a **curated game-design translati
 - [Boring Path Red Team](../overlord/boring-path-audit.md) (current pending PR): protect legitimate mastery/idle/accessibility choices and distinguish exploit from design preference.
 
 No external game design prompt pack, proprietary code or artwork was imported. No actual game or benchmark was run when this document was authored.
+
+## World proverbs and conditional choice design
+
+- [World Proverb Atlas](world-proverbs.md) contains 38 curated language examples; 25 phrase-and-sense entries have directly checked URLs and 13 remain candidate_unverified. [Provenance](global-provenance.md) distinguishes a documented language of use from unproven exclusive historical origin. 162 Chinese entries remain independently indexed via [shared taxonomy](global-strategy-index.json).
+- [Bank-or-Push example](bank-or-push.md) and [BoardGameGeek Push Your Luck](https://boardgamegeek.com/boardgamemechanic/2661/press-your-luck): a player may rationally *risk at one stage* and *bank at another*. These are state-dependent complementary strategies, not forced rhetorical opposites or proof of a universal optimal threshold.

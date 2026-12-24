@@ -1,6 +1,6 @@
 # Risk–Reward Gate | 富貴險中求，不等於白白送死
 
-An optional gameplay design and empirical audit, not a universal rule or guarantee of payout. Designed to turn player-controlled danger into understandable, tempting and worthwhile decisions. Consult the [Idiom Atlas](idiom-atlas.md) for different life-strategy metaphors; do not implement every idiom. Use existing [balance-check](../../workflows/balance-check.md), [prototype-arena](../../workflows/prototype-arena.md), [adversarial-playtest](../../workflows/adversarial-playtest.md), [invariant-check](../../workflows/invariant-check.md) and [empirical-verify](../../workflows/empirical-verify.md); no new runtime engine.
+An optional gameplay design and empirical audit, not a universal rule or guarantee of payout. Designed to turn player-controlled danger into understandable, tempting and worthwhile decisions. Consult the [Chinese Idiom Atlas](idiom-atlas.md) and [World Proverb Atlas](world-proverbs.md) through the [shared strategy index](global-strategy-index.json); do not implement every saying. **Risk and retreat are not opposites**: the same expedition can justify courage when entering and prudence after accumulating cargo. Use [Bank-or-Push](bank-or-push.md) for state-dependent decisions, not a hard-coded good/bad proverb ranking. Use existing [balance-check](../../workflows/balance-check.md), [prototype-arena](../../workflows/prototype-arena.md), [adversarial-playtest](../../workflows/adversarial-playtest.md), [invariant-check](../../workflows/invariant-check.md) and [empirical-verify](../../workflows/empirical-verify.md); no new runtime engine.
 
 ## The seven-point risk contract
 
@@ -19,6 +19,10 @@ An optional gameplay design and empirical audit, not a universal rule or guarant
 - **Risk budget** over an expedition: fuel, health, structural stability, tools, time and carried discovery; identify "cash out" points. Think `push-your-luck` and `bank-or-continue`, not unavoidable gambling. Model resource loss separately from player frustration.
 - Research and numeric estimates must be explicit. **Illustrative** expected net return may be written as `P(success) × reward − P(failure) × loss − expected time/opportunity costs`, but unknown probabilities must remain unknown, player risk appetite varies, and this scalar does **not** measure fun or replace skills/choices.
 - Compare reward-per-active-minute vs reward-per-wall-minute, skill accessibility, first-try vs mastered attempts, safe route viability, novel information, dominant AFK/spam tactics, content reuse and performance. Use predeclared acceptance criteria instead of arbitrary thresholds.
+
+## Stage-aware complementarity
+
+Before the expedition, daring can be sensible. Once cargo is acquired, stopping may become sensible; after a new ability is learned, continuing may again be rational. At each *bank-or-push checkpoint* consider current secured/unsecured gains, user skill, warning signs, failure loss and a safe route. For a **fictional points** illustration: bank 100,000 points now or risk them for 1,000,000 on success and 0 on failure. A risk-neutral expected payout crosses the bank at a 10% success probability, **if** those are the exact only outcomes and time/effort are ignored. Unknown game probability is NOT to be invented; changing skill, utility and learning value changes the decision. See [decision framework](bank-or-push.md).
 
 ## Four specific contrasts
 

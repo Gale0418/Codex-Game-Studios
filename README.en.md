@@ -51,3 +51,7 @@ Opt in with `/overlord` for bounded research and adversarial verification, or us
 ## Game Design Mechanics
 
 Optional [162-item curated idiom/proverb atlas](references/design-mechanics/idiom-atlas.md) and [Risk–Reward Gate](references/design-mechanics/risk-reward-gate.md), with mining, boss readability, long-horizon replay and pixel-art audits. Twelve phrases have individually checked official dictionary links; most are labeled not individually checked. No new native commands or required game mechanics.
+
+## Shared world proverb strategies
+
+[38 multilingual candidates](references/design-mechanics/world-proverbs.md), linked with the existing Chinese atlas by [one 14-family taxonomy](references/design-mechanics/global-strategy-index.json). 25 have checked language/sense sources, 13 await verification. [Bank-or-Push](references/design-mechanics/bank-or-push.md) shows adventure and cash-out are often correct at different stages, not contradictory.

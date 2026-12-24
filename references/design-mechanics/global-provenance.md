@@ -1,0 +1,21 @@
+# World Proverb Atlas — research and provenance
+
+Checked 2026-12-24. Read [world-proverbs.json](world-proverbs.json) for **per-entry** language, original spelling, concise Chinese sense, source status and exact source URL. [Unified strategy families](global-strategy-index.json) link these with 162 Chinese cards without copying them. A verified lexical entry confirms *documented use of a phrase and broad sense in that language*, **not** exclusive geographical origin, historical attribution, public-domain status of particular longer commentaries, player preference or that a designed mechanic works.
+
+Source quality tiers:
+- `verified_phrase_and_sense`: source directly inspected for phrase/sense, with URL. Prefer official lexicons and institutions (Treccani, Instituto Cervantes, Cambridge, Malaysia DBP, Te Aka Māori Dictionary); some checked entries use community-edited Wiktionary and should be upgraded before publishing cultural claims.
+- `candidate_unverified`: plausible expressions carried forward from prior conversational research but not independently checked to a reliable direct primary/original-language reference in this pass. They have **no invented source URL** and must not be described as lexically verified. They can still inspire *clearly fictional* game design hypotheses; verify spelling, idiomatic nuance, language register and history before attribution.
+- Provenance applies to the words, not the game ideas. Design principles, opportunity windows, stage relations, safe alternatives and risks are **original creative synthesis**.
+- Repeated across languages does **not** imply one country's invention, nor evidence of conflict. For Indonesian/Malay shared sayings, record documented language and acknowledge circulation. Māori whakataukī in particular require respectful context, not superficial exotic decorations.
+
+Examples of independently checked sources:
+- [Treccani (Italian)](https://www.treccani.it/vocabolario/risicare/), [Centro Virtual Cervantes (Spanish)](https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=0&Par=59052), [Cervantes (Portuguese)](https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=59187)
+- [Kotobank (Japanese)](https://kotobank.jp/word/%E6%80%A5%E3%81%B0%E5%9B%9E%E3%82%8C-2006272), [Cambridge (English)](https://dictionary.cambridge.org/dictionary/english/stitch-in-time-saves-nine), [DBP Malay proverb](https://prpm.dbp.gov.my/Cari1?d=175768&keyword=+lama), [DBP Malay cultural rule](https://prpm.dbp.gov.my/Cari1?d=82736&keyword=di+mana+bumi+dipijak%2C+di+situ+langit+dijunjung)
+- [Te Aka Māori Dictionary — He waka eke noa](https://maoridictionary.co.nz/word/48434), [Auckland Council context — Ka mua, ka muri](https://www.aucklandnz.com/events/all-events/nz-music-month-2024-ka-mua-ka-muri)
+- [Wiktionary Swahili](https://en.wiktionary.org/wiki/haba_na_haba_hujaza_kibaba), [Wiktionary Turkish](https://en.wiktionary.org/wiki/acele_i%C5%9Fe_%C5%9Feytan_kar%C4%B1%C5%9F%C4%B1r), [Wiktionary Hindi](https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B8%E0%A5%80_%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80_%E0%A4%B5%E0%A5%88%E0%A4%B8%E0%A5%80_%E0%A4%AD%E0%A4%B0%E0%A4%A8%E0%A5%80), [Wiktionary Indonesian](https://en.wiktionary.org/wiki/ada_udang_di_balik_batu)
+
+The [BoardGameGeek Push Your Luck](https://boardgamegeek.com/boardgamemechanic/2661/press-your-luck) category explicitly describes the bank-or-risk-more mechanic, including TV game-show analogies. We do not import any show's intellectual property, artwork or ruleset; the 100k/1m example is provided by the user and is not evidence of a specific real show.
+
+The glossary and strategy relationships were not experimentally evaluated. Even a fully sourced lexical entry may make a poor mechanic for a specific game, and a culturally specific original may have broader/specialized meanings than the short Chinese gloss.
+
+Review discipline: preserve linked original source (not just a search snippet) and the retrieved date; if a URL becomes unavailable, mark status unverified pending revisit, never silently substitute a different proverb. Never quote long copyright commentary, scrape protected corpora or mine user identities. No mandatory web fetch when the Skill is offline or a deterministic task doesn't need external research.

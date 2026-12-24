@@ -70,6 +70,8 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 
 - For user-requested 成語／俗諺大道理 as gameplay mechanics, high-risk/high-reward choices or deep mining/roguelite feel, consult `references/design-mechanics/README.md` and only the needed sub-card: `idiom-atlas.md`, `risk-reward-gate.md`, `mining-feel-lab.md`, `boss-readability.md`, `long-horizon-replayability.md`, or `pixel-perfect.md`. Do not force every card onto a game, treat the atlas as a verified full dictionary, or declare gameplay quality from prose. Preserve existing game concept, approval and empirical evidence gates.
 
+- When cross-language sayings inspire strategic choices, use the **same 14-family classification** in `references/design-mechanics/global-strategy-index.json`, load `world-proverbs.md` plus `bank-or-push.md` for conditional, staged, mutually reinforcing decisions; never assume two proverbs contradict each other or that all external wordings are verified.
+
 ## Game Engine & Asset Workflows
 
 When working with Godot 4.x or Unity game projects:

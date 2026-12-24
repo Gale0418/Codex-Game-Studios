@@ -1,0 +1,1272 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-24",
+  "title": "World Proverb Mechanics Atlas",
+  "note": "全球諺語原文、用法與來源的選集。來源確認僅指詞條與字義；文化使用不代表獨家起源。38 項中未能獨立核對者明確標 candidate_unverified，不能宣稱已驗證。遊戲機制與互補策略是原創設計假設，非諺語的唯一解釋。",
+  "entries": [
+    {
+      "id": "W001",
+      "language_code": "it",
+      "language_zh": "義大利語",
+      "original": "Chi non risica non rosica",
+      "meaning_zh": "不冒險便難有收穫",
+      "strategy_family": "冒險與獎賞",
+      "principle_id": "risk_to_gain",
+      "decision_stage": "投入中",
+      "core_principle_zh": "不冒險便難有收穫",
+      "player_decision": "深入有危險的古代能源坑取得獨特研究能力",
+      "failure_risk": "若未見風險線索就失去整趟戰利品",
+      "linked_chinese": [
+        {
+          "id": "I001",
+          "phrase": "富貴險中求"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://www.treccani.it/vocabolario/risicare/",
+        "source_kind": "official_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W005",
+          "relation": "sequential_bank_or_push",
+          "context": "累積價值尚低或需要獨特獎賞時敢探索；已有珍貴成果時可結算保本。"
+        }
+      ]
+    },
+    {
+      "id": "W002",
+      "language_code": "ko",
+      "language_zh": "韓語",
+      "original": "호랑이 굴에 가야 호랑이 새끼를 잡는다",
+      "meaning_zh": "欲獲虎崽須入虎穴",
+      "strategy_family": "冒險與獎賞",
+      "principle_id": "commit_to_core_objective",
+      "decision_stage": "投入中",
+      "core_principle_zh": "欲獲虎崽須入虎穴",
+      "player_decision": "進入巨獸棲息地取得遠端掃描器無法找到的關鍵情報",
+      "failure_risk": "將唯一主線藏在不公平秒殺後",
+      "linked_chinese": [
+        {
+          "id": "I002",
+          "phrase": "不入虎穴，焉得虎子"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W006",
+          "relation": "sequential_plan_and_confirm",
+          "context": "危險核心值得進入，但沒有實際成功前不能先當成已獲成果。"
+        }
+      ]
+    },
+    {
+      "id": "W003",
+      "language_code": "fa",
+      "language_zh": "波斯語",
+      "original": "هر که طاووس خواهد جور هندوستان کشد",
+      "meaning_zh": "想要孔雀便要承擔遠行辛勞",
+      "strategy_family": "冒險與獎賞",
+      "principle_id": "long_expedition_cost",
+      "decision_stage": "探索前",
+      "core_principle_zh": "想要孔雀便要承擔遠行辛勞",
+      "player_decision": "遠征深層礦帶前規畫燃料及運輸",
+      "failure_risk": "遠征成本隱藏造成無解失敗",
+      "linked_chinese": [
+        {
+          "id": "I067",
+          "phrase": "千里之行，始於足下"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W004",
+          "relation": "synergy",
+          "context": "長距離遠征需要付出實際行動與後勤成本。"
+        }
+      ]
+    },
+    {
+      "id": "W004",
+      "language_code": "sw",
+      "language_zh": "斯瓦希里語",
+      "original": "Mtaka cha mvunguni sharti ainame",
+      "meaning_zh": "想取床下物品就得彎腰",
+      "strategy_family": "冒險與獎賞",
+      "principle_id": "effort_for_reward",
+      "decision_stage": "投入中",
+      "core_principle_zh": "想取床下物品就得彎腰",
+      "player_decision": "必須改換工具姿勢與路線才能取出古代文物",
+      "failure_risk": "操作門檻只是重複勞動",
+      "linked_chinese": [
+        {
+          "id": "I106",
+          "phrase": "事半功倍"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W003",
+          "relation": "synergy",
+          "context": "長距離遠征需要付出實際行動與後勤成本。"
+        }
+      ]
+    },
+    {
+      "id": "W005",
+      "language_code": "es",
+      "language_zh": "西班牙語",
+      "original": "Más vale pájaro en mano que ciento volando",
+      "meaning_zh": "到手的確定成果勝過不確定大利",
+      "strategy_family": "撤退與保全",
+      "principle_id": "bank_earned_reward",
+      "decision_stage": "撤離點",
+      "core_principle_zh": "到手的確定成果勝過不確定大利",
+      "player_decision": "已獲戰利品時選撤退結算或再往下一層",
+      "failure_risk": "退出被設計成永遠沒有價值的假選擇",
+      "linked_chinese": [
+        {
+          "id": "I012",
+          "phrase": "急流勇退"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=0&Par=59052",
+        "source_kind": "institutional_refranero",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W001",
+          "relation": "sequential_bank_or_push",
+          "context": "累積價值尚低或需要獨特獎賞時敢探索；已有珍貴成果時可結算保本。"
+        }
+      ]
+    },
+    {
+      "id": "W006",
+      "language_code": "fr",
+      "language_zh": "法語",
+      "original": "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué",
+      "meaning_zh": "熊尚未捕獲不可先賣熊皮",
+      "strategy_family": "撤退與保全",
+      "principle_id": "realized_vs_expected",
+      "decision_stage": "撤離點",
+      "core_principle_zh": "熊尚未捕獲不可先賣熊皮",
+      "player_decision": "將已入庫資源與預期獎勵分開記帳",
+      "failure_risk": "以預期收入誘導超額支出",
+      "linked_chinese": [
+        {
+          "id": "I015",
+          "phrase": "未雨綢繆"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W002",
+          "relation": "sequential_plan_and_confirm",
+          "context": "危險核心值得進入，但沒有實際成功前不能先當成已獲成果。"
+        }
+      ]
+    },
+    {
+      "id": "W007",
+      "language_code": "ja",
+      "language_zh": "日語",
+      "original": "急がば回れ",
+      "meaning_zh": "著急時繞穩妥的路反而得利",
+      "strategy_family": "時機與節奏",
+      "principle_id": "safe_detour",
+      "decision_stage": "地圖抉擇",
+      "core_principle_zh": "著急時繞穩妥的路反而得利",
+      "player_decision": "走長但安全的路減少設備損耗",
+      "failure_risk": "長路只是在浪費玩家時間",
+      "linked_chinese": [
+        {
+          "id": "I035",
+          "phrase": "欲速則不達"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://kotobank.jp/word/%E6%80%A5%E3%81%B0%E5%9B%9E%E3%82%8C-2006272",
+        "source_kind": "dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W012",
+          "relation": "contextual_timing",
+          "context": "繞路可避險；但真正限時機會出現時也不能無限拖延。"
+        }
+      ]
+    },
+    {
+      "id": "W008",
+      "language_code": "tr",
+      "language_zh": "土耳其語",
+      "original": "Acele işe şeytan karışır",
+      "meaning_zh": "急躁工作容易出錯",
+      "strategy_family": "時機與節奏",
+      "principle_id": "haste_failure",
+      "decision_stage": "投入中",
+      "core_principle_zh": "急躁工作容易出錯",
+      "player_decision": "提高鑽速會增加過熱，玩家選擇控制節奏",
+      "failure_risk": "突如其來的故障沒有前兆",
+      "linked_chinese": [
+        {
+          "id": "I035",
+          "phrase": "欲速則不達"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/acele_i%C5%9Fe_%C5%9Feytan_kar%C4%B1%C5%9F%C4%B1r",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W013",
+          "relation": "contextual_timing",
+          "context": "盲目急躁有代價；有可讀且短暫的窗口時應果斷行動。"
+        }
+      ]
+    },
+    {
+      "id": "W009",
+      "language_code": "ru",
+      "language_zh": "俄語",
+      "original": "Тише едешь, дальше будешь",
+      "meaning_zh": "慢而穩更能走遠",
+      "strategy_family": "時機與節奏",
+      "principle_id": "sustainable_speed",
+      "decision_stage": "投入中",
+      "core_principle_zh": "慢而穩更能走遠",
+      "player_decision": "長距離路線以熱管理換穩定抵達",
+      "failure_risk": "慢速永遠贏導致操作無趣",
+      "linked_chinese": [
+        {
+          "id": "I021",
+          "phrase": "步步為營"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/%D1%82%D0%B8%D1%88%D0%B5_%D0%B5%D0%B4%D0%B5%D1%88%D1%8C%2C_%D0%B4%D0%B0%D0%BB%D1%8C%D1%88%D0%B5_%D0%B1%D1%83%D0%B4%D0%B5%D1%88%D1%8C",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W010",
+          "relation": "prepare_then_test",
+          "context": "穩健前進與低成本可逆實驗可以在不同階段兼用。"
+        }
+      ]
+    },
+    {
+      "id": "W010",
+      "language_code": "de",
+      "language_zh": "德語",
+      "original": "Probieren geht über Studieren",
+      "meaning_zh": "實際試驗比空談理論更有收穫",
+      "strategy_family": "時機與節奏",
+      "principle_id": "learning_by_testing",
+      "decision_stage": "投入中",
+      "core_principle_zh": "實際試驗比空談理論更有收穫",
+      "player_decision": "用小型可逆試驗解開未知裝置規則",
+      "failure_risk": "失敗成本阻止玩家實驗",
+      "linked_chinese": [
+        {
+          "id": "I037",
+          "phrase": "見機行事"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/Probieren_geht_%C3%BCber_Studieren",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W009",
+          "relation": "prepare_then_test",
+          "context": "穩健前進與低成本可逆實驗可以在不同階段兼用。"
+        }
+      ]
+    },
+    {
+      "id": "W011",
+      "language_code": "en",
+      "language_zh": "英語",
+      "original": "A stitch in time saves nine",
+      "meaning_zh": "小故障及早修能免除大修",
+      "strategy_family": "撤退與保全",
+      "principle_id": "preventive_maintenance",
+      "decision_stage": "探索前",
+      "core_principle_zh": "小故障及早修能免除大修",
+      "player_decision": "小耗損時預防維修可避免後續崩潰",
+      "failure_risk": "修理變成每次必做的例行苦工",
+      "linked_chinese": [
+        {
+          "id": "I015",
+          "phrase": "未雨綢繆"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://dictionary.cambridge.org/dictionary/english/stitch-in-time-saves-nine",
+        "source_kind": "official_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W025",
+          "relation": "reinforcing_prevention",
+          "context": "早期處理故障免得小問題升級成大事故。"
+        }
+      ]
+    },
+    {
+      "id": "W012",
+      "language_code": "es-MX",
+      "language_zh": "西班牙語（墨西哥常見）",
+      "original": "Camarón que se duerme se lo lleva la corriente",
+      "meaning_zh": "耽擱機會便可能被流勢帶走",
+      "strategy_family": "時機與節奏",
+      "principle_id": "opportunity_window",
+      "decision_stage": "投入中",
+      "core_principle_zh": "耽擱機會便可能被流勢帶走",
+      "player_decision": "在可預見的地震前進入稀有礦脈",
+      "failure_risk": "倒數隱藏且錯過一次永遠無法補救",
+      "linked_chinese": [
+        {
+          "id": "I037",
+          "phrase": "見機行事"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W007",
+          "relation": "contextual_timing",
+          "context": "繞路可避險；但真正限時機會出現時也不能無限拖延。"
+        }
+      ]
+    },
+    {
+      "id": "W013",
+      "language_code": "en",
+      "language_zh": "英語",
+      "original": "Strike while the iron is hot",
+      "meaning_zh": "有機會時應立即把握",
+      "strategy_family": "時機與節奏",
+      "principle_id": "timed_advantage",
+      "decision_stage": "投入中",
+      "core_principle_zh": "有機會時應立即把握",
+      "player_decision": "在熱裂縫冷卻前完成精準採樣",
+      "failure_risk": "過短時間窗與被迫反射反應",
+      "linked_chinese": [
+        {
+          "id": "I042",
+          "phrase": "趁熱打鐵"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://dictionary.cambridge.org/dictionary/english/strike-while-the-iron-is-hot",
+        "source_kind": "official_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W008",
+          "relation": "contextual_timing",
+          "context": "盲目急躁有代價；有可讀且短暫的窗口時應果斷行動。"
+        }
+      ]
+    },
+    {
+      "id": "W014",
+      "language_code": "sw",
+      "language_zh": "斯瓦希里語",
+      "original": "Haba na haba hujaza kibaba",
+      "meaning_zh": "一點一滴累積成滿容器",
+      "strategy_family": "長期投資與技能",
+      "principle_id": "accumulate_small_gains",
+      "decision_stage": "長期累積",
+      "core_principle_zh": "一點一滴累積成滿容器",
+      "player_decision": "散落小型樣本累積成考古證據",
+      "failure_risk": "需要無止境農資源才能前進",
+      "linked_chinese": [
+        {
+          "id": "I058",
+          "phrase": "積少成多"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/haba_na_haba_hujaza_kibaba",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W015",
+          "relation": "reinforcing_accumulation",
+          "context": "微小材料的累積與多個小型系統的聚合都能產生規模效益。"
+        }
+      ]
+    },
+    {
+      "id": "W015",
+      "language_code": "sv",
+      "language_zh": "瑞典語",
+      "original": "Många bäckar små gör en stor å",
+      "meaning_zh": "多條小溪匯成大河",
+      "strategy_family": "長期投資與技能",
+      "principle_id": "aggregate_systems",
+      "decision_stage": "長期累積",
+      "core_principle_zh": "多條小溪匯成大河",
+      "player_decision": "分散的能源網整合成能供應整個城市的系統",
+      "failure_risk": "單純提高材料數量無新增決策",
+      "linked_chinese": [
+        {
+          "id": "I057",
+          "phrase": "聚沙成塔"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/m%C3%A5nga_b%C3%A4ckar_sm%C3%A5_g%C3%B6r_en_stor_%C3%A5",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W014",
+          "relation": "reinforcing_accumulation",
+          "context": "微小材料的累積與多個小型系統的聚合都能產生規模效益。"
+        }
+      ]
+    },
+    {
+      "id": "W016",
+      "language_code": "ms",
+      "language_zh": "馬來語",
+      "original": "Sedikit-sedikit, lama-lama menjadi bukit",
+      "meaning_zh": "一點點累積終成山",
+      "strategy_family": "長期投資與技能",
+      "principle_id": "persistence_and_saving",
+      "decision_stage": "長期累積",
+      "core_principle_zh": "一點點累積終成山",
+      "player_decision": "小額貨幣穩定建設地層基地",
+      "failure_risk": "存錢速度慢到使玩法停滯",
+      "linked_chinese": [
+        {
+          "id": "I058",
+          "phrase": "積少成多"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://prpm.dbp.gov.my/Cari1?d=175768&keyword=+lama",
+        "source_kind": "institutional_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W018",
+          "relation": "reinforcing_patience",
+          "context": "資源累積與耐心準備，分別改善物資和技術。"
+        },
+        {
+          "id": "W037",
+          "relation": "efficiency_and_accumulation",
+          "context": "一項行動做兩件事可以加快長期資源累積，但要保留其他配置價值。"
+        }
+      ]
+    },
+    {
+      "id": "W017",
+      "language_code": "vi",
+      "language_zh": "越南語",
+      "original": "Có công mài sắt có ngày nên kim",
+      "meaning_zh": "堅持磨鐵終能成針",
+      "strategy_family": "長期投資與技能",
+      "principle_id": "mastery_through_practice",
+      "decision_stage": "長期累積",
+      "core_principle_zh": "堅持磨鐵終能成針",
+      "player_decision": "玩家學會精準鑽具操作以保存完整文物",
+      "failure_risk": "要求重複動作過量傷害操作舒適",
+      "linked_chinese": [
+        {
+          "id": "I062",
+          "phrase": "熟能生巧"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/c%C3%B3_c%C3%B4ng_m%C3%A0i_s%E1%BA%AFt_c%C3%B3_ng%C3%A0y_n%C3%AAn_kim",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W019",
+          "relation": "learn_and_retry",
+          "context": "熟能生巧與跌倒再起彼此強化，但重試不能變成無意義磨工。"
+        }
+      ]
+    },
+    {
+      "id": "W018",
+      "language_code": "tl",
+      "language_zh": "塔加洛語",
+      "original": "Kapag may tiyaga, may nilaga",
+      "meaning_zh": "耐心堅持能獲美好成果",
+      "strategy_family": "長期投資與技能",
+      "principle_id": "deferred_payout",
+      "decision_stage": "長期累積",
+      "core_principle_zh": "耐心堅持能獲美好成果",
+      "player_decision": "精心準備研究後才取得特別科技",
+      "failure_risk": "準備時間不具可感知價值",
+      "linked_chinese": [
+        {
+          "id": "I061",
+          "phrase": "厚積薄發"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/kapag_may_tiyaga%2C_may_nilaga",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W016",
+          "relation": "reinforcing_patience",
+          "context": "資源累積與耐心準備，分別改善物資和技術。"
+        }
+      ]
+    },
+    {
+      "id": "W019",
+      "language_code": "ja",
+      "language_zh": "日語",
+      "original": "七転び八起き",
+      "meaning_zh": "跌倒七次仍站起八次",
+      "strategy_family": "失敗與轉化",
+      "principle_id": "iterative_recovery",
+      "decision_stage": "失敗後",
+      "core_principle_zh": "跌倒七次仍站起八次",
+      "player_decision": "失敗後保留可用情報並重新嘗試不同路線",
+      "failure_risk": "失敗變成故意刷收益策略",
+      "linked_chinese": [
+        {
+          "id": "I053",
+          "phrase": "捲土重來"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/%E4%B8%83%E8%BB%A2%E3%81%B3%E5%85%AB%E8%B5%B7%E3%81%8D",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W017",
+          "relation": "learn_and_retry",
+          "context": "熟能生巧與跌倒再起彼此強化，但重試不能變成無意義磨工。"
+        }
+      ]
+    },
+    {
+      "id": "W020",
+      "language_code": "ar",
+      "language_zh": "阿拉伯語",
+      "original": "من حفر حفرة لأخيه وقع فيها",
+      "meaning_zh": "設陷阱害人者也可能自陷其中",
+      "strategy_family": "多方因果與連鎖",
+      "principle_id": "own_trap_backfires",
+      "decision_stage": "投入中",
+      "core_principle_zh": "設陷阱害人者也可能自陷其中",
+      "player_decision": "玩家設置陷阱後需管理對自己隊伍的影響",
+      "failure_risk": "沒有提示就直接懲罰玩家",
+      "linked_chinese": [
+        {
+          "id": "I088",
+          "phrase": "自食其果"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/%D9%85%D9%86_%D8%AD%D9%81%D8%B1_%D8%AD%D9%81%D8%B1%D8%A9_%D9%84%D8%A3%D8%AE%D9%8A%D9%87_%D9%88%D9%82%D8%B9_%D9%81%D9%8A%D9%87%D8%A7",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W021",
+          "relation": "causal_feedback",
+          "context": "佈置的陷阱可能造成反噬，自身行為留下可追溯因果。"
+        }
+      ]
+    },
+    {
+      "id": "W021",
+      "language_code": "fa",
+      "language_zh": "波斯語",
+      "original": "از ماست که بر ماست",
+      "meaning_zh": "自己的行為導致自身遭遇",
+      "strategy_family": "多方因果與連鎖",
+      "principle_id": "self_caused_consequence",
+      "decision_stage": "失敗後",
+      "core_principle_zh": "自己的行為導致自身遭遇",
+      "player_decision": "錯誤維修配置在後續能源系統產生連鎖",
+      "failure_risk": "只有負面事件且因果不可追溯",
+      "linked_chinese": [
+        {
+          "id": "I087",
+          "phrase": "因果報應"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W020",
+          "relation": "causal_feedback",
+          "context": "佈置的陷阱可能造成反噬，自身行為留下可追溯因果。"
+        }
+      ]
+    },
+    {
+      "id": "W022",
+      "language_code": "hi",
+      "language_zh": "印地語",
+      "original": "जैसी करनी वैसी भरनी",
+      "meaning_zh": "做什麼便承擔什麼結果",
+      "strategy_family": "多方因果與連鎖",
+      "principle_id": "consequences_of_actions",
+      "decision_stage": "失敗後",
+      "core_principle_zh": "做什麼便承擔什麼結果",
+      "player_decision": "過度採礦改變環境並影響未來供應",
+      "failure_risk": "道德報應單向限制玩家選擇",
+      "linked_chinese": [
+        {
+          "id": "I088",
+          "phrase": "自食其果"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/%E0%A4%9C%E0%A5%88%E0%A4%B8%E0%A5%80_%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80_%E0%A4%B5%E0%A5%88%E0%A4%B8%E0%A5%80_%E0%A4%AD%E0%A4%B0%E0%A4%A8%E0%A5%80",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W023",
+          "relation": "aftermath_reframing",
+          "context": "錯誤需要承擔結果，卻不表示任何失敗都沒有新的可利用資訊。"
+        }
+      ]
+    },
+    {
+      "id": "W023",
+      "language_code": "pt",
+      "language_zh": "葡萄牙語",
+      "original": "Há males que vêm por bem",
+      "meaning_zh": "有時壞事反而帶來好結果",
+      "strategy_family": "失敗與轉化",
+      "principle_id": "unexpected_upside",
+      "decision_stage": "失敗後",
+      "core_principle_zh": "有時壞事反而帶來好結果",
+      "player_decision": "塌方損失路線卻暴露不同的古代遺跡",
+      "failure_risk": "故意失敗永遠收益最高",
+      "linked_chinese": [
+        {
+          "id": "I045",
+          "phrase": "塞翁失馬"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://cvc.cervantes.es/lengua/refranero/Ficha.aspx?Lng=6&Par=59187",
+        "source_kind": "institutional_refranero",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W022",
+          "relation": "aftermath_reframing",
+          "context": "錯誤需要承擔結果，卻不表示任何失敗都沒有新的可利用資訊。"
+        },
+        {
+          "id": "W038",
+          "relation": "stakeholder_and_aftermath",
+          "context": "同一事故可能讓不同陣營受益或受害，也可能使失敗者發現新路。"
+        }
+      ]
+    },
+    {
+      "id": "W024",
+      "language_code": "ja",
+      "language_zh": "日語",
+      "original": "猿も木から落ちる",
+      "meaning_zh": "連擅長者也會犯錯",
+      "strategy_family": "失敗與轉化",
+      "principle_id": "expert_can_fail",
+      "decision_stage": "投入中",
+      "core_principle_zh": "連擅長者也會犯錯",
+      "player_decision": "NPC 專家偶爾判斷失誤，玩家能交叉驗證",
+      "failure_risk": "隨機把 NPC 變成笨蛋",
+      "linked_chinese": [
+        {
+          "id": "I052",
+          "phrase": "吃一塹，長一智"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/%E7%8C%BF%E3%82%82%E6%9C%A8%E3%81%8B%E3%82%89%E8%90%BD%E3%81%A1%E3%82%8B",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W028",
+          "relation": "error_then_learning",
+          "context": "高手也會失誤，透過學習可以降低下一次失誤。"
+        }
+      ]
+    },
+    {
+      "id": "W025",
+      "language_code": "ko",
+      "language_zh": "韓語",
+      "original": "호미로 막을 것을 가래로 막는다",
+      "meaning_zh": "本來小工具能修補的事拖成大工程",
+      "strategy_family": "撤退與保全",
+      "principle_id": "neglected_maintenance",
+      "decision_stage": "探索前",
+      "core_principle_zh": "本來小工具能修補的事拖成大工程",
+      "player_decision": "早期修復電纜可避免整片地層停電",
+      "failure_risk": "故障升級沒有警訊",
+      "linked_chinese": [
+        {
+          "id": "I018",
+          "phrase": "防患未然"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W011",
+          "relation": "reinforcing_prevention",
+          "context": "早期處理故障免得小問題升級成大事故。"
+        }
+      ]
+    },
+    {
+      "id": "W026",
+      "language_code": "fa",
+      "language_zh": "波斯語",
+      "original": "جوینده یابنده است",
+      "meaning_zh": "尋找者終將有所發現",
+      "strategy_family": "探索與情報",
+      "principle_id": "search_to_discover",
+      "decision_stage": "地圖抉擇",
+      "core_principle_zh": "尋找者終將有所發現",
+      "player_decision": "遠處一條古代線索引導玩家自行發現祕道",
+      "failure_risk": "地圖上假線索太多且沒有回報",
+      "linked_chinese": [
+        {
+          "id": "I096",
+          "phrase": "順藤摸瓜"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W027",
+          "relation": "knowledge_unlocks",
+          "context": "主動蒐集情報，再用知識改造後續操作能力。"
+        }
+      ]
+    },
+    {
+      "id": "W027",
+      "language_code": "fa",
+      "language_zh": "波斯語",
+      "original": "توانا بود هر که دانا بود",
+      "meaning_zh": "知識能帶來能力",
+      "strategy_family": "探索與情報",
+      "principle_id": "knowledge_unlocks_power",
+      "decision_stage": "地圖抉擇",
+      "core_principle_zh": "知識能帶來能力",
+      "player_decision": "研究古代控制語言後取得操控機械能力",
+      "failure_risk": "說明文件直接替代實際玩法",
+      "linked_chinese": [
+        {
+          "id": "I097",
+          "phrase": "見微知著"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W026",
+          "relation": "knowledge_unlocks",
+          "context": "主動蒐集情報，再用知識改造後續操作能力。"
+        }
+      ]
+    },
+    {
+      "id": "W028",
+      "language_code": "fi",
+      "language_zh": "芬蘭語",
+      "original": "Ei oppi ojaan kaada",
+      "meaning_zh": "學習不會把人推進水溝",
+      "strategy_family": "探索與情報",
+      "principle_id": "learning_mitigates_risk",
+      "decision_stage": "探索前",
+      "core_principle_zh": "學習不會把人推進水溝",
+      "player_decision": "掃描並理解地形能降低下一次挖掘風險",
+      "failure_risk": "資訊可有可無無法影響選擇",
+      "linked_chinese": [
+        {
+          "id": "I140",
+          "phrase": "知己知彼，百戰不殆"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/ei_oppi_ojaan_kaada",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W024",
+          "relation": "error_then_learning",
+          "context": "高手也會失誤，透過學習可以降低下一次失誤。"
+        }
+      ]
+    },
+    {
+      "id": "W029",
+      "language_code": "mi",
+      "language_zh": "毛利語",
+      "original": "Ka mua, ka muri",
+      "meaning_zh": "面向過去以指引未來",
+      "strategy_family": "探索與情報",
+      "principle_id": "historical_knowledge",
+      "decision_stage": "地圖抉擇",
+      "core_principle_zh": "面向過去以指引未來",
+      "player_decision": "用舊文明歷史理解當代遺跡路線",
+      "failure_risk": "把毛利文化符號當異國裝飾而非理解語義",
+      "linked_chinese": [
+        {
+          "id": "I095",
+          "phrase": "抽絲剝繭"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://www.aucklandnz.com/events/all-events/nz-music-month-2024-ka-mua-ka-muri",
+        "source_kind": "institutional_usage",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W030",
+          "relation": "past_to_next_challenge",
+          "context": "理解過去可幫助面對接連出現的未來難題。"
+        }
+      ]
+    },
+    {
+      "id": "W030",
+      "language_code": "ht",
+      "language_zh": "海地克里奧爾語",
+      "original": "Dèyè mòn gen mòn",
+      "meaning_zh": "一座山後還有一座山與持續挑戰",
+      "strategy_family": "探索與情報",
+      "principle_id": "layered_challenges",
+      "decision_stage": "長期累積",
+      "core_principle_zh": "一座山後還有一座山與持續挑戰",
+      "player_decision": "每段未知的地層仍藏有新問題",
+      "failure_risk": "只會無止境推高難度不提供意義",
+      "linked_chinese": [
+        {
+          "id": "I092",
+          "phrase": "別有洞天"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W029",
+          "relation": "past_to_next_challenge",
+          "context": "理解過去可幫助面對接連出現的未來難題。"
+        }
+      ]
+    },
+    {
+      "id": "W031",
+      "language_code": "id",
+      "language_zh": "印尼語",
+      "original": "Ada udang di balik batu",
+      "meaning_zh": "石頭後有蝦，比喻另有隱情",
+      "strategy_family": "合作、欺騙與信任",
+      "principle_id": "hidden_agenda",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "石頭後有蝦，比喻另有隱情",
+      "player_decision": "幫忙的 NPC 可能對古代遺物有自己的用途",
+      "failure_risk": "每個善意人物都是騙子",
+      "linked_chinese": [
+        {
+          "id": "I131",
+          "phrase": "三人成虎"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/ada_udang_di_balik_batu",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W036",
+          "relation": "cultural_context",
+          "context": "尊重地方規則，同時留意個別交易中可能有隱藏動機。"
+        }
+      ]
+    },
+    {
+      "id": "W032",
+      "language_code": "yo",
+      "language_zh": "約魯巴語",
+      "original": "Àdáṣe níí hunni; àjọṣe kì í hunni",
+      "meaning_zh": "獨力易陷困境，合作可以補強",
+      "strategy_family": "合作、欺騙與信任",
+      "principle_id": "mutual_cooperation",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "獨力易陷困境，合作可以補強",
+      "player_decision": "各專家分工才能打開古代工廠",
+      "failure_risk": "沒有單人或替代途徑就強制聯機",
+      "linked_chinese": [
+        {
+          "id": "I128",
+          "phrase": "同舟共濟"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W034",
+          "relation": "cooperative_sharing",
+          "context": "分工互助與共有資源可合作，但也有管理成本。"
+        }
+      ]
+    },
+    {
+      "id": "W033",
+      "language_code": "ak",
+      "language_zh": "阿坎語",
+      "original": "Ntɛtea betwa nsuo a, na efi dua",
+      "meaning_zh": "螞蟻藉木頭渡水",
+      "strategy_family": "合作、欺騙與信任",
+      "principle_id": "leverage_larger_system",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "螞蟻藉木頭渡水",
+      "player_decision": "小型考古隊藉古代巨型工具突破尺度限制",
+      "failure_risk": "古代機器免費解決一切挑戰",
+      "linked_chinese": [
+        {
+          "id": "I127",
+          "phrase": "四兩撥千斤"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W035",
+          "relation": "collective_intelligence",
+          "context": "利用大型外部設備與多人智慧，解決超過個人能力的難題。"
+        }
+      ]
+    },
+    {
+      "id": "W034",
+      "language_code": "mi",
+      "language_zh": "毛利語",
+      "original": "He waka eke noa",
+      "meaning_zh": "一艘可供眾人搭乘的舟",
+      "strategy_family": "合作、欺騙與信任",
+      "principle_id": "shared_resources",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "一艘可供眾人搭乘的舟",
+      "player_decision": "共用鑽探艦的燃料與回收設備",
+      "failure_risk": "共有資源管理變成強迫苦工",
+      "linked_chinese": [
+        {
+          "id": "I128",
+          "phrase": "同舟共濟"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://maoridictionary.co.nz/word/48434",
+        "source_kind": "institutional_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W032",
+          "relation": "cooperative_sharing",
+          "context": "分工互助與共有資源可合作，但也有管理成本。"
+        }
+      ]
+    },
+    {
+      "id": "W035",
+      "language_code": "ja",
+      "language_zh": "日語",
+      "original": "三人寄れば文殊の知恵",
+      "meaning_zh": "三人合力有更多智慧",
+      "strategy_family": "合作、欺騙與信任",
+      "principle_id": "teamwise_problem_solving",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "三人合力有更多智慧",
+      "player_decision": "考古、地質與工程專家組合知識破解謎團",
+      "failure_risk": "每題都要硬湊三人解鎖",
+      "linked_chinese": [
+        {
+          "id": "I129",
+          "phrase": "各司其職"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/%E4%B8%89%E4%BA%BA%E5%AF%84%E3%82%8C%E3%81%B0%E6%96%87%E6%AE%8A%E3%81%AE%E7%9F%A5%E6%81%B5",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W033",
+          "relation": "collective_intelligence",
+          "context": "利用大型外部設備與多人智慧，解決超過個人能力的難題。"
+        }
+      ]
+    },
+    {
+      "id": "W036",
+      "language_code": "ms",
+      "language_zh": "馬來語（亦見印尼語用法）",
+      "original": "Di mana bumi dipijak, di situ langit dijunjung",
+      "meaning_zh": "到一處土地便尊重當地規則",
+      "strategy_family": "合作、欺騙與信任",
+      "principle_id": "contextual_local_rules",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "到一處土地便尊重當地規則",
+      "player_decision": "不同地層文明的設備有不同操作禮儀",
+      "failure_risk": "誤解文化造成無預警永久封鎖",
+      "linked_chinese": [
+        {
+          "id": "I116",
+          "phrase": "因地制宜"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://prpm.dbp.gov.my/Cari1?d=82736&keyword=di+mana+bumi+dipijak%2C+di+situ+langit+dijunjung",
+        "source_kind": "institutional_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W031",
+          "relation": "cultural_context",
+          "context": "尊重地方規則，同時留意個別交易中可能有隱藏動機。"
+        }
+      ]
+    },
+    {
+      "id": "W037",
+      "language_code": "id",
+      "language_zh": "印尼語（亦見馬來語用法）",
+      "original": "Sambil menyelam minum air",
+      "meaning_zh": "潛水時同時喝水，比喻一舉兩得",
+      "strategy_family": "交換與機會成本",
+      "principle_id": "multi_objective_action",
+      "decision_stage": "投入中",
+      "core_principle_zh": "潛水時同時喝水，比喻一舉兩得",
+      "player_decision": "一個掃描操作同時探測地層與鑑識文物",
+      "failure_risk": "一個多用途工具碾壓所有專用工具",
+      "linked_chinese": [
+        {
+          "id": "I104",
+          "phrase": "一舉兩得"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "verified_phrase_and_sense",
+        "url": "https://en.wiktionary.org/wiki/sambil_menyelam_minum_air",
+        "source_kind": "community_dictionary",
+        "checked_on": "2026-12-24",
+        "scope": "僅有來源佐證此語言中的字形與一般語義，不代表此文化獨有起源或機制有效。"
+      },
+      "complements": [
+        {
+          "id": "W016",
+          "relation": "efficiency_and_accumulation",
+          "context": "一項行動做兩件事可以加快長期資源累積，但要保留其他配置價值。"
+        }
+      ]
+    },
+    {
+      "id": "W038",
+      "language_code": "ar",
+      "language_zh": "阿拉伯語",
+      "original": "مصائب قوم عند قوم فوائد",
+      "meaning_zh": "一方遭難或為他方帶來利益",
+      "strategy_family": "多方因果與連鎖",
+      "principle_id": "asymmetric_stakeholder_outcomes",
+      "decision_stage": "群體互動",
+      "core_principle_zh": "一方遭難或為他方帶來利益",
+      "player_decision": "地層事故讓一派損失卻給另一派新進出口",
+      "failure_risk": "以無辜受害當作無條件獎賞",
+      "linked_chinese": [
+        {
+          "id": "I081",
+          "phrase": "鷸蚌相爭"
+        }
+      ],
+      "lexical_evidence": {
+        "status": "candidate_unverified",
+        "url": null,
+        "source_kind": "not_independently_verified",
+        "checked_on": null,
+        "scope": "尚未獨立核對字形、語義與出處；不得宣稱已通過辭典驗證，也不得推斷文化獨有起源。"
+      },
+      "complements": [
+        {
+          "id": "W023",
+          "relation": "stakeholder_and_aftermath",
+          "context": "同一事故可能讓不同陣營受益或受害，也可能使失敗者發現新路。"
+        }
+      ]
+    }
+  ]
+}

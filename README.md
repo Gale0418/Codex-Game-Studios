@@ -59,3 +59,7 @@ Use the existing `/adversarial-playtest` with [boring-path audit](references/ove
 ## Game Design Mechanics — 162 idioms/proverbs and risk–reward
 
 Use the optional [Game Design Mechanics toolkit](references/design-mechanics/README.md) to translate a curated **162** Chinese idioms, sayings and classical maxims (not all Chinese idioms) into player decisions, including proportional high-risk/high-reward, retreat, long-term resources, exploration, cooperation and unexpected reversals. Includes mining-feel, boss-readability, long-horizon replayability and pixel-perfect audits; choose fitting cards and test in real builds. Only 12 idiom wordings have individually checked official dictionary links so far; others are marked pending. No extra commands, all-idiom claims or live game changes.
+
+## World Proverb Mechanics — complementary decisions
+
+The [world proverb atlas](references/design-mechanics/world-proverbs.md) adds 38 original-language candidates (25 phrase/sense source-checked, 13 marked pending), linked to the existing 162 Chinese entries through [one 14-family global taxonomy](references/design-mechanics/global-strategy-index.json). Each records language, documented wording/source, core principle, player decision, failure risk and **contextual complementary** relationships, not artificial opposing slogans. See [Bank-or-Push](references/design-mechanics/bank-or-push.md): the same player can take a risk first and intelligently cash out later. Game-show point values are synthetic, with no real-money wagering.
