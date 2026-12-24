@@ -47,3 +47,7 @@ Use `/team-polish` and the [Product Excellence / Full Capability extension](refe
 ## OVERLORD — research and empirical QA
 
 Opt in with `/overlord` for bounded research and adversarial verification, or use `/prototype-arena`, `/visual-lab`, `/empirical-verify`, `/invariant-check`, `/adversarial-playtest`, `/stress-swarm` and `/replay-seed` individually. Commands are Skill routing intents, not guarantees of native host slash commands. Keep normal work lightweight. See [operating model](references/overlord/operating-model.md) and [adapter protocol](references/overlord/empirical-protocol.md). Real game verification requires a project-specific adapter or browser/engine runner; the demo is not a test of your game. No external/live-service load tests.
+
+## Game Design Mechanics
+
+Optional [162-item curated idiom/proverb atlas](references/design-mechanics/idiom-atlas.md) and [Risk–Reward Gate](references/design-mechanics/risk-reward-gate.md), with mining, boss readability, long-horizon replay and pixel-art audits. Twelve phrases have individually checked official dictionary links; most are labeled not individually checked. No new native commands or required game mechanics.

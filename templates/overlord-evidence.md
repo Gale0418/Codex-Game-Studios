@@ -27,6 +27,14 @@
 
 - Remedies compared (preserve / improve alternatives / fix exploit), regression and held-out cases, human-play status:
 
+## Optional mechanic-decision audit (only when relevant)
+
+- Selected idiom/proverb and actual (or only hypothetical) meaning; source confidence:
+- Player decision (safe / risky / alternative), danger signal, success reward, failure and recovery, cash-out:
+- Observed input-to-impact / material feedback / boss telegraph / build synergy / pixel output (only applicable modalities):
+- Baseline, exact build/seed, tested samples and human-play status; unsupported claims remain NOT ASSESSED:
+- Prior strengths, risk, exploit/counterexample, approved modification and held-out verification:
+
 ## Performance
 
 - Scenario and settings, sample count, frame-time p50/p95/p99, memory, CPU/GPU, limits and comparison:

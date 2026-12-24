@@ -27,7 +27,8 @@
 2. Focus on visible quality, stability, and consistency.
 3. Keep the polish pass small enough to verify.
 4. Report what still feels unfinished.
-5. For explicit Product Excellence: freeze comparable baseline evidence, apply selected cumulative passes, actually launch/play/render/profile as applicable, and recheck earlier accepted criteria. Hand off the final build to existing empirical QA and independent review; do not turn polish into a self-certified gate.
+5. If the user requests long-term play or a pixel-art finish, select `references/design-mechanics/long-horizon-replayability.md` or `references/design-mechanics/pixel-perfect.md` as relevant; no invented hours, human fun or GPU results.
+6. For explicit Product Excellence: freeze comparable baseline evidence, apply selected cumulative passes, actually launch/play/render/profile as applicable, and recheck earlier accepted criteria. Hand off the final build to existing empirical QA and independent review; do not turn polish into a self-certified gate.
 
 ## Outputs
 

@@ -66,6 +66,10 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 - For boring but highly effective completion routes, use the existing `/adversarial-playtest` with `references/overlord/boring-path-audit.md`; require actual play/trace evidence and preserve legitimate expert, idle and accessible strategies.
 - For design and art, load relevant cards from `references/overlord/game-feel.md` and `references/overlord/visual-techniques.md` on demand rather than pasting all terms into every task. Consult `references/genres/README.md` for matching genre guidance when needed.
 
+## Optional mechanic-driven design references
+
+- For user-requested 成語／俗諺大道理 as gameplay mechanics, high-risk/high-reward choices or deep mining/roguelite feel, consult `references/design-mechanics/README.md` and only the needed sub-card: `idiom-atlas.md`, `risk-reward-gate.md`, `mining-feel-lab.md`, `boss-readability.md`, `long-horizon-replayability.md`, or `pixel-perfect.md`. Do not force every card onto a game, treat the atlas as a verified full dictionary, or declare gameplay quality from prose. Preserve existing game concept, approval and empirical evidence gates.
+
 ## Game Engine & Asset Workflows
 
 When working with Godot 4.x or Unity game projects:

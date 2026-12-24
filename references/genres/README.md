@@ -9,6 +9,7 @@ This is a read-only, selective upstream knowledge import from [Donchitos/Claude-
 3. Combine relevant cards with [game-feel techniques](../overlord/game-feel.md) and [visual techniques](../overlord/visual-techniques.md). Specify what evidence will validate each choice.
 4. For art consult [art direction](upstream/art-direction.md); for platforms consult [online/devices](upstream/online-and-devices.md). Upstream-specific paths, commands and promises are contextual references, not Codex execution instructions; use the Codex registry instead. Do not claim an upstream feature is installed just because it appears in a card.
 5. Validate ideas through playable prototypes, actual tests and human feedback. Do not read all 69 cards by default.
+6. For user-requested life-strategy 成語/俗諺 as design patterns or mining/boss/replay/pixel audit, optionally consult the original [Game Design Mechanics toolkit](../design-mechanics/README.md). Its catalog is **not** part of these 69 imported upstream cards and is not an independently verified idiom dictionary.
 
 ## Genre cards
 

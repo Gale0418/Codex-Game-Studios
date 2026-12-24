@@ -82,3 +82,7 @@ python3 scripts/install.py
 ## 技能更新
 
 內建每日版本提醒、正式發布驗證下載、Stable/Beta/Dev、Doctor 與上游比對。更新須明確同意；複雜 Plugin 安裝仍走原安裝器與備份流程。詳見 [維護說明](SKILL-MAINTENANCE.md)。
+
+## 📚 成語機制實驗室與高風險高收益
+
+新增[成語設計機制詞庫](references/design-mechanics/idiom-atlas.md)：**162 項、14 類**，涵蓋富貴險中求、急流勇退、塞翁失馬、破釜沉舟、以逸待勞、合作與因果反轉；包含俗諺與典籍成句，**不是漢語所有成語**。其中 12 項已逐條核對教育部《成語典》，其餘標記待核典，遊戲轉譯均屬設計提案。[Risk–Reward Gate](references/design-mechanics/risk-reward-gate.md)要求危險可預判、有價值回報、失敗可學習、合理撤退與安全選項，避免無意義送死或賭博式誘導。另新增[採礦手感](references/design-mechanics/mining-feel-lab.md)、[巨獸招式](references/design-mechanics/boss-readability.md)、[長期耐玩度](references/design-mechanics/long-horizon-replayability.md)及[像素品質](references/design-mechanics/pixel-perfect.md)稽核，沿用現有工作流程，不強迫所有遊戲採用。

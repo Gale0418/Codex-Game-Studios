@@ -24,7 +24,7 @@
 ## Steps
 
 1. Map the intended pacing and spatial rhythm.
-2. Identify the choke points and empty spaces.
+2. Identify the choke points and empty spaces. For vertical mining/archaeology zones, consult `references/design-mechanics/mining-feel-lab.md` for material identity and depth-based new actions and `references/design-mechanics/risk-reward-gate.md` for danger/reward and extraction choices, only if relevant.
 3. Keep layout changes aligned with the rules and objectives.
 4. Verify the flow in play.
 

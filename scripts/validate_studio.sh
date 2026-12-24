@@ -130,6 +130,7 @@ if [ -n "$legacy_refs" ]; then
 fi
 
 "$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_product_polish.py" || fail "Product polish contract tests failed"
+"$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_design_mechanics.py" || fail "Game design mechanics contract tests failed"
 
 template_inputs=(
   "$ROOT/SKILL.md"

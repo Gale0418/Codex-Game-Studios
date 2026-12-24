@@ -47,3 +47,7 @@
 ## OVERLORD — 研究開発・実証 QA
 
 `/overlord` は予算と停止条件付きの研究・敵対的テスト用です。個別に `/prototype-arena`、`/visual-lab`、`/empirical-verify`、`/invariant-check`、`/adversarial-playtest`、`/stress-swarm`、`/replay-seed` を利用できます。Skill のルーティング意図であり、ホストのネイティブコマンドを保証するものではありません。[運用モデル](references/overlord/operating-model.md)・[テストプロトコル](references/overlord/empirical-protocol.md) を参照してください。実際のゲーム検証にはプロジェクト用アダプターが必要です。
+
+## 任意のゲームメカニクス設計資料
+
+[162 件の成語・格言の設計アトラス](references/design-mechanics/idiom-atlas.md)（全成語ではなく選集）と[リスク／リワード監査](references/design-mechanics/risk-reward-gate.md)を追加。採掘の操作感、ボスの予兆、公平性、長期プレイ、ピクセル表示も必要時だけ検証します。
