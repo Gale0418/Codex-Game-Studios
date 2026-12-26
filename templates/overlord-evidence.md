@@ -30,7 +30,10 @@
 ## Optional mechanic-decision audit (only when relevant)
 
 - Selected idiom/proverb(s), language, original wording, source confidence and shared strategy family:
-- Complementary decision stage/condition (e.g. venture early, bank after loot), and hypothetical/verified state:
+- Complementary decision stage/condition (e.g. venture early, bank after loot), hypothetical/verified state, DESIGNER ONLY:
+- Actual player-visible cues (danger, safe exit), absent proverb titles and strategic spoilers:
+- Foreshadowed irreversible rule; one-use portal or no-respawn cleared path, when actually implemented:
+- Actual return/enter/reload/death state, reward settlement, duplicate/softlock testing:
 - Player decision (safe / risky / alternative), danger signal, success reward, failure and recovery, cash-out:
 - Observed input-to-impact / material feedback / boss telegraph / build synergy / pixel output (only applicable modalities):
 - Baseline, exact build/seed, tested samples and human-play status; unsupported claims remain NOT ASSESSED:

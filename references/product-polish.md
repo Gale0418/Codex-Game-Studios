@@ -40,6 +40,8 @@ Vocabulary: game feel; input latency; action-feedback loop; anticipation and fol
 
 For games explicitly promising long-term variety, optionally inspect [long-horizon replayability](design-mechanics/long-horizon-replayability.md); for pixel art inspect [pixel-perfect audit](design-mechanics/pixel-perfect.md); for risky resource loops use [risk-reward](design-mechanics/risk-reward-gate.md). These are specialized lenses, not mandatory new four-kings passes.
 
+Designer-only proverbs follow [Diegetic Strategy Cues](design-mechanics/diegetic-strategy-design.md). Do not spoil a choice by adding a moral caption, 'correct route', explicit chances or unwanted bank dialog. Verify first-time comprehension of environmental cues separately from displaying the answer; maintain accessibility.
+
 ## FULL CAPABILITY | 全能力動員
 
 Exact natural-language trigger: **盡可能把你所有能力都用上**. Apply this overlay to the current task when requested, even outside polish. Do not automatically change the task, enable OVERLORD, increase effort or launch all four passes. No extra permissions or hidden model power.

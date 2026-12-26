@@ -83,6 +83,10 @@ python3 scripts/install.py
 
 內建每日版本提醒、正式發布驗證下載、Stable/Beta/Dev、Doctor 與上游比對。更新須明確同意；複雜 Plugin 安裝仍走原安裝器與備份流程。詳見 [維護說明](SKILL-MAINTENANCE.md)。
 
+## 🎭 諺語是設計師的隱藏規則，不是玩家教學
+
+新增[隱性諺語場景設計](references/design-mechanics/diegetic-strategy-design.md)：200 項中外諺語是 **designer-only**。不在 HUD、NPC、任務、成就或提示中直接公布智慧、風險級別、最優答案及隱藏獎勵。玩家只看見剛打完 Boss 後的邪惡發光大門與平靜返程，自主決定是否冒險。可用[一次性傳送門或不重生的原路](examples/design-mechanics/ominous-gate.md)保證真正撤離；若退出永久關閉挑戰，須先用世界規則或環境伏筆暗示，不可暗中坑害玩家。保留無障礙替代訊號。
+
 ## 🌍 全球諺語與互補策略
 
 新增[跨語言諺語 38 條](references/design-mechanics/world-proverbs.md)：附語言與原文、核心原理、玩家決策、失敗風險、來源及其他諺語的**有條件互補關係**。與原有中文 162 條透過[全球策略分類](references/design-mechanics/global-strategy-index.json)沿用同一套 14 類，不重新造輪子。目前 25 條語句／一般語義有可查證來源，13 條列為待核對，皆不主張某文化獨有起源。[Bank-or-Push 抉擇](references/design-mechanics/bank-or-push.md)說明「先冒險、後見好就收」可同時正確，如虛構遊戲節目保留 10 萬或冒險衝 100 萬、失敗歸零。不新增真實金錢賭博或強制獎勵。

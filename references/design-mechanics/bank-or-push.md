@@ -1,6 +1,6 @@
 # BANK OR PUSH — 風險時機與保本決策
 
-This complements [Risk–Reward Gate](risk-reward-gate.md), [Global Proverb Mechanics](world-proverbs.md) and [the unified taxonomy](global-strategy-index.json). It is a design lens, **not** a real-money gambling mechanic, paid wagering service or required minigame.
+This complements [Risk–Reward Gate](risk-reward-gate.md), [Global Proverb Mechanics](world-proverbs.md) and [the unified taxonomy](global-strategy-index.json). It is a **DESIGNER-ONLY** lens, **not** a real-money gambling mechanic, paid wagering service or required minigame. **Do not tell players the proverbs, risk/reward labels, numerical odds, optimal route or exact prize in dialogue, UI, maps, tutorials or achievements.** Use [Diegetic Strategy Cues](diegetic-strategy-design.md): an ominously luminous door and an evident way back speak through the world, not a choice menu. The specific irreversible consequence must be learnable from established world rules or sufficient environmental setup.
 
 ## Core correction: complementary, not contradictory
 
@@ -21,15 +21,15 @@ A hypothetical contestant has **100,000 points guaranteed if they stop now**. Th
 - Push: expected payout `p(success) × 1,000,000 + (1-p) × 0`.
 - **Risk-neutral monetary break-even** (ignoring time and effort): `p > 0.10`; equality at 10%. This calculation is **not** the optimal decision for every person and not a measured success probability.
 - A cautious player may value certainty more; an expert may raise success probability through skill; an explorer may value the new route or story more than score. If the stakes are already permanently banked, failure cannot delete them.
-- Show the prize, what can be lost, the option to stop and (where the design promises transparency) meaningful hazard information **before** pushing. Do not invent a percentage for a hidden RNG/system. On real build, test whether the displayed and actual outcomes match.
+- **Keep numerical reward/odds analysis backstage.** The designer knows the cargo at stake and the hidden prize, but the player sees only the ordinary carried inventory, a credible safe exit and legible **environmental danger cues** (hostile pulsing gate, tremor, markings, disrupted architecture). Do not reveal the prize or the correct choice in a modal, tooltip or spoken proverb. A meaningful irreversible opportunity loss should be foreshadowed through previously established world grammar. Do not invent a percentage for a hidden RNG/system. On the actual build, test whether the environment and consequences match those rules.
 
 ## Risk, option value and player agency
 
 - **Payoff diversity**: currency, knowledge, shortcut, rare equipment, reputation, recovered ally or one-time scene. Hard paths should be *worthwhile relative to player goals*, not automatically more coins per minute.
 - **Loss and fallback**: points/cargo can become zero when that is the informed stake. A failed exploration may still leave learned boss patterns, clearer terrain or a recoverable cache *if intentionally supported*; do not turn guaranteed consolation into the safest farm.
 - **Opportunity cost**: compare spent time, equipment wear, rescue distance, future progression and forfeited alternatives, not just immediate prizes.
-- **Timing windows**: allow a reliable checkpoint after some gain; sometimes a player who repeatedly pushes risks eventual ruin. Check whether the bank button is ever realistically chosen.
-- **Three routes**: safe bank; daring continuation; alternate skill/knowledge-based route (when fitting). The third is an actual meaningful option, not an illusion.
+- **Timing windows**: allow a reliable *in-world retreat* after some gain (cleared route, lift, or one-use teleport); sometimes a player who repeatedly pushes risks eventual ruin. Test whether players ever voluntarily take the safe route without a "Bank Now" button or explicit strategy prompt.
+- **Three routes**: safe extraction; ominous challenge; alternate skill/knowledge-based scouting route (when fitting). Present as **places and actions**, not three labeled UI options. The third is an actual meaningful option, not an illusion.
 - **Player skill and difficulty**: winning odds can depend on real mastery, equipment, accessible controls and visible hazards. Avoid arbitrary fake risk odds or hidden rule changes.
 - **Anti-dominance**: do not make never-risking permanently superior by farming one safe node, or every-risk permanently superior by always increasing payouts faster than losses. Legitimate mastered speedruns, idle and safe/casual routes remain allowed.
 - **Not an actual casino**: no paid betting, deceptive monetization, retention manipulation, fake near misses or forced real-money risk. This design is about fictional decisions and game outcomes.

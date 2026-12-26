@@ -132,6 +132,7 @@ fi
 "$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_product_polish.py" || fail "Product polish contract tests failed"
 "$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_design_mechanics.py" || fail "Game design mechanics contract tests failed"
 "$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_world_proverbs.py" || fail "World proverbs contract tests failed"
+"$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_diegetic_strategy.py" || fail "Diegetic strategy contract tests failed"
 
 template_inputs=(
   "$ROOT/SKILL.md"

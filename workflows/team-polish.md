@@ -30,6 +30,8 @@
 5. If the user requests long-term play or a pixel-art finish, select `references/design-mechanics/long-horizon-replayability.md` or `references/design-mechanics/pixel-perfect.md` as relevant; no invented hours, human fun or GPU results.
 6. For explicit Product Excellence: freeze comparable baseline evidence, apply selected cumulative passes, actually launch/play/render/profile as applicable, and recheck earlier accepted criteria. Hand off the final build to existing empirical QA and independent review; do not turn polish into a self-certified gate.
 
+For hidden strategy design, do not add explicit idiom titles, moral captions, strategy labels or numerical risk spoilers just for visual polish. Check `references/design-mechanics/diegetic-strategy-design.md`; protect ordinary UX/accessibility and the intended mystery.
+
 ## Outputs
 
 - Cleanup list

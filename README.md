@@ -56,6 +56,10 @@ Use the existing `/adversarial-playtest` with [boring-path audit](references/ove
 
 [Check and verify a release](SKILL-MAINTENANCE.md), then use the studio installer to apply it.
 
+## Hidden proverbs, diegetic choices
+
+The 200 Chinese/world proverbs are **designer-only** mechanics references, never automatic player-facing instructions. Use [Diegetic Strategy Cues](references/design-mechanics/diegetic-strategy-design.md): an ominous gate, safe cleared return path or familiar one-use teleport let a player infer their options without a forced menu or a proverb. Teach meaningful irreversible consequences through world grammar and accessible cues. The [ominous-gate example](examples/design-mechanics/ominous-gate.md) is synthetic, not a real playtest.
+
 ## Game Design Mechanics — 162 idioms/proverbs and risk–reward
 
 Use the optional [Game Design Mechanics toolkit](references/design-mechanics/README.md) to translate a curated **162** Chinese idioms, sayings and classical maxims (not all Chinese idioms) into player decisions, including proportional high-risk/high-reward, retreat, long-term resources, exploration, cooperation and unexpected reversals. Includes mining-feel, boss-readability, long-horizon replayability and pixel-perfect audits; choose fitting cards and test in real builds. Only 12 idiom wordings have individually checked official dictionary links so far; others are marked pending. No extra commands, all-idiom claims or live game changes.

@@ -72,6 +72,8 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 
 - When cross-language sayings inspire strategic choices, use the **same 14-family classification** in `references/design-mechanics/global-strategy-index.json`, load `world-proverbs.md` plus `bank-or-push.md` for conditional, staged, mutually reinforcing decisions; never assume two proverbs contradict each other or that all external wordings are verified.
 
+- Proverbs and global strategy references are **designer-only authoring rules**, never automatic player hints. For post-boss forks consult `references/design-mechanics/diegetic-strategy-design.md`: ominous optional gate versus safe cleared exit or established one-use portal; do not display the proverb, optimal choice, hidden prize or exact odds. Teach significant irreversible rules via world cues and preserve accessibility.
+
 ## Game Engine & Asset Workflows
 
 When working with Godot 4.x or Unity game projects:

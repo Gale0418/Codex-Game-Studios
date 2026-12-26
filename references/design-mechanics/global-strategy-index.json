@@ -322,5 +322,8 @@
       ],
       "world_ids": []
     }
-  ]
+  ],
+  "player_visibility_policy": "designer_only_never_render_proverbs_as_gameplay_hints",
+  "authoring_contract": "諺語、格言、原文、詞條 ID、策略分類、關係及賠率分析只供設計師使用；玩家從世界中的門、光、聲、地形、撤退通道及後果自行判斷，不直接看到本詞庫的智慧標籤與答題提示。例外只有使用者明確授權的劇情台詞／文化內容。",
+  "diegetic_protocol": "references/design-mechanics/diegetic-strategy-design.md"
 }

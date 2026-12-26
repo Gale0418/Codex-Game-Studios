@@ -27,6 +27,12 @@ The [162-entry Idiom Atlas](idiom-atlas.md) is a **curated game-design translati
 
 No external game design prompt pack, proprietary code or artwork was imported. No actual game or benchmark was run when this document was authored.
 
+## Designer-only diegetic strategy correction (2026-12-26)
+
+- [Hidden Proverb Design](diegetic-strategy-design.md) is the authoring boundary: words, strategy calculations and classifications must not become automatic player-facing hints; players infer the options through environmental cues and actual route behavior.
+- [Game Developer: Level Design Tricks of the Trade](https://www.gamedeveloper.com/design/level-design-tricks-of-the-trade) on implicit guidance; [Ten Principles of Good Level Design](https://www.gamedeveloper.com/design/ten-principles-of-good-level-design-part-1-) on implicit and emergent storytelling; [UCLA: Visually Directing the Player](https://games.ucla.edu/wp-content/uploads/2011/05/Nuernberger-Visually-Directing-the-Player.pdf) on visual direction without giving the answer.
+- [BoardGameGeek Push Your Luck](https://boardgamegeek.com/boardgamemechanic/2661/press-your-luck) on voluntary risk versus securing gains. No copying of television game rules.
+
 ## World proverbs and conditional choice design
 
 - [World Proverb Atlas](world-proverbs.md) contains 38 curated language examples; 25 phrase-and-sense entries have directly checked URLs and 13 remain candidate_unverified. [Provenance](global-provenance.md) distinguishes a documented language of use from unproven exclusive historical origin. 162 Chinese entries remain independently indexed via [shared taxonomy](global-strategy-index.json).
