@@ -29,7 +29,7 @@
 2. Explore in-world perspectives across relevant normal, unusual, extreme and no-player-input cases. Separate imagined events from documented and observed facts. Use temporal and spatial counterfactuals; do not demand autonomous simulation where unsuitable.
 3. When the issue is sparse or repetitive exploration, apply optional `references/world-walker/discovery-pacing.md`: sample actual candidate paths across player speeds and entrances, check cue -> choice -> payoff and purposeful negative space; hand map edits to the existing `workflows/team-level.md` lane. Return to engineering; compare with source and actual gameplay/render/audio when available. Identify causal gaps, missing affordances, design-language drift and player-visible consequences. Record missing evidence honestly.
 4. Compare status quo, strongest feasible improvement and a different alternative. Review conflicts, cost, accessibility, performance, fun and scope. Prefer representation tiers and ablation over feature inflation.
-5. Choose a bounded slice with a falsifiable acceptance test and stopping rule. If implementation is authorized, hand off to existing studio lanes (Visual Lab, prototype, dev-story, empirical QA, etc.) and verify the actual result; otherwise return proposal only. Never change task truth or global settings. 
+5. Choose a bounded slice with a falsifiable acceptance test and stopping rule. If implementation is authorized, hand off to existing studio lanes (Visual Lab, prototype, dev-story, empirical QA, etc.) and verify the actual result; otherwise return proposal only. Never change task truth or global settings.
 6. Checkpoint, retain rejected alternatives and report remaining unknowns.
 
 ## Outputs

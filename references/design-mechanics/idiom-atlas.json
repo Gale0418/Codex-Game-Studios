@@ -1,0 +1,1955 @@
+{
+  "schema": 1,
+  "title": "IDIOM DESIGN ATLAS — 成語設計機制詞庫",
+  "as_of": "2026-12-24",
+  "note": "策展式相關詞庫，不是所有成語；每項的設計含義是原創遊戲機制假設，只有 lexical_evidence 明示的條目已逐條核對教育部成語典。俗諺、格言、常見四字語須明確區分。不能自動實作或強制使用。",
+  "cards": [
+    {
+      "id": "I001",
+      "phrase": "富貴險中求",
+      "category": "冒險與獎賞",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "玩家選擇進入高危地層，取得獨特古代技術",
+      "design_guardrail": "稀有報酬必須有線索與撤退選擇",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I002",
+      "phrase": "不入虎穴，焉得虎子",
+      "category": "冒險與獎賞",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "隱密巢穴保有破局情報，冒險深入才能解鎖捷徑",
+      "design_guardrail": "不能把唯一主線藏在不可預見的秒殺後",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I003",
+      "phrase": "鋌而走險",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "資源不足時仍可啟動高風險短路鑽探",
+      "design_guardrail": "清楚呈現損失與事故後果",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I004",
+      "phrase": "孤注一擲",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "把剩餘電力集中於一次破岩突破",
+      "design_guardrail": "不因單次失敗直接摧毀整局數小時進度",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I005",
+      "phrase": "虎口拔牙",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "貼近大型敵人弱點採集稀有零件",
+      "design_guardrail": "需要可讀的弱點與公平反應窗口",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I006",
+      "phrase": "破釜沉舟",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "自願放棄安全返航點換強力一次性增幅",
+      "design_guardrail": "需要事先明示不可逆性及保留其他路線",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=-5598"
+      }
+    },
+    {
+      "id": "I007",
+      "phrase": "背水一戰",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "絕境下啟用可控的反擊技能或環境機關",
+      "design_guardrail": "不把低血量增傷當唯一可能",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1587"
+      }
+    },
+    {
+      "id": "I008",
+      "phrase": "置之死地而後生",
+      "category": "冒險與獎賞",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "陷阱般的危險區可透過新規則逆轉局面",
+      "design_guardrail": "困境應有推理與操作解法",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I009",
+      "phrase": "九死一生",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "高壓逃生路線成功後獲得重要解鎖",
+      "design_guardrail": "不要把成功幾率壓到近零又無補償",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I010",
+      "phrase": "火中取栗",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "高價道具藏於另一勢力守護的熱區",
+      "design_guardrail": "提醒可能成為 NPC 利用的工具",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I011",
+      "phrase": "捨生取義",
+      "category": "冒險與獎賞",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "救援 NPC 與保留稀有戰利品不可兼得",
+      "design_guardrail": "道德取捨別偷換為數值唯一正解",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I012",
+      "phrase": "急流勇退",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "抵達撤離站可立即存入本次戰利品",
+      "design_guardrail": "安全退出不應比無腦送死更差",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I013",
+      "phrase": "見好就收",
+      "category": "撤退與保全",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "深入一層前提供明確結算與繼續選擇",
+      "design_guardrail": "別用隱藏機率逼迫玩家冒險",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I014",
+      "phrase": "留得青山在，不怕沒柴燒",
+      "category": "撤退與保全",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "放棄部分材料換保存地圖與核心研究進度",
+      "design_guardrail": "保本機制不得永遠優於冒險",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I015",
+      "phrase": "未雨綢繆",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "事先探測氣體與塌方並攜帶應對道具",
+      "design_guardrail": "提示與預備不能變成冗長例行公事",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I016",
+      "phrase": "居安思危",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "安全區也可以預見風暴與供電負荷",
+      "design_guardrail": "不要用無預警事故懲罰休閒玩家",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I017",
+      "phrase": "有備無患",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "備用電池與救援繩降低特定失敗後果",
+      "design_guardrail": "工具成本與權衡可理解",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I018",
+      "phrase": "防患未然",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "補強礦道支架可預防日後塌方",
+      "design_guardrail": "事前訊號與因果要可觀察",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I019",
+      "phrase": "趨吉避凶",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "危險聲景與地質掃描提供迴避路線",
+      "design_guardrail": "避免把謹慎玩法當膽小而罰分",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I020",
+      "phrase": "狡兔三窟",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "建立多條返回通道以降低撤退風險",
+      "design_guardrail": "不要讓重複建通道成唯一最佳策略",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I021",
+      "phrase": "步步為營",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "每深入一區先設立可逆探勘據點",
+      "design_guardrail": "節奏可快可慢，不強迫每格確認",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I022",
+      "phrase": "以退為進",
+      "category": "撤退與保全",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "撤回舊區域取得新工具再破解深層機關",
+      "design_guardrail": "回頭路應有意義而非純粹拖時間",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I023",
+      "phrase": "殺雞取卵",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "拆解可再生礦脈可獲立即稀有核心",
+      "design_guardrail": "一次收益應犧牲可見長期產出",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=333"
+      }
+    },
+    {
+      "id": "I024",
+      "phrase": "竭澤而漁",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "過量抽取能源會破壞下層生態與後續收成",
+      "design_guardrail": "給玩家其他維護與恢復選擇",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=10"
+      }
+    },
+    {
+      "id": "I025",
+      "phrase": "貪小失大",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "為追逐小礦石而耗盡逃生燃料",
+      "design_guardrail": "結果要符合玩家已獲得的風險資訊",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I026",
+      "phrase": "因小失大",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "拾取微利物件可能錯過時效更高的路線",
+      "design_guardrail": "保留回頭補救，避免惡意誤導",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I027",
+      "phrase": "飲鴆止渴",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "用不穩定能源短時間提高鑽速但增加設備損耗",
+      "design_guardrail": "展示持續代價，不允許永續免費狂暴",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I028",
+      "phrase": "得不償失",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "過度裝滿背包讓返航成本高於收穫",
+      "design_guardrail": "提供重量與耗能預覽",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I029",
+      "phrase": "量入為出",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "基地升級必須規畫維修材料與維生資源",
+      "design_guardrail": "不可因隱藏支出形成死局",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I030",
+      "phrase": "開源節流",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "找到新的能源來源或縮減耗能",
+      "design_guardrail": "兩者都有策略用途",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I031",
+      "phrase": "奇貨可居",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "稀有古物暫留研究可改善未來交易條件",
+      "design_guardrail": "囤貨需要保管與機會成本",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I032",
+      "phrase": "坐地起價",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "危機期間的補給點價格反映供需變化",
+      "design_guardrail": "別用無預警漲價封死進度",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I033",
+      "phrase": "囤積居奇",
+      "category": "貪婪與資源",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "長期庫存可應對缺貨但占用容量",
+      "design_guardrail": "不能允許無風險無上限套利",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I034",
+      "phrase": "以逸待勞",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "等巨獸攻擊結束再趁恢復窗採樣",
+      "design_guardrail": "時間窗口須能預見",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=972"
+      }
+    },
+    {
+      "id": "I035",
+      "phrase": "欲速則不達",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "連續超速挖掘讓機械過熱反而更慢",
+      "design_guardrail": "熱量警示與反饋必須清晰",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=13016"
+      }
+    },
+    {
+      "id": "I036",
+      "phrase": "審時度勢",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "岩層壓力與敵人移動決定最佳進攻時刻",
+      "design_guardrail": "不同方案應有互補性",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I037",
+      "phrase": "見機行事",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "地震時改採救援或撤離任務",
+      "design_guardrail": "真實狀態驅動，不靠隨機強制事件",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I038",
+      "phrase": "當機立斷",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "短窗口內切換封鎖艙以避免災變",
+      "design_guardrail": "限時決策需有足夠資訊",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I039",
+      "phrase": "伺機而動",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "等待巡邏怪背對時穿過危險縫隙",
+      "design_guardrail": "潛行視聽提示明確",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I040",
+      "phrase": "養精蓄銳",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "準備工具與備件後挑戰更深地層",
+      "design_guardrail": "積累階段有上限避免無聊農資源",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I041",
+      "phrase": "乘勝追擊",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "敵人硬直時可追擊取得額外礦石",
+      "design_guardrail": "風險與反擊窗口成比例",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I042",
+      "phrase": "趁熱打鐵",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "熔岩凝固前進行短時間採樣",
+      "design_guardrail": "絕不強制隱形倒數",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I043",
+      "phrase": "事不宜遲",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "裂縫正在合攏，需要果斷撤離",
+      "design_guardrail": "倒數具可讀性",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I044",
+      "phrase": "隨機應變",
+      "category": "時機與節奏",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "裝備可在不同災害條件改變用途",
+      "design_guardrail": "避免唯一固定公式通吃",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I045",
+      "phrase": "塞翁失馬",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "失去機器零件可能揭露隱藏科技回收線索",
+      "design_guardrail": "不是每次故意失敗都能套利",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=534"
+      }
+    },
+    {
+      "id": "I046",
+      "phrase": "否極泰來",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "危機後地質穩定開出新通路",
+      "design_guardrail": "危機轉折要有因果線索",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I047",
+      "phrase": "柳暗花明",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "挖到死路可從側壁探出新通道",
+      "design_guardrail": "探索努力獲有意義的新資訊",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I048",
+      "phrase": "絕處逢生",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "燃料耗盡時可利用環境電池求生",
+      "design_guardrail": "救援需技能或準備",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I049",
+      "phrase": "逢凶化吉",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "地震破壞既有通路也暴露遺跡",
+      "design_guardrail": "不保證所有災難都帶來獎勵",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I050",
+      "phrase": "轉危為安",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "破壞性危險可被玩家重新導向作為資源",
+      "design_guardrail": "需要可推導的改造方式",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I051",
+      "phrase": "亡羊補牢",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "失敗後可修繕支架避免相同事故",
+      "design_guardrail": "修復必須降低未來真風險",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I052",
+      "phrase": "吃一塹，長一智",
+      "category": "失敗與轉化",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "失敗保留敵人攻擊記錄或地質圖",
+      "design_guardrail": "別剝奪重試成本",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I053",
+      "phrase": "捲土重來",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "保留學到的挖掘技術後重開探索",
+      "design_guardrail": "永久成長不可抵銷所有難度",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I054",
+      "phrase": "東山再起",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "失去一艘鑽地機仍可利用回收系統重建",
+      "design_guardrail": "恢復流程要短且可預測",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I055",
+      "phrase": "苦盡甘來",
+      "category": "失敗與轉化",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "高壓段後提供安全探索與明確回報",
+      "design_guardrail": "獎勵節奏要有對比",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I056",
+      "phrase": "失之東隅，收之桑榆",
+      "category": "失敗與轉化",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "放棄礦物收益換取文明文獻的永久解鎖",
+      "design_guardrail": "兩種收益需可比較而非假選擇",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I057",
+      "phrase": "聚沙成塔",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "小型樣本累積到足以解鎖研究專案",
+      "design_guardrail": "避免幾百次重複操作",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=933"
+      }
+    },
+    {
+      "id": "I058",
+      "phrase": "積少成多",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "零碎材料經分類回收變成實用零件",
+      "design_guardrail": "回收需要可視化進度",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I059",
+      "phrase": "滴水穿石",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "重複小規模鑽鑿可突破高硬度礦石",
+      "design_guardrail": "不能比合理升級路線高效太多",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I060",
+      "phrase": "鍥而不捨",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "逐漸掌握高難操作時獲得可量測熟練收益",
+      "design_guardrail": "技能成長不可變為必須長時間刷",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I061",
+      "phrase": "厚積薄發",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "長期研究的能量在重要劇情時解鎖組合",
+      "design_guardrail": "前期累積有可見作用",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I062",
+      "phrase": "熟能生巧",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "良好節奏會提高採礦效率與操作精度",
+      "design_guardrail": "要有寬容窗口及輔助選項",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I063",
+      "phrase": "循序漸進",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "地層循序教授掃描、鑽探、機械接管",
+      "design_guardrail": "不要一次塞滿全部系統",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I064",
+      "phrase": "大器晚成",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "慢熱機械套裝於後期提供獨特優勢",
+      "design_guardrail": "前期不可完全無用",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I065",
+      "phrase": "揠苗助長",
+      "category": "長期投資與技能",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "超速研發提高當下科技但增加故障與維修",
+      "design_guardrail": "不要罰普通玩家正常進度",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I066",
+      "phrase": "磨刀不誤砍柴工",
+      "category": "長期投資與技能",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "改良鑽頭與地質掃描降低以後耗時",
+      "design_guardrail": "準備與直接行動都具價值",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I067",
+      "phrase": "千里之行，始於足下",
+      "category": "長期投資與技能",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "從小型遺跡調查逐步展開星球真相",
+      "design_guardrail": "每階段具有獨立可見的里程碑",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I068",
+      "phrase": "聲東擊西",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "以爆破聲引走巨獸從別處偷渡",
+      "design_guardrail": "敵方必須對聲源作合理反應",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I069",
+      "phrase": "調虎離山",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "將守衛引出資源據點再採集",
+      "design_guardrail": "可預期追逐與回防",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I070",
+      "phrase": "圍魏救趙",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "不硬打敵人，切斷牠依賴的發電機組",
+      "design_guardrail": "讓間接攻擊有可見因果",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I071",
+      "phrase": "借刀殺人",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "誘導不同生物互相干擾以突破封鎖",
+      "design_guardrail": "不靠隱性判定造成不可理解結局",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I072",
+      "phrase": "釜底抽薪",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "切斷礦道熱源癱瘓危險機關",
+      "design_guardrail": "結構要符合世界規律",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I073",
+      "phrase": "出其不意",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "出其不意從地底側面突入遺跡",
+      "design_guardrail": "不能讓埋伏無預警致死",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I074",
+      "phrase": "攻其不備",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "趁敵人破綻搶救資源",
+      "design_guardrail": "弱點線索可發現",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I075",
+      "phrase": "欲擒故縱",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "暫放標記生物離開以追蹤巢穴",
+      "design_guardrail": "追蹤失敗也提供基本線索",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I076",
+      "phrase": "瞞天過海",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "偽裝為古代機械避開監視",
+      "design_guardrail": "要有可反制檢測",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I077",
+      "phrase": "避實擊虛",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "用地形特性繞過堅硬防禦",
+      "design_guardrail": "弱點與路線公平",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I078",
+      "phrase": "反客為主",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "成功接管古代機器後改寫房間解法",
+      "design_guardrail": "能力有代價與時限",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I079",
+      "phrase": "金蟬脫殼",
+      "category": "戰術與布局",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "捨棄外部護甲模組以逃生",
+      "design_guardrail": "留下材料可在之後回收",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I080",
+      "phrase": "螳螂捕蟬",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "追逐寶物時需留意後方更大型捕食者",
+      "design_guardrail": "以環境線索提醒而非隱形追殺",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1096"
+      }
+    },
+    {
+      "id": "I081",
+      "phrase": "鷸蚌相爭",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "等待兩方敵對勢力消耗後再安全回收資源",
+      "design_guardrail": "不允許永久蹲點零風險刷收益",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1471"
+      }
+    },
+    {
+      "id": "I082",
+      "phrase": "唇亡齒寒",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "摧毀鄰近防護塔會使基地暴露",
+      "design_guardrail": "連鎖效應可追溯",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I083",
+      "phrase": "牽一髮而動全身",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "破壞主供電線影響多個房間",
+      "design_guardrail": "小改動需有清晰狀態顯示",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I084",
+      "phrase": "城門失火，殃及池魚",
+      "category": "多方因果與連鎖",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "大型事故殃及非目標居民與生態",
+      "design_guardrail": "不要把無辜損失轉成強制道德教訓",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I085",
+      "phrase": "火上澆油",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "氧氣洩漏與火焰交互放大災害",
+      "design_guardrail": "可從物理線索推導",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I086",
+      "phrase": "雪上加霜",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "裝備損壞加上寒冷造成疊加挑戰",
+      "design_guardrail": "限制連鎖死亡的不可控程度",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I087",
+      "phrase": "因果報應",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "不負責任採礦會在未來地層留後果",
+      "design_guardrail": "預示與補救選項",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I088",
+      "phrase": "自食其果",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "濫用炸藥使自己採礦路線坍塌",
+      "design_guardrail": "明確爆炸範圍",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I089",
+      "phrase": "禍起蕭牆",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "團隊內部信任危機造成任務失敗",
+      "design_guardrail": "提供線索與解決途徑",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I090",
+      "phrase": "互通有無",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "地層聚落交換稀缺備件與資訊",
+      "design_guardrail": "避免無限套利",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I091",
+      "phrase": "眾志成城",
+      "category": "多方因果與連鎖",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "多角色協力建立大型防護設施",
+      "design_guardrail": "合作貢獻可見",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I092",
+      "phrase": "別有洞天",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "一個小裂縫背後是巨大古代空間",
+      "design_guardrail": "發現先有視聽線索",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I093",
+      "phrase": "曲徑通幽",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "不顯眼支路通往特別地景",
+      "design_guardrail": "不要求每條彎路都放寶箱",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I094",
+      "phrase": "峰迴路轉",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "被阻斷的路線透過地貌轉折露出新區域",
+      "design_guardrail": "導航不能無緣無故誤導",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I095",
+      "phrase": "抽絲剝繭",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "多份考古線索組合解開歷史真相",
+      "design_guardrail": "線索分布要可追溯",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I096",
+      "phrase": "順藤摸瓜",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "一道能源管線能追至上層或地底中樞",
+      "design_guardrail": "路徑探索有因果",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I097",
+      "phrase": "見微知著",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "小型機械磨損可揭示整座工廠失效原因",
+      "design_guardrail": "玩家得以驗證假設",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I098",
+      "phrase": "一葉知秋",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "少量環境特徵預告下一層災害",
+      "design_guardrail": "避免只用顏色提示",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I099",
+      "phrase": "管中窺豹",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "局部圖像只能拼出文明的部分面貌",
+      "design_guardrail": "不要用單一謎團一次倒完全部設定",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I100",
+      "phrase": "按圖索驥",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "舊地圖引導玩家尋找失落機器",
+      "design_guardrail": "古地圖可能過時需可查證",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I101",
+      "phrase": "盲人摸象",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "各派 NPC 只掌握文明真相的一部分",
+      "design_guardrail": "不讓某一條支線成唯一真相",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I102",
+      "phrase": "井底之蛙",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "打開大型空間展現先前想像外的世界",
+      "design_guardrail": "大景仍要能提供玩法",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I103",
+      "phrase": "世外桃源",
+      "category": "探索與情報",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "在危機環境中發現安靜庇護聚落",
+      "design_guardrail": "安靜區具居民與用途",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I104",
+      "phrase": "一舉兩得",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "一項準備同時改善鑽速與安全",
+      "design_guardrail": "雙收益不可壓倒全部單用途工具",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I105",
+      "phrase": "一石二鳥",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "一個裝置同時重置機關與驅逐敵人",
+      "design_guardrail": "組合機制需可理解",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I106",
+      "phrase": "事半功倍",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "花時間研究工具後後續採集效率提高",
+      "design_guardrail": "進步要可見",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I107",
+      "phrase": "事倍功半",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "錯誤挖掘角度需更多能量",
+      "design_guardrail": "讓玩家理解誤差原因",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I108",
+      "phrase": "取長補短",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "組合兩套不同優點的機械模組",
+      "design_guardrail": "不要只留下唯一最佳配置",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I109",
+      "phrase": "尺有所短，寸有所長",
+      "category": "交換與機會成本",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "輕型工具適合精確挖掘，重型工具適合硬岩",
+      "design_guardrail": "每個工具有明確用途",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I110",
+      "phrase": "顧此失彼",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "強化防護會犧牲載貨量或速度",
+      "design_guardrail": "需展示交換效果",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I111",
+      "phrase": "捨本逐末",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "追求外觀裝飾卻忽略生存系統",
+      "design_guardrail": "避免設計者強制羞辱裝飾玩家",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I112",
+      "phrase": "捨近求遠",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "遠方地質路線昂貴卻可能有重要情報",
+      "design_guardrail": "讓捷徑與遠路都有獨特價值",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I113",
+      "phrase": "揀了芝麻丟了西瓜",
+      "category": "交換與機會成本",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "撿低價礦石錯過時間有限的高價樣本",
+      "design_guardrail": "高價機會需預先可辨",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I114",
+      "phrase": "削足適履",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "強行套用舊鑽頭到新材質造成效率下降",
+      "design_guardrail": "提供改裝自由",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I115",
+      "phrase": "投桃報李",
+      "category": "交換與機會成本",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "協助 NPC 修補設備換取後續支援",
+      "design_guardrail": "善意互惠不需強制刷好感",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I116",
+      "phrase": "因地制宜",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "不同岩層材料需要不同鑽探方式",
+      "design_guardrail": "避免一工具全通",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I117",
+      "phrase": "因勢利導",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "利用地熱和水流推動工程機具",
+      "design_guardrail": "環境狀態可利用",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I118",
+      "phrase": "順水推舟",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "讓天然下坡與液流加快運輸",
+      "design_guardrail": "有規劃的捷徑而非免費傳送",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I119",
+      "phrase": "水漲船高",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "附近能源網升級同時改善各聚落產能",
+      "design_guardrail": "收益分配不要無限制膨脹",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I120",
+      "phrase": "刻舟求劍",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "地形移動後舊地圖標記失效",
+      "design_guardrail": "應給更新或定位工具",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=-43"
+      }
+    },
+    {
+      "id": "I121",
+      "phrase": "守株待兔",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "站在固定刷怪點可等待戰利品",
+      "design_guardrail": "可作退化策略反例或有意放置玩法",
+      "lexical_evidence": {
+        "status": "教育部成語典已核對",
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=39"
+      }
+    },
+    {
+      "id": "I122",
+      "phrase": "畫蛇添足",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "過度加裝模組反而造成故障與重量",
+      "design_guardrail": "玩家可選擇簡單配置",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I123",
+      "phrase": "南轅北轍",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "表面提升挖掘分數卻遠離研究真相",
+      "design_guardrail": "暴露目標衝突",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I124",
+      "phrase": "化險為夷",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "導流或支架能把危險地帶轉為安全區",
+      "design_guardrail": "讓玩家學得控制方法",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I125",
+      "phrase": "化腐朽為神奇",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "報廢古代零件重新拼裝成關鍵道具",
+      "design_guardrail": "修復不等於無限免費資源",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I126",
+      "phrase": "移花接木",
+      "category": "適應與系統機制",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "重接不同遺跡設備產生新能力",
+      "design_guardrail": "介面表示相容條件",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I127",
+      "phrase": "四兩撥千斤",
+      "category": "適應與系統機制",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "精準利用槓桿與地形對抗大型障礙",
+      "design_guardrail": "技巧替代蠻力",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I128",
+      "phrase": "同舟共濟",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "多人合作修復故障鑽探載具",
+      "design_guardrail": "讓每位角色都有可見貢獻",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I129",
+      "phrase": "各司其職",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "隊員分工掃描、防護、搬運和鑽探",
+      "design_guardrail": "隊伍策略非單人能力分割懲罰",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I130",
+      "phrase": "一盤散沙",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "缺乏協調的 NPC 隊伍進度緩慢",
+      "design_guardrail": "提供簡單指令與協作回饋",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I131",
+      "phrase": "三人成虎",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "重複傳言可能形成錯誤地層情報",
+      "design_guardrail": "來源驗證成玩法",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I132",
+      "phrase": "勾心鬥角",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "競爭陣營利用玩家的發現互相牽制",
+      "design_guardrail": "關係轉變有可查證歷史",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I133",
+      "phrase": "各懷鬼胎",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "隊員私下目標造成多路線事件",
+      "design_guardrail": "不以隱藏劇情強制破壞信任",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I134",
+      "phrase": "狐假虎威",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "利用敵方權威標誌通行禁區",
+      "design_guardrail": "偽裝有可偵測破綻",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I135",
+      "phrase": "眾口鑠金",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "社會輿論會改變 NPC 對玩家的評價",
+      "design_guardrail": "避免單一對話立即造成永久封鎖",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I136",
+      "phrase": "禮尚往來",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "交換物品與服務能長期建立信任",
+      "design_guardrail": "不做逐筆送禮苦工",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I137",
+      "phrase": "千金買骨",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "重金招募首位專家吸引更多人才",
+      "design_guardrail": "投資收益需延遲可見",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I138",
+      "phrase": "求賢若渴",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "稀有專家提供特殊研究路線",
+      "design_guardrail": "非必需單一角色卡關",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I139",
+      "phrase": "合縱連橫",
+      "category": "合作、欺騙與信任",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "多派勢力可經合作或分裂改變地區通行",
+      "design_guardrail": "不依單一路線鎖死世界",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I140",
+      "phrase": "知己知彼，百戰不殆",
+      "category": "難度與公平挑戰",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "掃描敵人機制再決定反制策略",
+      "design_guardrail": "攻略資訊不能要求先被殺才知道",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I141",
+      "phrase": "以卵擊石",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "低階設備硬撞高硬度岩層只造成損耗",
+      "design_guardrail": "不可讓玩家誤以為必定能硬闖",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I142",
+      "phrase": "以少勝多",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "善用地形與機關克服數量劣勢",
+      "design_guardrail": "技巧要有明確結果",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I143",
+      "phrase": "好高騖遠",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "提前挑戰遠高於等級的區域",
+      "design_guardrail": "高風險選擇不該是唯一進路",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I144",
+      "phrase": "量力而行",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "根據現有燃料和設備選擇探索深度",
+      "design_guardrail": "風險預估可見",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I145",
+      "phrase": "自不量力",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "挑戰超出工具能力的岩層會受阻",
+      "design_guardrail": "保留警告與回頭改善",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I146",
+      "phrase": "兵貴神速",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "在崩塌窗口內快速完成救援",
+      "design_guardrail": "快攻必須可控",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I147",
+      "phrase": "出奇制勝",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "利用非典型工具擊敗守衛",
+      "design_guardrail": "承認創意解法",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I148",
+      "phrase": "一鼓作氣",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "連續正確節奏挖掘形成短暫效率峰值",
+      "design_guardrail": "保留休息且不強迫連打",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I149",
+      "phrase": "反敗為勝",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "利用敵人失誤重啟勝利機會",
+      "design_guardrail": "避免近乎必敗局面",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I150",
+      "phrase": "技高一籌",
+      "category": "難度與公平挑戰",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "高手透過技巧而非裝備數值取得優勢",
+      "design_guardrail": "無障礙替代方式不能被羞辱",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I151",
+      "phrase": "買櫝還珠",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "玩家選擇保留古代箱體而不是寶石",
+      "design_guardrail": "兩種物件應各有後續用途",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I152",
+      "phrase": "掩耳盜鈴",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "以為關閉自身聲音就能避開警衛",
+      "design_guardrail": "誤解要有可理解的反饋",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I153",
+      "phrase": "杯弓蛇影",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "光學投影讓玩家誤判古代生物威脅",
+      "design_guardrail": "過程可偵查，不任意嚇人",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I154",
+      "phrase": "草木皆兵",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "高壓環境中雜訊造成錯誤敵人警報",
+      "design_guardrail": "假警報有辨認線索",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I155",
+      "phrase": "指鹿為馬",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "權威發布錯誤設備命名引發認知衝突",
+      "design_guardrail": "玩家能驗證真相",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I156",
+      "phrase": "歧路亡羊",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "支路過多可能導致迷失與資訊過載",
+      "design_guardrail": "給玩家非強制導航線索",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I157",
+      "phrase": "畫龍點睛",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "加入一個標誌性反應讓整個場景鮮活",
+      "design_guardrail": "先測小改動的實際觀察效益",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I158",
+      "phrase": "偷天換日",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "古代裝置可調換兩個區域的環境狀態",
+      "design_guardrail": "狀態守恆與碰撞要測",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I159",
+      "phrase": "指桑罵槐",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "NPC 表面談論礦石其實暗示政治危機",
+      "design_guardrail": "隱喻可選擇理解",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I160",
+      "phrase": "弄巧成拙",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "改裝過度導致精密設備反而失效",
+      "design_guardrail": "保留撤銷改裝",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I161",
+      "phrase": "歪打正著",
+      "category": "荒謬創新與認知錯覺",
+      "form": "常見成語／慣用四字詞（非逐條核典）",
+      "design_interpretation": "錯誤操作意外打開秘道",
+      "design_guardrail": "成功有因果，非隨機便宜",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    },
+    {
+      "id": "I162",
+      "phrase": "無心插柳柳成蔭",
+      "category": "荒謬創新與認知錯覺",
+      "form": "俗諺／典籍成句（不當作標準四字成語）",
+      "design_interpretation": "不起眼的動作在遠方產生回應",
+      "design_guardrail": "不強迫探索每一個像素",
+      "lexical_evidence": {
+        "status": "未逐條核典",
+        "url": null
+      }
+    }
+  ],
+  "player_visibility_policy": "designer_only_never_render_proverbs_as_gameplay_hints",
+  "authoring_contract": "諺語、格言、原文、詞條 ID、策略分類、關係及賠率分析只供設計師使用；玩家從世界中的門、光、聲、地形、撤退通道及後果自行判斷，不直接看到本詞庫的智慧標籤與答題提示。例外只有使用者明確授權的劇情台詞／文化內容。",
+  "diegetic_protocol": "references/design-mechanics/diegetic-strategy-design.md"
+}

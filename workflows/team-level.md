@@ -24,9 +24,11 @@
 ## Steps
 
 1. Map the intended pacing and spatial rhythm.
-2. Identify the choke points and empty spaces. For a large nonlinear map, use the opt-in `references/world-walker/discovery-pacing.md` route-based audit: landmarks, visibility, varied curiosity cues, meaningful payoff and deliberate quiet, instead of equal-distance POIs or a fixed seconds-per-event quota.
-3. Keep layout changes aligned with the rules and objectives.
-4. Verify the flow in play. Sample main path, detour and alternate entrance at representative traversal speeds; distinguish documented layout from actual player-observed discovery, and preserve purposeful negative space.
+2. Identify choke points and empty spaces. Choose the checks that fit the level.
+   - For large nonlinear maps, use the optional `references/world-walker/discovery-pacing.md` audit. Trace landmarks, sightlines, curiosity cues, meaningful discoveries and deliberate quiet along real routes. Avoid fixed distances or time quotas between discoveries.
+   - For vertical mining or archaeology zones, use `references/design-mechanics/mining-feel-lab.md` for material identity and new actions at depth, and `references/design-mechanics/risk-reward-gate.md` for danger, reward and extraction choices.
+3. Keep layout changes aligned with the rules and objectives. For an optional challenge after victory, use `references/design-mechanics/diegetic-strategy-design.md`. Signal danger at the gate without revealing its reward. Let players secure earned loot via a cleared path without unintended enemy respawns or a familiar one-use exit portal. Foreshadow any permanent closure before they leave.
+4. Verify the flow in play. Sample the main path, a detour and an alternate entrance at representative traversal speeds. Distinguish documented layout from player-observed discoveries and preserve purposeful negative space.
 
 ## Outputs
 

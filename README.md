@@ -29,6 +29,10 @@ This repo is a Codex-first game-dev studio shell with routing, waves, monitors, 
 - `Decide whether this task needs parallel agents.`
 - `Please let the AI infer the next safe workflow.`
 
+## Optional product polish
+
+Invoke `/team-polish` for the existing refinement lane. Explicit `/product-excellence` (semantic shorthand) selects the four cumulative passes, and `盡可能把你所有能力都用上` selects the full-capability overlay for the current lane. See [game product polish](references/product-polish.md). No new native command or task system.
+
 ## Notes
 
 - This pack was adapted from the Claude Game Studio concept and structure, then reorganized for Codex.
@@ -44,9 +48,25 @@ This repo is a Codex-first game-dev studio shell with routing, waves, monitors, 
 
 Opt in with `/overlord` for bounded research and adversarial verification, or use `/prototype-arena`, `/visual-lab`, `/empirical-verify`, `/invariant-check`, `/adversarial-playtest`, `/stress-swarm` and `/replay-seed` individually. Commands are Skill routing intents, not guarantees of native host slash commands. Keep normal work lightweight. See [operating model](references/overlord/operating-model.md) and [adapter protocol](references/overlord/empirical-protocol.md). Real game verification requires a project-specific adapter or browser/engine runner; the demo is not a test of your game. No external/live-service load tests.
 
+## Boring Path Red Team
+
+Use the existing `/adversarial-playtest` with [boring-path audit](references/overlord/boring-path-audit.md) to search for the lowest-effort, least-interesting way to win: AFK, spam, camping, repetitive farming, shortcutting the core loop or reset abuse. Compare actual seeded runs against intended play and legitimate mastery, avoid penalizing accessibility/idle/optimization genres, and preserve human-fun uncertainty. See [synthetic case](examples/overlord/boring-path-case.md).
+
 ## Skill maintenance
 
 [Check and verify a release](SKILL-MAINTENANCE.md), then use the studio installer to apply it.
+
+## Hidden proverbs, diegetic choices
+
+The 200 Chinese/world proverbs are **designer-only** mechanics references, never automatic player-facing instructions. Use [Diegetic Strategy Cues](references/design-mechanics/diegetic-strategy-design.md): an ominous gate, safe cleared return path or familiar one-use teleport let a player infer their options without a forced menu or a proverb. Teach meaningful irreversible consequences through world grammar and accessible cues. The [ominous-gate example](examples/design-mechanics/ominous-gate.md) is synthetic, not a real playtest.
+
+## Game Design Mechanics — 162 idioms/proverbs and risk–reward
+
+Use the optional [Game Design Mechanics toolkit](references/design-mechanics/README.md) to translate a curated **162** Chinese idioms, sayings and classical maxims (not all Chinese idioms) into player decisions, including proportional high-risk/high-reward, retreat, long-term resources, exploration, cooperation and unexpected reversals. Includes mining-feel, boss-readability, long-horizon replayability and pixel-perfect audits; choose fitting cards and test in real builds. Only 12 idiom wordings have individually checked official dictionary links so far; others are marked pending. No extra commands, all-idiom claims or live game changes.
+
+## World Proverb Mechanics — complementary decisions
+
+The [world proverb atlas](references/design-mechanics/world-proverbs.md) adds 38 original-language candidates (25 phrase/sense source-checked, 13 marked pending), linked to the existing 162 Chinese entries through [one 14-family global taxonomy](references/design-mechanics/global-strategy-index.json). Each records language, documented wording/source, core principle, player decision, failure risk and **contextual complementary** relationships, not artificial opposing slogans. See [Bank-or-Push](references/design-mechanics/bank-or-push.md): the same player can take a risk first and intelligently cash out later. Game-show point values are synthetic, with no real-money wagering.
 
 ## WORLD WALKER — lived-world exploration
 

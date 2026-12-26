@@ -29,6 +29,10 @@ This is a Codex-first game studio shell for routing, wave-based work, monitoring
 - `Decide whether this task needs parallel agents.`
 - `Please let the AI infer the next safe workflow.`
 
+## Optional product polish
+
+Use `/team-polish` and the [Product Excellence / Full Capability extension](references/product-polish.md) for explicit final refinement. Keep ordinary fixes lightweight.
+
 ## Notes
 
 - This pack was adapted from the Claude Game Studio concept and structure, then reorganized for Codex.
@@ -43,6 +47,18 @@ This is a Codex-first game studio shell for routing, wave-based work, monitoring
 ## OVERLORD — research and empirical QA
 
 Opt in with `/overlord` for bounded research and adversarial verification, or use `/prototype-arena`, `/visual-lab`, `/empirical-verify`, `/invariant-check`, `/adversarial-playtest`, `/stress-swarm` and `/replay-seed` individually. Commands are Skill routing intents, not guarantees of native host slash commands. Keep normal work lightweight. See [operating model](references/overlord/operating-model.md) and [adapter protocol](references/overlord/empirical-protocol.md). Real game verification requires a project-specific adapter or browser/engine runner; the demo is not a test of your game. No external/live-service load tests.
+
+## Designer-only proverb principles
+
+The global proverb atlas is an authoring resource, not a player guide. [Diegetic Strategy Cues](references/design-mechanics/diegetic-strategy-design.md) uses environmental clues, safe paths and learnable world consequences to convey choice without spoiling the reward or idiom.
+
+## Game Design Mechanics
+
+Optional [162-item curated idiom/proverb atlas](references/design-mechanics/idiom-atlas.md) and [Risk–Reward Gate](references/design-mechanics/risk-reward-gate.md), with mining, boss readability, long-horizon replay and pixel-art audits. Twelve phrases have individually checked official dictionary links; most are labeled not individually checked. No new native commands or required game mechanics.
+
+## Shared world proverb strategies
+
+[38 multilingual candidates](references/design-mechanics/world-proverbs.md), linked with the existing Chinese atlas by [one 14-family taxonomy](references/design-mechanics/global-strategy-index.json). 25 have checked language/sense sources, 13 await verification. [Bank-or-Push](references/design-mechanics/bank-or-push.md) shows adventure and cash-out are often correct at different stages, not contradictory.
 
 ## WORLD WALKER — lived-world exploration
 

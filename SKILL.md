@@ -46,6 +46,11 @@ If the user asks how to use the skill, explain that they can either:
 - Prefer narrow diffs over broad refactors.
 - Validate with tests or `scripts/validate_studio.sh` / `scripts/validate_studio.cmd`.
 
+## Optional product polish and capability mobilization
+
+- For explicit final product refinement, four-kings polish, `/product-excellence` or a selected visual/UX/value/delight pass, use the existing `/team-polish` lane with `references/product-polish.md`. Normal small cleanup stays lightweight. Semantic aliases are Skill routing intents, not native slash commands.
+- When the user requests 「盡可能把你所有能力都用上」 or `/full-capability`, apply the capability overlay in that reference to the *current* lane; do not change its goal or require all four polish passes. Quoted/negated requests do not activate it; read-only stays read-only. Use only authorized relevant tools, not more agents for their own sake.
+
 ## Language & Communication Protocol
 
 When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain this language context across all studio workflows:
@@ -58,7 +63,16 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 - For a high-intensity research, adversarial playtest, multi-prototype, or empirical verification request, route through the new registry commands; read only the relevant workflow and references.
 - `/overlord` coordinates opt-in bounded waves; consult `references/overlord/operating-model.md` and `references/overlord/empirical-protocol.md`. Do not change global agent settings or spawn agents just to fill slots.
 - Distinguish framework tests from actual game evidence. Required blocked/unassessed checks prevent completion; do not invent results. Use the project-specific adapter or real browser/engine runner, retain failing seeds and actual screenshots, and request independent review.
+- For boring but highly effective completion routes, use the existing `/adversarial-playtest` with `references/overlord/boring-path-audit.md`; require actual play/trace evidence and preserve legitimate expert, idle and accessible strategies.
 - For design and art, load relevant cards from `references/overlord/game-feel.md` and `references/overlord/visual-techniques.md` on demand rather than pasting all terms into every task. Consult `references/genres/README.md` for matching genre guidance when needed.
+
+## Optional mechanic-driven design references
+
+- For user-requested 成語／俗諺大道理 as gameplay mechanics, high-risk/high-reward choices or deep mining/roguelite feel, consult `references/design-mechanics/README.md` and only the needed sub-card: `idiom-atlas.md`, `risk-reward-gate.md`, `mining-feel-lab.md`, `boss-readability.md`, `long-horizon-replayability.md`, or `pixel-perfect.md`. Do not force every card onto a game, treat the atlas as a verified full dictionary, or declare gameplay quality from prose. Preserve existing game concept, approval and empirical evidence gates.
+
+- When cross-language sayings inspire strategic choices, use the **same 14-family classification** in `references/design-mechanics/global-strategy-index.json`, load `world-proverbs.md` plus `bank-or-push.md` for conditional, staged, mutually reinforcing decisions; never assume two proverbs contradict each other or that all external wordings are verified.
+
+- Proverbs and global strategy references are **designer-only authoring rules**, never automatic player hints. For post-boss forks consult `references/design-mechanics/diegetic-strategy-design.md`: ominous optional gate versus safe cleared exit or established one-use portal; do not display the proverb, optimal choice, hidden prize or exact odds. Teach significant irreversible rules via world cues and preserve accessibility.
 
 ## Opt-in WORLD WALKER
 

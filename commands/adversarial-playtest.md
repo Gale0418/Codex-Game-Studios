@@ -6,7 +6,7 @@
 
 ## Use when
 
-- simulate competing play styles and detect boring exploits.
+- Simulate competing play styles, detect boring exploits, or ask **「玩家會用什麼最無聊、最省事的方法過關？」**. For this targeted audit read [boring-path guidance](../references/overlord/boring-path-audit.md).
 
 ## Routes to
 
