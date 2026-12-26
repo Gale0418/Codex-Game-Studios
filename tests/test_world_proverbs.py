@@ -118,8 +118,7 @@ class WorldProverbIntegrationTests(unittest.TestCase):
             s = read(path)
             self.assertTrue("world-proverbs" in s or "bank-or-push" in s
                             or "global-strategy-index" in s, path)
-        for validator in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
-            self.assertIn("test_world_proverbs.py", read(validator))
+        self.assertIn(Path(__file__).name, (ROOT / "scripts/validate_studio.py").read_text(encoding="utf-8"))
         self.assertNotIn("/world-proverbs", read("references/command-registry.md"))
         pack = json.loads(read("skill-update.json"))
         self.assertIn("references", pack["package_paths"])

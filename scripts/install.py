@@ -15,6 +15,12 @@ from pathlib import Path
 PLUGIN_NAME = "codex-game-studios"
 MARKETPLACE_NAME = f"{PLUGIN_NAME}-local"
 SKILL_ITEMS = (
+    ".claude",
+    ".github",
+    "README.en.md",
+    "README.ja.md",
+    "README.md",
+    "README.zh-TW.md",
     "SKILL.md",
     "skill-update.json",
     "SKILL-MAINTENANCE.md",
@@ -29,27 +35,10 @@ SKILL_ITEMS = (
     "runtime",
     "scripts",
     "templates",
+    "tests",
     "workflows",
 )
-PLUGIN_ITEMS = (
-    ".codex-plugin",
-    "SKILL.md",
-    "skill-update.json",
-    "SKILL-MAINTENANCE.md",
-    "LICENSE",
-    "THIRD_PARTY_NOTICES.md",
-    "agents",
-    "assets",
-    "commands",
-    "examples",
-    "production",
-    "references",
-    "runtime",
-    "scripts",
-    "skills",
-    "templates",
-    "workflows",
-)
+PLUGIN_ITEMS = (*SKILL_ITEMS, ".codex-plugin", "skills")
 
 
 def get_codex_home(explicit: Path | None = None) -> Path:
@@ -92,7 +81,7 @@ def copy_fresh_item(source: Path, destination: Path) -> None:
             destination.unlink()
     destination.parent.mkdir(parents=True, exist_ok=True)
     if source.is_dir():
-        shutil.copytree(source, destination)
+        shutil.copytree(source, destination, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     else:
         shutil.copy2(source, destination)
 

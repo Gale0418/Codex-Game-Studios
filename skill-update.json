@@ -10,6 +10,10 @@
   "package_root": ".",
   "package_paths": [
     "SKILL.md",
+    "README.md",
+    "README.en.md",
+    "README.ja.md",
+    "README.zh-TW.md",
     "skill-update.json",
     "SKILL-MAINTENANCE.md",
     "LICENSE",

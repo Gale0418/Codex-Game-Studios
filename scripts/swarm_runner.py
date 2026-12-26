@@ -18,12 +18,21 @@ def dump(path, value):
                                allow_nan=False) + "\n", encoding="utf-8")
 
 
-def reject_constant(value):
-    raise ValueError("non-finite JSON constant: " + value)
+def unique_fields(pairs):
+    obj = dict(pairs)
+    if len(obj) != len(pairs):
+        raise ValueError("duplicate JSON field")
+    return obj
 
 
 def load(text):
-    return json.loads(text, parse_constant=reject_constant)
+    try:
+        obj = json.loads(text, object_pairs_hook=unique_fields)
+        # 也檢查巢狀溢位及無法寫入 UTF-8 證據檔的孤立代理碼。
+        json.dumps(obj, allow_nan=False, ensure_ascii=False).encode("utf-8")
+        return obj
+    except RecursionError as exc:
+        raise ValueError("JSON nesting too deep") from exc
 
 
 def bounded(low, high):
@@ -40,10 +49,10 @@ def validate_case(case):
         raise ValueError("case must be an object")
     if type(case.get("seed")) is not int or type(case.get("case_id")) is not int:
         raise ValueError("case_id and seed must be integers")
-    if not isinstance(case.get("policy"), str) or not case["policy"]:
+    if not isinstance(case.get("policy"), str) or not case["policy"].strip():
         raise ValueError("policy must be a nonempty string")
-    if "actions" in case and not isinstance(case["actions"], list):
-        raise ValueError("actions must be an array")
+    if not isinstance(case.get("actions"), list) or not case["actions"]:
+        raise ValueError("replay requires a nonempty action trace")
     return case
 
 
@@ -58,12 +67,25 @@ def classify(output, required, case):
         raise ValueError("missing required checks: " + ", ".join(sorted(set(required) - checks.keys())))
     if not isinstance(obj.get("actions"), list) or not obj["actions"]:
         raise ValueError("adapter must report a nonempty executed action trace")
-    if "actions" in case and obj["actions"] != case["actions"]:
-        raise ValueError("adapter did not execute the supplied replay trace exactly")
-    # Reject nested overflow (e.g. 1e999) and non-serializable evidence.
-    json.dumps(obj, allow_nan=False)
+    if "actions" in case:
+        # Python 會讓 True == 1。重播只忽略物件欄位順序，保留值的型別與動作順序。
+        if json.dumps(obj["actions"], sort_keys=True) != json.dumps(case["actions"], sort_keys=True):
+            raise ValueError("adapter did not execute the supplied replay trace exactly")
     failed = sorted(k for k, v in checks.items() if not v)
     return obj, failed
+
+
+def cap_logs(paths, budget):
+    """Keep the stdout prefix first, then stderr, after the adapter has stopped."""
+    truncated = False
+    for path in paths:
+        size = path.stat().st_size
+        if size > budget:
+            with path.open("r+b") as handle:
+                handle.truncate(budget)
+            truncated = True
+        budget = max(0, budget - size)
+    return truncated
 
 
 def run_case(i, case, args, deadline):
@@ -91,35 +113,28 @@ def run_case(i, case, args, deadline):
             process = subprocess.Popen(args.adapter, stdin=stdin, stdout=stdout,
                                        stderr=stderr, shell=False)
             while True:
-                code = process.poll()
-                if stdout_path.stat().st_size + stderr_path.stat().st_size > args.max_output_bytes:
-                    result.update(status="error", reason="adapter output limit exceeded")
-                    break
-                if code is not None:
-                    result["exit_code"] = code
-                    if code == 0:
-                        result["status"] = "parse"
-                    else:
-                        result.update(status="error", reason="adapter exited nonzero")
-                    break
-                if time.monotonic() >= limit:
+                remaining = limit - time.monotonic()
+                if remaining <= 0:
                     result.update(status="timeout", reason="case or campaign deadline")
                     break
-                time.sleep(0.02)
+                try:
+                    code = process.wait(timeout=min(0.02, remaining))
+                except subprocess.TimeoutExpired:
+                    if stdout_path.stat().st_size + stderr_path.stat().st_size > args.max_output_bytes:
+                        result.update(status="error", reason="adapter output limit exceeded")
+                        break
+                    continue
+                if code == 0:
+                    result["status"] = "parse"
+                else:
+                    result.update(status="error", reason="adapter exited nonzero")
+                break
             if process.poll() is None:
                 process.kill()
                 process.wait()
             result["exit_code"] = process.returncode
-        # Truncate excess disk output after termination, and mark it explicitly.
-        remaining = args.max_output_bytes
-        for path in (stdout_path, stderr_path):
-            size = path.stat().st_size
-            if size > remaining:
-                with path.open("r+b") as handle:
-                    handle.truncate(remaining)
-                result["output_truncated"] = True
-                result.update(status="error", reason="adapter output limit exceeded")
-            remaining = max(0, remaining - min(size, remaining))
+        if cap_logs((stdout_path, stderr_path), args.max_output_bytes):
+            result.update(status="error", reason="adapter output limit exceeded", output_truncated=True)
         if result["status"] == "parse":
             obj, failed = classify(stdout_path.read_text(encoding="utf-8"), args.check, case)
             result.update(status="fail" if failed else "pass", failed_checks=failed,
@@ -189,14 +204,22 @@ def main(argv=None):
          "note": "Local adapter results are observations, not proofs or human play."})
     start = time.monotonic()
     deadline = start + args.max_seconds
+    def execute(pair):
+        # 逐案落盤後只保留摘要。大型 action trace 不應隨案例數累積在記憶體裡。
+        result = run_case(*pair, args, deadline)
+        return {k: result[k] for k in ("case_id", "seed", "status", "case", "replay") if k in result}
+
+    counts = Counter()
+    failures = []
     with ThreadPoolExecutor(max_workers=jobs) as executor:
-        results = list(executor.map(lambda pair: run_case(*pair, args, deadline), enumerate(cases)))
-    counts = Counter(x["status"] for x in results)
+        for result in executor.map(execute, enumerate(cases)):
+            counts[result["status"]] += 1
+            if result["status"] != "pass":
+                failures.append(result)
     summary = {"requested": len(cases), "counts": {k: counts[k] for k in
                ("pass", "fail", "error", "timeout", "not_run")},
                "elapsed_seconds": round(time.monotonic() - start, 6),
-               "failures": [{k: x[k] for k in ("case_id", "seed", "status", "case", "replay") if k in x}
-                            for x in results if x["status"] != "pass"],
+               "failures": failures,
                "verdict": "PASS" if counts["pass"] == len(cases) else "NOT_PASS"}
     dump(args.out / "summary.json", summary)
     print(json.dumps(summary, ensure_ascii=False))

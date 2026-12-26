@@ -94,8 +94,7 @@ class GameMechanicsContractTests(unittest.TestCase):
                   "team-level", "visual-lab", "adversarial-playtest", "team-polish"):
             self.assertIn("design-mechanics/", read("workflows/" + w + ".md"))
         self.assertNotIn("/idiom-design", read("references/command-registry.md"))
-        for validator in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
-            self.assertIn("test_design_mechanics.py", read(validator))
+        self.assertIn(Path(__file__).name, (ROOT / "scripts/validate_studio.py").read_text(encoding="utf-8"))
         package = json.loads(read("skill-update.json"))
         for directory in ("references", "examples", "tests"):
             self.assertIn(directory, package["package_paths"])

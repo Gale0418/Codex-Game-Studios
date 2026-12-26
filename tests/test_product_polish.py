@@ -37,8 +37,7 @@ class ProductPolishTests(unittest.TestCase):
         for link in re.findall(r"\]\(([^)]+)\)", text):
             if not link.startswith(("http://", "https://")):
                 self.assertTrue((path.parent / link.split("#")[0]).is_file(), link)
-        for rel in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
-            self.assertIn("test_product_polish.py", (ROOT / rel).read_text(encoding="utf-8"))
+        self.assertIn(Path(__file__).name, (ROOT / "scripts/validate_studio.py").read_text(encoding="utf-8"))
 
 class BoringPathAuditContractTests(unittest.TestCase):
     def test_existing_adversarial_route_uses_boring_path_protocol(self):

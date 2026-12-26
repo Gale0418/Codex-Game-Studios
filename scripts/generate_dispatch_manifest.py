@@ -5,6 +5,7 @@ import argparse
 from collections import OrderedDict
 from dataclasses import dataclass
 from pathlib import Path
+import re
 import sys
 
 CATEGORY_ORDER = ["Discovery", "Planning", "Design", "Build", "Verify", "Ship"]
@@ -42,7 +43,10 @@ def parse_aliases(value: str) -> list[str]:
     stripped = value.strip()
     if stripped == "-":
         return []
-    return [strip_code(part) for part in stripped.split(",") if strip_code(part)]
+    aliases = [strip_code(part) for part in stripped.split(",")]
+    if not all(aliases):
+        raise ValueError("empty command alias")
+    return aliases
 
 
 def parse_registry(path: Path) -> OrderedDict[str, list[CommandEntry]]:
@@ -57,22 +61,30 @@ def parse_registry(path: Path) -> OrderedDict[str, list[CommandEntry]]:
             current_category = heading if heading in data else None
             index += 1
             continue
-        if current_category and line.startswith("| Command | Aliases | Workflow | Routing |"):
+        if current_category and line.startswith("|"):
+            if line != "| Command | Aliases | Workflow | Routing |":
+                raise ValueError(f"invalid registry header at line {index + 1}")
+            separator = lines[index + 1].strip().strip("|").split("|") if index + 1 < len(lines) else []
+            if len(separator) != 4 or any(not re.fullmatch(r":?-{3,}:?", cell.strip()) for cell in separator):
+                raise ValueError(f"invalid registry separator at line {index + 2}")
             index += 2
             while index < len(lines) and lines[index].startswith("|"):
                 cells = [cell.strip() for cell in lines[index].strip("|").split("|")]
-                if len(cells) == 4:
-                    data[current_category].append(
-                        CommandEntry(
-                            command=strip_code(cells[0]),
-                            aliases=parse_aliases(cells[1]),
-                            workflow=strip_code(cells[2]),
-                            routing=cells[3].strip(),
-                        )
+                if len(cells) != 4 or not all(cells):
+                    raise ValueError(f"invalid registry row at line {index + 1}")
+                data[current_category].append(
+                    CommandEntry(
+                        command=strip_code(cells[0]),
+                        aliases=parse_aliases(cells[1]),
+                        workflow=strip_code(cells[2]),
+                        routing=cells[3].strip(),
                     )
+                )
                 index += 1
             continue
         index += 1
+    if not any(data.values()):
+        raise ValueError("registry must contain at least one command")
     return data
 
 
@@ -158,28 +170,34 @@ def validate_registry_structure(root: Path, data: OrderedDict[str, list[CommandE
     errors: list[str] = []
     registered_workflows: set[str] = set()
     registered_commands: set[str] = set()
+    routes = set()
     for entries in data.values():
         for entry in entries:
-            workflow_path = root / entry.workflow
-            registered_workflows.add(Path(entry.workflow).name)
-            if not workflow_path.is_file():
-                errors.append(f"missing workflow: {workflow_path}")
-            else:
-                content = workflow_path.read_text(encoding="utf-8")
+            for command in (entry.command, *entry.aliases):
+                name = command.removeprefix("/")
+                if not name or name in (".", "..") or not command.startswith("/") or "/" in name or "\\" in name:
+                    errors.append(f"invalid command: {command}")
+                    continue
+                if command.casefold() in routes:
+                    errors.append(f"duplicate command or alias: {command}")
+                routes.add(command.casefold())
+                command_path = root / "commands" / f"{name}.md"
+                registered_commands.add(command_path.name)
+                if not command_path.is_file():
+                    errors.append(f"missing command: {command_path}")
+                workflow = entry.workflow if command == entry.command else f"workflows/{name}.md"
+                if workflow != f"workflows/{Path(workflow).name}" or not workflow.endswith(".md") or "\\" in workflow:
+                    errors.append(f"invalid workflow: {workflow}")
+                    continue
+                workflow_path = root / workflow
+                registered_workflows.add(workflow_path.name)
+                if not workflow_path.is_file():
+                    errors.append(f"missing workflow: {workflow_path}")
+                    continue
+                headings = {line.strip() for line in workflow_path.read_text(encoding="utf-8").splitlines()}
                 for section in REQUIRED_WORKFLOW_SECTIONS:
-                    if f"## {section}" not in content:
+                    if f"## {section}" not in headings:
                         errors.append(f"missing section {section} in {workflow_path}")
-            command_path = root / "commands" / f"{entry.command_name}.md"
-            registered_commands.add(command_path.name)
-            if not command_path.is_file():
-                errors.append(f"missing command: {command_path}")
-            for alias_name in entry.alias_names:
-                alias_path = root / "commands" / f"{alias_name}.md"
-                alias_workflow_path = root / "workflows" / f"{alias_name}.md"
-                registered_commands.add(alias_path.name)
-                registered_workflows.add(alias_workflow_path.name)
-                if not alias_path.is_file():
-                    errors.append(f"missing alias command: {alias_path}")
     actual_workflows = {path.name for path in (root / "workflows").glob("*.md")}
     actual_commands = {path.name for path in (root / "commands").glob("*.md")}
     missing_from_registry_workflows = sorted(actual_workflows - registered_workflows)
@@ -211,10 +229,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     root = args.root.resolve()
-    registry = parse_registry(root / "references" / "command-registry.md")
-    errors = validate_registry_structure(root, registry)
-    errors.extend(compare_or_write(root / "commands" / "index.md", format_command_index(registry), check=args.check))
-    errors.extend(compare_or_write(root / "runtime" / "dispatch-manifest.md", format_dispatch_manifest(registry), check=args.check))
+    try:
+        registry = parse_registry(root / "references" / "command-registry.md")
+        errors = validate_registry_structure(root, registry)
+        if not errors:
+            errors.extend(compare_or_write(root / "commands" / "index.md", format_command_index(registry), check=args.check))
+            errors.extend(compare_or_write(root / "runtime" / "dispatch-manifest.md", format_dispatch_manifest(registry), check=args.check))
+    except (OSError, ValueError) as exc:
+        errors = [str(exc)]
     if errors:
         for error in errors:
             print(error, file=sys.stderr)

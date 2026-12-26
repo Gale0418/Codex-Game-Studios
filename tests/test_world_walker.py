@@ -50,8 +50,7 @@ class WorldWalkerContract(unittest.TestCase):
         package = json.loads(read(ROOT / "skill-update.json"))
         for path in ("references", "commands", "workflows", "templates", "examples", "tests"):
             self.assertIn(path, package["package_paths"])
-        for path in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
-            self.assertIn("test_world_walker.py", read(ROOT / path))
+        self.assertIn(Path(__file__).name, (ROOT / "scripts/validate_studio.py").read_text(encoding="utf-8"))
         self.assertIn('"references"', read(ROOT / "scripts" / "install.py"))
 
 

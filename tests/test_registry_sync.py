@@ -1,5 +1,5 @@
 import importlib.util
-import shutil
+import tempfile
 import subprocess
 import sys
 import unittest
@@ -22,9 +22,9 @@ def load_installer():
 class RegistrySyncTests(unittest.TestCase):
     def test_installer_stages_icon_bearing_local_plugin(self):
         installer = load_installer()
-        codex_home = Path(r"D:\MyGame\_tmp_codex_game_studios_installer")
-        shutil.rmtree(codex_home, ignore_errors=True)
-        self.addCleanup(shutil.rmtree, codex_home, ignore_errors=True)
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        codex_home = Path(temporary.name)
 
         with patch.object(installer, "get_codex_executable", return_value=None):
             installer.install(codex_home=codex_home)
@@ -46,6 +46,12 @@ class RegistrySyncTests(unittest.TestCase):
         self.assertTrue((plugin_root / "assets" / "logo-large.svg").is_file())
         self.assertTrue((plugin_root / ".codex-plugin" / "plugin.json").is_file())
         self.assertTrue(marketplace_manifest.is_file())
+        for installed in (skill_root, plugin_root):
+            for item in ("README.zh-TW.md", ".github/workflows/validate-studio.yml",
+                         ".claude/settings.json", "tests/test_studio_properties.py",
+                         "scripts/validate_studio.py"):
+                self.assertEqual((installed / item).read_bytes(), (ROOT / item).read_bytes())
+        self.assertFalse((skill_root / "skills").exists())
 
     def test_generator_script_exists(self):
         self.assertTrue(
@@ -70,8 +76,12 @@ class RegistrySyncTests(unittest.TestCase):
         sh = (ROOT / "scripts" / "validate_studio.sh").read_text(encoding="utf-8")
         self.assertNotIn("$WorkflowNames = @(", ps1)
         self.assertNotIn("workflow_names=(", sh)
-        self.assertIn("command-registry.md", ps1)
-        self.assertIn("command-registry.md", sh)
+        for wrapper in (ps1, sh):
+            self.assertIn("validate_studio.py", wrapper)
+        validator = (ROOT / "scripts/validate_studio.py").read_text(encoding="utf-8")
+        self.assertIn("registry.main(", validator)
+        self.assertIn("--check", validator)
+        self.assertIn("command-registry.md", validator)
         self.assertIn(
             "$Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)",
             ps1,

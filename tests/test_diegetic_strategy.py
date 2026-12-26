@@ -51,8 +51,7 @@ class DiegeticStrategyTests(unittest.TestCase):
                      "workflows/ux-review.md", "workflows/team-polish.md",
                      "workflows/adversarial-playtest.md", "references/product-polish.md"):
             self.assertIn("diegetic-strategy-design.md", text(path), path)
-        for path in ("scripts/validate_studio.sh", "scripts/validate_studio.ps1"):
-            self.assertIn("test_diegetic_strategy.py", text(path))
+        self.assertIn(Path(__file__).name, (ROOT / "scripts/validate_studio.py").read_text(encoding="utf-8"))
         self.assertNotIn("/diegetic-strategy", text("references/command-registry.md"))
 
     def test_local_links_and_no_real_game_claim(self):
