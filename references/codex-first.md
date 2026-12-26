@@ -7,6 +7,7 @@
 - Read this file.
 - Choose one route and stop expanding until that workflow needs more context:
   - vague state or unknown repo posture -> `workflows/start.md`, `workflows/help.md`, `workflows/project-stage-detect.md`, or `workflows/onboard.md`
+  - worldbuilding, lived-world exploration, travelogue, lifeless scenes or spatial/causal discovery -> `workflows/world-walker.md`; open selected expert cards only
   - research variants, visual experiments, adversarial gameplay, invariant testing, replay, stress or actual game verification -> the matching OVERLORD workflow in the registry; choose `/overlord` only for a broad coordinated campaign
   - a direct user command -> open the matching workflow from `references/command-registry.md`
 - Open `references/command-registry.md` only when you need exact command routing or aliases.

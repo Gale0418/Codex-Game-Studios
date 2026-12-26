@@ -64,6 +64,7 @@
 | `/reverse-document` | - | `workflows/reverse-document.md` | `intake-scan`, `architecture`, `docs-release`; use when reconstructing docs from the current state |
 | `/design-review` | - | `workflows/design-review.md` | `game-designer`, `systems-designer`, `creative-director`; use when a design needs a pre-implementation review |
 | `/visual-lab` | - | `workflows/visual-lab.md` | `art-director`, `technical-artist`, `accessibility-specialist`; compare real renders and readable art directions |
+| `/world-walker` | - | `workflows/world-walker.md` | `game-designer`, `creative-director`, `systems-designer`; explore world life, spatial structure and causal gaps with selected expert lenses |
 
 ## Build
 

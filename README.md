@@ -67,3 +67,11 @@ Use the optional [Game Design Mechanics toolkit](references/design-mechanics/REA
 ## World Proverb Mechanics — complementary decisions
 
 The [world proverb atlas](references/design-mechanics/world-proverbs.md) adds 38 original-language candidates (25 phrase/sense source-checked, 13 marked pending), linked to the existing 162 Chinese entries through [one 14-family global taxonomy](references/design-mechanics/global-strategy-index.json). Each records language, documented wording/source, core principle, player decision, failure risk and **contextual complementary** relationships, not artificial opposing slogans. See [Bank-or-Push](references/design-mechanics/bank-or-push.md): the same player can take a risk first and intelligently cash out later. Game-show point values are synthetic, with no real-money wagering.
+
+## WORLD WALKER — lived-world exploration
+
+Use `/world-walker` (a Skill routing intent) to discover lifeless-world, spatial and causal gaps with dynamically selected experts. 19 original expert cards, including novelist and artist, load only on demand. Separate imagined scenarios from actual build evidence; prefer player-visible impact and minimal complexity. See [expert index](references/world-walker/README.md), [field protocol](references/world-walker/field-protocol.md), and [synthetic example](examples/world-walker/README.md). Implementation remains approval-bound and uses existing studio verification.
+
+## DISCOVERY PACING — open-world curiosity
+
+When an open world looks grand but offers little player-led discovery, route through the existing WORLD WALKER and [Discovery Pacing Audit](references/world-walker/discovery-pacing.md). Sample real traversal routes and reward meaningful curiosity with landmarks, clues, reveals and purposeful quiet—not uniformly spaced loot or a universal 40-second rule. Approved level edits and verification use existing studio lanes.

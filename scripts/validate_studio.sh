@@ -153,4 +153,5 @@ $refs
 EOF
 
 "$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_overlord_runner.py" || fail "OVERLORD runner contract tests failed"
+"$PYTHON_BIN" -m unittest discover -s "$ROOT/tests" -p "test_world_walker.py" || fail "WORLD WALKER contract tests failed"
 printf 'VALIDATION_OK\n'

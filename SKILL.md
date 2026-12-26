@@ -74,6 +74,11 @@ When the user communicates in Traditional Chinese (zh-TW), Codex MUST maintain t
 
 - Proverbs and global strategy references are **designer-only authoring rules**, never automatic player hints. For post-boss forks consult `references/design-mechanics/diegetic-strategy-design.md`: ominous optional gate versus safe cleared exit or established one-use portal; do not display the proverb, optimal choice, hidden prize or exact odds. Teach significant irreversible rules via world cues and preserve accessibility.
 
+## Opt-in WORLD WALKER
+
+- For a lifeless world, travelogue, worldbuilding, reference interpretation or causal/immersive design gap, route to `/world-walker`. For overly empty or predictable large maps use optional `references/world-walker/discovery-pacing.md`, sampling routes and actual payoffs rather than uniformly sprinkling POIs. Read `references/world-walker/README.md`, the field protocol and only selected expert cards; do not load all cards by default.
+- Distinguish IMAGINED, DOCUMENTED, OBSERVED and UNKNOWN; favor meaningful player-visible results and minimum necessary simulation. Reuse Visual Lab and empirical QA for actual verification. Keep scope, approval, independent-review and budget boundaries; no automatic Mission Center lifecycle changes.
+
 ## Game Engine & Asset Workflows
 
 When working with Godot 4.x or Unity game projects:

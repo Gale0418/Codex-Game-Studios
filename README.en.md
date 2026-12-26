@@ -59,3 +59,7 @@ Optional [162-item curated idiom/proverb atlas](references/design-mechanics/idio
 ## Shared world proverb strategies
 
 [38 multilingual candidates](references/design-mechanics/world-proverbs.md), linked with the existing Chinese atlas by [one 14-family taxonomy](references/design-mechanics/global-strategy-index.json). 25 have checked language/sense sources, 13 await verification. [Bank-or-Push](references/design-mechanics/bank-or-push.md) shows adventure and cash-out are often correct at different stages, not contradictory.
+
+## WORLD WALKER — lived-world exploration
+
+Use `/world-walker` for evidence-tagged world discovery. Select only relevant lenses from the [19 expert cards](references/world-walker/README.md), then hand approved work to existing studio verification. No compulsory full simulation or native slash-command guarantee.

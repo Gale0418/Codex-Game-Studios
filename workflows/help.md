@@ -57,6 +57,7 @@
 - Need adversarial tests: `/adversarial-playtest`, `/invariant-check`, `/stress-swarm`, or `/replay-seed`
 - Need coordinated R&D campaign: `/overlord`
 - Need real render comparison: `/visual-lab`
+- Need world discovery, lived-world travelogue, causal gaps or reference interpretation: `/world-walker`
 - Need release readiness: `/release-checklist` or `/team-release`
 - Need recap: `/retrospective`
 

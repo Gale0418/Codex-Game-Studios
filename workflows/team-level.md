@@ -24,9 +24,11 @@
 ## Steps
 
 1. Map the intended pacing and spatial rhythm.
-2. Identify the choke points and empty spaces. For vertical mining/archaeology zones, consult `references/design-mechanics/mining-feel-lab.md` for material identity and depth-based new actions and `references/design-mechanics/risk-reward-gate.md` for danger/reward and extraction choices, only if relevant.
-3. For a dangerous optional gate versus safe return after victory, use `references/design-mechanics/diegetic-strategy-design.md`. A credible cleared return (no unintended enemy respawn) or established one-use exit portal should bank earned loot; the ominous gate hints danger without spoiling what waits. If exiting closes the optional gate forever, foreshadow it in the world. Keep layout changes aligned with the rules and objectives.
-4. Verify the flow in play.
+2. Identify choke points and empty spaces. Choose the checks that fit the level.
+   - For large nonlinear maps, use the optional `references/world-walker/discovery-pacing.md` audit. Trace landmarks, sightlines, curiosity cues, meaningful discoveries and deliberate quiet along real routes. Avoid fixed distances or time quotas between discoveries.
+   - For vertical mining or archaeology zones, use `references/design-mechanics/mining-feel-lab.md` for material identity and new actions at depth, and `references/design-mechanics/risk-reward-gate.md` for danger, reward and extraction choices.
+3. Keep layout changes aligned with the rules and objectives. For an optional challenge after victory, use `references/design-mechanics/diegetic-strategy-design.md`. Signal danger at the gate without revealing its reward. Let players secure earned loot via a cleared path without unintended enemy respawns or a familiar one-use exit portal. Foreshadow any permanent closure before they leave.
+4. Verify the flow in play. Sample the main path, a detour and an alternate entrance at representative traversal speeds. Distinguish documented layout from player-observed discoveries and preserve purposeful negative space.
 
 ## Outputs
 

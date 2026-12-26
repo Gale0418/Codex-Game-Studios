@@ -49,6 +49,7 @@
 - `/reverse-document` -> `workflows/reverse-document.md`
 - `/design-review` -> `workflows/design-review.md`
 - `/visual-lab` -> `workflows/visual-lab.md`
+- `/world-walker` -> `workflows/world-walker.md`
 
 ## Build
 

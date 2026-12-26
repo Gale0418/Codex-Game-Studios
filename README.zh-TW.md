@@ -94,3 +94,11 @@ python3 scripts/install.py
 ## 📚 成語機制實驗室與高風險高收益
 
 新增[成語設計機制詞庫](references/design-mechanics/idiom-atlas.md)：**162 項、14 類**，涵蓋富貴險中求、急流勇退、塞翁失馬、破釜沉舟、以逸待勞、合作與因果反轉；包含俗諺與典籍成句，**不是漢語所有成語**。其中 12 項已逐條核對教育部《成語典》，其餘標記待核典，遊戲轉譯均屬設計提案。[Risk–Reward Gate](references/design-mechanics/risk-reward-gate.md)要求危險可預判、有價值回報、失敗可學習、合理撤退與安全選項，避免無意義送死或賭博式誘導。另新增[採礦手感](references/design-mechanics/mining-feel-lab.md)、[巨獸招式](references/design-mechanics/boss-readability.md)、[長期耐玩度](references/design-mechanics/long-horizon-replayability.md)及[像素品質](references/design-mechanics/pixel-perfect.md)稽核，沿用現有工作流程，不強迫所有遊戲採用。
+
+## 🌏 WORLD WALKER 世界漫遊者
+
+使用 `/world-walker`（Skill 路由意圖）進行遊記、世界觀、空間與因果缺口探索。依問題選用 19 張專家提示卡中的適用視角，無須為每張卡啟動子代理。先分離想像、文件、實際觀察與未知，再挑選玩家可感知且成本最低的改善。實作遵循授權並沿用 Visual Lab／OVERLORD 實證驗收。詳見[專家索引](references/world-walker/README.md)、[勘察協議](references/world-walker/field-protocol.md)、[合成範例](examples/world-walker/README.md)。
+
+## 🔭 DISCOVERY PACING 探索驚喜節奏
+
+地圖大卻沒有驚喜、只能反覆撿相同物品，或玩家跑很遠卻沒有新的發現時，使用 WORLD WALKER 的[探索發現節奏稽核](references/world-walker/discovery-pacing.md)與探索節奏設計師。從實際可能路線、交通速度、地標、線索、意外回報及有目的的留白分析，而不是每 40 秒強迫放寶箱；編輯與實證沿用 Team Level、Visual Lab 與既有驗收。未實測不宣稱有趣。

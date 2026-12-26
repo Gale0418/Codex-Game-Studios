@@ -59,3 +59,7 @@
 ## 世界のことわざと相補的な選択
 
 [38 の多言語候補](references/design-mechanics/world-proverbs.md)を既存の 14 分類に統合。出典を確認できた 25 件と未確認 13 件を明示し、冒険した後に報酬を確定させる[Bank-or-Push](references/design-mechanics/bank-or-push.md)を追加。実際の賭博サービスではありません。
+
+## WORLD WALKER — 世界探索
+
+`/world-walker` で世界の生活・空間・因果関係を調査します。[19 種の専門家カード](references/world-walker/README.md)から必要な視点のみを選び、想像と実測を区別します。承認済みの実装・検証は既存のスタジオ工程を使います。
