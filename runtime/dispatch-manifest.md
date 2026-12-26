@@ -47,8 +47,8 @@
 
 ### Design
 
-- Commands: `/quick-design`, `/review-all-gdds`, `/propagate-design-change`, `/art-bible`, `/asset-spec`, `/asset-audit`, `/ux-design`, `/ux-review`, `/design-system`, `/content-audit`, `/localize`, `/reverse-document`, `/design-review`, `/visual-lab`
-- Workflows: `workflows/quick-design.md`, `workflows/review-all-gdds.md`, `workflows/propagate-design-change.md`, `workflows/art-bible.md`, `workflows/asset-spec.md`, `workflows/asset-audit.md`, `workflows/ux-design.md`, `workflows/ux-review.md`, `workflows/design-system.md`, `workflows/content-audit.md`, `workflows/localize.md`, `workflows/reverse-document.md`, `workflows/design-review.md`, `workflows/visual-lab.md`
+- Commands: `/quick-design`, `/review-all-gdds`, `/propagate-design-change`, `/art-bible`, `/asset-spec`, `/asset-audit`, `/ux-design`, `/ux-review`, `/design-system`, `/content-audit`, `/localize`, `/reverse-document`, `/design-review`, `/visual-lab`, `/world-walker`
+- Workflows: `workflows/quick-design.md`, `workflows/review-all-gdds.md`, `workflows/propagate-design-change.md`, `workflows/art-bible.md`, `workflows/asset-spec.md`, `workflows/asset-audit.md`, `workflows/ux-design.md`, `workflows/ux-review.md`, `workflows/design-system.md`, `workflows/content-audit.md`, `workflows/localize.md`, `workflows/reverse-document.md`, `workflows/design-review.md`, `workflows/visual-lab.md`, `workflows/world-walker.md`
 - `/quick-design` routes through `workflows/quick-design.md`; `creative-director`, `game-designer`, `ui-ux`; use when a fast design direction is needed
 - `/review-all-gdds` routes through `workflows/review-all-gdds.md`; `creative-director`, `game-designer`, `docs-release`; use when reviewing multiple GDDs or a wider design set
 - `/propagate-design-change` routes through `workflows/propagate-design-change.md`; `producer`, `architecture`, `game-designer`; use when a design change needs to fan out safely
@@ -63,6 +63,7 @@
 - `/reverse-document` routes through `workflows/reverse-document.md`; `intake-scan`, `architecture`, `docs-release`; use when reconstructing docs from the current state
 - `/design-review` routes through `workflows/design-review.md`; `game-designer`, `systems-designer`, `creative-director`; use when a design needs a pre-implementation review
 - `/visual-lab` routes through `workflows/visual-lab.md`; `art-director`, `technical-artist`, `accessibility-specialist`; compare real renders and readable art directions
+- `/world-walker` routes through `workflows/world-walker.md`; `game-designer`, `creative-director`, `systems-designer`; explore world life, spatial structure and causal gaps with selected expert lenses
 
 ### Build
 
